@@ -1,0 +1,83 @@
+{
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George (ElevenLabs premade)",
+  "model_id": "eleven_v4",
+  "segments": [
+    {
+      "id": "hook",
+      "gap": 0.5,
+      "text": "Santa has a physics problem."
+    },
+    {
+      "id": "midnight",
+      "gap": 0.5,
+      "text": "He arrives at midnight. And in London's time zone alone, that means forty-six million households... at the same instant."
+    },
+    {
+      "id": "wave",
+      "gap": 0.6,
+      "text": "A particle can't do that. A wave can."
+    },
+    {
+      "id": "whatif",
+      "gap": 0.55,
+      "text": "So one Christmas, a programmer asked: what if Santa isn't a man in a sleigh, but a probability distribution? It would explain why it only works when nobody's watching."
+    },
+    {
+      "id": "sweep",
+      "gap": 0.5,
+      "text": "Midnight takes twenty-six hours to sweep around the planet. Wherever that line falls, Santa is smeared along it, most likely to be found wherever the believers are."
+    },
+    {
+      "id": "table",
+      "gap": 0.45,
+      "text": "So to find him, you need one table: believing households, for every time zone, at every latitude. Seven hundred and twenty cells."
+    },
+    {
+      "id": "llm",
+      "gap": 0.5,
+      "text": "Nobody publishes that table. So a language model was asked instead. Seven hundred and twenty times."
+    },
+    {
+      "id": "makefile",
+      "gap": 0.55,
+      "text": "The scheduler was three quarters of a megabyte of Makefile, one prompt per target. The answers took three days, right across Christmas."
+    },
+    {
+      "id": "total",
+      "gap": 0.8,
+      "text": "The total: one hundred and seventy-three million households. Normalise each time zone, and there it is. Santa's wavefunction."
+    },
+    {
+      "id": "fineprint",
+      "gap": 0.5,
+      "text": "Then you read the fine print."
+    },
+    {
+      "id": "errors",
+      "gap": 0.7,
+      "text": "Brisbane appears three times. Twice in the wrong hemisphere. The home of Sydney and Melbourne is described as Southern Ocean, mostly uninhabited. For Berlin, Paris and Stockholm, the model writes, there are millions of households. Then it answers: zero. Tokyo: zero. It even invented time zones."
+    },
+    {
+      "id": "superpos",
+      "gap": 0.7,
+      "text": "So something here really is in superposition. Cities in two places at once. Capitals tunnelling out of existence. It just isn't Santa."
+    },
+    {
+      "id": "insight",
+      "gap": 0.75,
+      "text": "Ask a language model seven hundred and twenty questions about the Earth, and you don't get a map of the Earth. You get a map of the model."
+    },
+    {
+      "id": "readme",
+      "gap": 0.65,
+      "text": "The project's README admits it: the quantum part is a playful metaphor. The uncertainty, though, is real."
+    },
+    {
+      "id": "outro",
+      "gap": 0,
+      "text": "Quantum Santa. All seven hundred and twenty answers are on GitHub."
+    }
+  ],
+  "tempo": 1.12
+}

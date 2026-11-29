@@ -1,0 +1,126 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "light orchestral",
+  "celesta",
+  "pizzicato strings",
+  "witty science explainer underscore",
+  "subtle Christmas colour",
+  "minimal",
+  "clean mix",
+  "100 bpm",
+  "D major"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "choir",
+  "heavy drums",
+  "rock",
+  "aggressive",
+  "distortion",
+  "bombastic trailer",
+  "dubstep"
+ ],
+ "sections": [
+  {
+   "section_name": "Midnight",
+   "positive_local_styles": [
+    "sparse and hushed",
+    "soft ticking clock pulse",
+    "single celesta notes",
+    "low warm pad swell",
+    "anticipation",
+    "night sky stillness"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 10307,
+   "lines": []
+  },
+  {
+   "section_name": "The Idea",
+   "positive_local_styles": [
+    "playful curious pizzicato strings",
+    "bright celesta motif",
+    "light bouncing pulse",
+    "sense of wonder",
+    "witty science documentary"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 23507,
+   "lines": []
+  },
+  {
+   "section_name": "The Machine",
+   "positive_local_styles": [
+    "methodical marimba ostinato",
+    "soft analog synth arpeggio",
+    "pizzicato bass",
+    "gentle steady build",
+    "computation and counting feel",
+    "celesta accents"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 30729,
+   "lines": []
+  },
+  {
+   "section_name": "Fine Print",
+   "positive_local_styles": [
+    "mischievous sneaky tiptoe pizzicato",
+    "comedic bassoon and clarinet",
+    "slightly off-kilter",
+    "raised-eyebrow humour",
+    "light and dry"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 30900,
+   "lines": []
+  },
+  {
+   "section_name": "The Model",
+   "positive_local_styles": [
+    "warm reflective strings",
+    "tender celesta melody",
+    "gentle resolution",
+    "soft sleigh bells",
+    "quiet final chime",
+    "clean ending"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 24700,
+   "lines": []
+  }
+ ]
+}
