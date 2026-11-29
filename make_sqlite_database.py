@@ -1,98 +1,57 @@
 #!/usr/bin/env python3
+"""Load the Santa census (data/*.csv) into a SQLite database, santa_routes.db.
 
-import os
-import json
-import sqlite3
-import re
-from typing import Tuple
+Tables
+  santa_visits   one row per (1-degree cell, UTC offset): where the households are
+  countries      the per-country inputs and results
+  timezones      totals per UTC offset
+Views
+  population_in_timezone            households per UTC offset
+  probability_density_in_timezone   for each UTC offset, the probability of finding Santa in each
+                                    1-degree latitude band when that zone's turn comes: the
+                                    "wave function" (strictly its squared modulus)
+"""
+import argparse, os, sqlite3
+import pandas as pd
 
-def parse_filename(filename: str) -> Tuple[float, float, float]:
-    """Extract timezone offset, calculated longitude, and latitude from filename."""
-    # Using regex to extract the coordinates
-    pattern = r'population-estimate,([^,]+),([^.]+)\.json'
-    match = re.match(pattern, filename)
-    if not match:
-        raise ValueError(f"Invalid filename format: {filename}")
-    
-    timezone_offset = float(match.group(1))
-    calculated_longitude = timezone_offset * 15
-    latitude = float(match.group(2))
-    return timezone_offset, calculated_longitude, latitude
-
-def process_directory(directory_path: str, db_path: str = "santa_routes.db"):
-    """
-    Process all population-estimate*.json files in the directory and store data in SQLite.
-    
-    Args:
-        directory_path: Path to directory containing the JSON files
-        db_path: Path where the SQLite database should be created
-    """
-    # Create database and table
+def build(data_dir: str, db_path: str):
+    cells = pd.read_csv(os.path.join(data_dir, "santa_households_1deg.csv"))
+    visits = pd.DataFrame({
+        "timezone_offset": cells.utc_offset,
+        "latitude": cells.lat_south + 0.5,              # cell centre
+        "longitude": cells.lon_west + 0.5,
+        "estimated_number_of_households": cells.santa_households,
+        "households_low": cells.santa_households_low,
+        "households_high": cells.santa_households_high,
+        "believing_age_households": cells.believing_households,
+        "population": cells.population,
+    })
+    if os.path.exists(db_path):
+        os.remove(db_path)
     conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-    
-    # Create table if it doesn't exist
-    cursor.execute('''
-        CREATE TABLE IF NOT EXISTS santa_visits (
-            timezone_offset REAL,
-            latitude REAL,
-            longitude REAL,
-            estimated_number_of_households INTEGER
-        )
-    ''')
-    cursor.execute('''
-        CREATE VIEW IF NOT EXISTS population_in_timezone AS
-        SELECT timezone_offset, longitude, SUM(estimated_number_of_households) AS total_households
-        FROM santa_visits
-        GROUP BY timezone_offset, longitude;
-    ''') 
-    cursor.execute('''
-        create view if not exists probability_density_in_timezone as
-          select timezone_offset, longitude, latitude, 1.0 * estimated_number_of_households / total_households as probability_density
-        from santa_visits join population_in_timezone using (timezone_offset, longitude)
-        where total_households > 0
-    ''')
-    # Clear existing data
-    cursor.execute('DELETE FROM santa_visits')
-    
-    # Process each file
-    for filename in os.listdir(directory_path):
-        if filename.startswith('population-estimate') and filename.endswith('.json'):
-            try:
-                # Parse coordinates from filename
-                timezone_offset, longitude, latitude = parse_filename(filename)
-                
-                # Read and parse JSON file
-                with open(os.path.join(directory_path, filename), 'r') as f:
-                    data = json.load(f)
-                
-                # Extract households estimate
-                households = data['estimated_number_of_households']
-                
-                # Insert into database
-                cursor.execute(
-                    'INSERT INTO santa_visits (timezone_offset, latitude, longitude, estimated_number_of_households) VALUES (?, ?, ?, ?)',
-                    (timezone_offset, latitude, longitude, households)
-                )
-                
-            except (ValueError, json.JSONDecodeError, KeyError) as e:
-                print(f"Error processing file {filename}: {str(e)}")
-                continue
-    
-    # Commit changes and close connection
+    visits.to_sql("santa_visits", conn, index=False)
+    pd.read_csv(os.path.join(data_dir, "countries.csv")).to_sql("countries", conn, index=False)
+    pd.read_csv(os.path.join(data_dir, "timezones.csv")).to_sql("timezones", conn, index=False)
+    conn.executescript("""
+        CREATE VIEW population_in_timezone AS
+          SELECT timezone_offset, SUM(estimated_number_of_households) AS total_households
+          FROM santa_visits GROUP BY timezone_offset;
+        CREATE VIEW probability_density_in_timezone AS
+          SELECT timezone_offset, latitude,
+                 1.0 * SUM(estimated_number_of_households) / total_households AS probability_density
+          FROM santa_visits JOIN population_in_timezone USING (timezone_offset)
+          WHERE total_households > 0
+          GROUP BY timezone_offset, latitude;
+    """)
     conn.commit()
+    n, total = conn.execute("SELECT COUNT(*), SUM(estimated_number_of_households) FROM santa_visits").fetchone()
     conn.close()
+    return n, total
 
 if __name__ == "__main__":
-    import sys
-
-    import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument("--json-directory", default="outputs")
+    parser.add_argument("--data-directory", default="data")
     parser.add_argument("--output-database", default="santa_routes.db")
     args = parser.parse_args()
-
-    process_directory(args.json_directory, args.output_database)
-    print("Database created successfully!")
-    # Create view for population in timezone
-
+    n, total = build(args.data_directory, args.output_database)
+    print(f"Database created successfully: {n:,} cells, {total:,} households")

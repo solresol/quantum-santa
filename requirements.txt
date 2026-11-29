@@ -1,3 +1,12 @@
+# to rebuild the database and the two charts from data/ (what the GitHub workflow does)
 pandas
 matplotlib
 basemap
+# to rebuild data/ from the raw sources (fetch_sources.py, population_grid.py, santa_households.py, santa_physics.py)
+numpy
+scipy
+rasterio
+geopandas
+openpyxl
+timezonefinder
+tzdata

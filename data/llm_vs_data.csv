@@ -1,0 +1,724 @@
+utc_offset,band,lat_south,llama_households,data_households,zone_exists_at_christmas,zone_asked_of_llama,llama_cities
+14.0,80N to 90N,80.0,0,0,True,True,
+14.0,70N to 80N,70.0,0,0,True,True,
+14.0,60N to 70N,60.0,0,0,True,True,
+14.0,50N to 60N,50.0,0,0,True,True,
+14.0,40N to 50N,40.0,0,0,True,True,
+14.0,30N to 40N,30.0,0,0,True,True,
+14.0,20N to 30N,20.0,0,0,True,True,
+14.0,10N to 20N,10.0,0,0,True,True,Kiritimati (also known as Christmas Island)
+14.0,0 to 10N,0.0,20000,147,True,True,Tarawa
+14.0,10S to 0,-10.0,0,0,True,True,
+14.0,20S to 10S,-20.0,0,0,True,True,Kiritimati
+14.0,30S to 20S,-30.0,0,0,True,True,
+14.0,40S to 30S,-40.0,0,0,True,True,
+14.0,50S to 40S,-50.0,0,0,True,True,
+14.0,60S to 50S,-60.0,0,0,True,True,
+14.0,70S to 60S,-70.0,0,0,True,True,
+14.0,80S to 70S,-80.0,0,0,True,True,
+14.0,90S to 80S,-90.0,0,0,True,True,
+13.75,50S to 40S,-50.0,0,25,True,False,
+13.0,80N to 90N,80.0,0,0,True,True,
+13.0,70N to 80N,70.0,0,0,True,True,
+13.0,60N to 70N,60.0,0,0,True,True,
+13.0,50N to 60N,50.0,0,0,True,True,
+13.0,40N to 50N,40.0,0,0,True,True,None relevant to both criteria
+13.0,30N to 40N,30.0,0,0,True,True,
+13.0,20N to 30N,20.0,0,0,True,True,
+13.0,10N to 20N,10.0,0,0,True,True,
+13.0,0 to 10N,0.0,0,0,True,True,Tarawa; Funafuti; Nukunonu
+13.0,10S to 0,-10.0,0,0,True,True,
+13.0,20S to 10S,-20.0,0,2147,True,True,Kiritimati; Tabuaeran
+13.0,30S to 20S,-30.0,0,569,True,True,
+13.0,40S to 30S,-40.0,0,127348,True,True,Invercargill
+13.0,50S to 40S,-50.0,0,76953,True,True,
+13.0,60S to 50S,-60.0,0,0,True,True,
+13.0,70S to 60S,-70.0,0,0,True,True,
+13.0,80S to 70S,-80.0,0,0,True,True,
+13.0,90S to 80S,-90.0,0,0,True,True,
+12.75,80N to 90N,80.0,0,0,False,True,
+12.75,70N to 80N,70.0,0,0,False,True,
+12.75,60N to 70N,60.0,0,0,False,True,
+12.75,50N to 60N,50.0,0,0,False,True,
+12.75,40N to 50N,40.0,0,0,False,True,
+12.75,30N to 40N,30.0,0,0,False,True,
+12.75,20N to 30N,20.0,0,0,False,True,
+12.75,10N to 20N,10.0,0,0,False,True,
+12.75,0 to 10N,0.0,0,0,False,True,
+12.75,10S to 0,-10.0,0,0,False,True,
+12.75,20S to 10S,-20.0,0,0,False,True,
+12.75,30S to 20S,-30.0,0,0,False,True,
+12.75,40S to 30S,-40.0,200,0,False,True,Waitangi
+12.75,50S to 40S,-50.0,300,0,False,True,Waitangi; Te One
+12.75,60S to 50S,-60.0,0,0,False,True,
+12.75,70S to 60S,-70.0,0,0,False,True,
+12.75,80S to 70S,-80.0,0,0,False,True,
+12.75,90S to 80S,-90.0,0,0,False,True,
+12.0,80N to 90N,80.0,0,0,True,True,
+12.0,70N to 80N,70.0,0,0,True,True,
+12.0,60N to 70N,60.0,0,34,True,True,Anadyr
+12.0,50N to 60N,50.0,0,134,True,True,Funafuti (Tuvalu); Tarawa (Kiribati); Kiritimati (Kiribati)
+12.0,40N to 50N,40.0,0,0,True,True,
+12.0,30N to 40N,30.0,0,0,True,True,Majuro; Funafuti; Tarawa
+12.0,20N to 30N,20.0,0,0,True,True,
+12.0,10N to 20N,10.0,0,6,True,True,Majuro (Marshall Islands); Yaren (Nauru); Funafuti (Tuvalu)
+12.0,0 to 10N,0.0,0,1868,True,True,Tarawa (Kiribati); Funafuti (Tuvalu); Majuro (Marshall Islands)
+12.0,10S to 0,-10.0,20000,414,True,True,Tarawa; Funafuti
+12.0,20S to 10S,-20.0,0,8901,True,True,Funafuti; Nuku'alofa
+12.0,30S to 20S,-30.0,500000,81,True,True,Auckland; Whangarei
+12.0,40S to 30S,-40.0,0,0,True,True,
+12.0,50S to 40S,-50.0,600,0,True,True,"Wellington is outside this range but for context, the Chatham Islands have Waitangi"
+12.0,60S to 50S,-60.0,0,0,True,True,
+12.0,70S to 60S,-70.0,0,0,True,True,
+12.0,80S to 70S,-80.0,0,0,True,True,
+12.0,90S to 80S,-90.0,0,0,True,True,
+11.0,80N to 90N,80.0,0,0,True,True,
+11.0,70N to 80N,70.0,0,1,True,True,
+11.0,60N to 70N,60.0,0,28,True,True,None significant in both the specified latitude range and timezone
+11.0,50N to 60N,50.0,0,68,True,True,
+11.0,40N to 50N,40.0,0,169,True,True,Magadan; Palatka
+11.0,30N to 40N,30.0,0,0,True,True,
+11.0,20N to 30N,20.0,0,0,True,True,
+11.0,10N to 20N,10.0,15000,0,True,True,Majuro; Weno; Kolonia
+11.0,0 to 10N,0.0,150000,649,True,True,Honiara; Port Vila
+11.0,10S to 0,-10.0,150000,4303,True,True,Honiara; Port Vila
+11.0,20S to 10S,-20.0,150000,1568,True,True,Honiara; Port Vila; Noumea
+11.0,30S to 20S,-30.0,0,25790,True,True,
+11.0,40S to 30S,-40.0,0,604286,True,True,
+11.0,50S to 40S,-50.0,0,21691,True,True,
+11.0,60S to 50S,-60.0,0,0,True,True,
+11.0,70S to 60S,-70.0,0,0,True,True,
+11.0,80S to 70S,-80.0,0,0,True,True,
+11.0,90S to 80S,-90.0,0,0,True,True,
+10.5,80N to 90N,80.0,0,0,True,True,
+10.5,70N to 80N,70.0,0,0,True,True,
+10.5,60N to 70N,60.0,0,0,True,True,
+10.5,50N to 60N,50.0,0,0,True,True,
+10.5,40N to 50N,40.0,0,0,True,True,
+10.5,30N to 40N,30.0,0,0,True,True,
+10.5,20N to 30N,20.0,350,0,True,True,Lord Howe Island
+10.5,10N to 20N,10.0,0,0,True,True,
+10.5,0 to 10N,0.0,0,0,True,True,
+10.5,10S to 0,-10.0,150,0,True,True,"Lord Howe Island (no major cities, only a small island settlement)"
+10.5,20S to 10S,-20.0,400,0,True,True,Lord Howe Island (no major cities)
+10.5,30S to 20S,-30.0,350,192,True,True,Lord Howe Island
+10.5,40S to 30S,-40.0,0,71729,True,True,"Lord Howe Island (no major cities, only settlements)"
+10.5,50S to 40S,-50.0,350,0,True,True,Ned's Beach
+10.5,60S to 50S,-60.0,0,0,True,True,
+10.5,70S to 60S,-70.0,0,0,True,True,
+10.5,80S to 70S,-80.0,0,0,True,True,
+10.5,90S to 80S,-90.0,0,0,True,True,
+10.0,80N to 90N,80.0,0,0,True,True,
+10.0,70N to 80N,70.0,0,1,True,True,
+10.0,60N to 70N,60.0,0,14,True,True,
+10.0,50N to 60N,50.0,0,200,True,True,
+10.0,40N to 50N,40.0,0,1303,True,True,
+10.0,30N to 40N,30.0,1750000,0,True,True,Brisbane; Newcastle
+10.0,20N to 30N,20.0,1340000,0,True,True,Brisbane; Cairns; Townsville; Mackay
+10.0,10N to 20N,10.0,0,7966,True,True,Hagåtña (Guam); Saipan (Northern Mariana Islands)
+10.0,0 to 10N,0.0,0,737,True,True,Honiara; Port Moresby
+10.0,10S to 0,-10.0,0,51991,True,True,Honiara; Port Vila
+10.0,20S to 10S,-20.0,0,22782,True,True,
+10.0,30S to 20S,-30.0,1700000,192340,True,True,Brisbane; Gold Coast
+10.0,40S to 30S,-40.0,0,0,True,True,
+10.0,50S to 40S,-50.0,0,0,True,True,
+10.0,60S to 50S,-60.0,0,0,True,True,
+10.0,70S to 60S,-70.0,0,0,True,True,
+10.0,80S to 70S,-80.0,0,0,True,True,
+10.0,90S to 80S,-90.0,0,0,True,True,
+9.5,80N to 90N,80.0,0,0,True,True,
+9.5,70N to 80N,70.0,0,0,True,True,
+9.5,60N to 70N,60.0,0,0,True,True,
+9.5,50N to 60N,50.0,0,0,True,True,
+9.5,40N to 50N,40.0,0,0,True,True,
+9.5,30N to 40N,30.0,0,0,True,True,
+9.5,20N to 30N,20.0,0,0,True,True,
+9.5,10N to 20N,10.0,0,0,True,True,
+9.5,0 to 10N,0.0,0,0,True,True,
+9.5,10S to 0,-10.0,0,0,True,True,
+9.5,20S to 10S,-20.0,20000,8677,True,True,Alice Springs; Uluru (Ayers Rock)
+9.5,30S to 20S,-30.0,0,1598,True,True,
+9.5,40S to 30S,-40.0,0,0,True,True,
+9.5,50S to 40S,-50.0,0,0,True,True,
+9.5,60S to 50S,-60.0,0,0,True,True,
+9.5,70S to 60S,-70.0,0,0,True,True,
+9.5,80S to 70S,-80.0,0,0,True,True,
+9.5,90S to 80S,-90.0,0,0,True,True,
+9.0,80N to 90N,80.0,0,0,True,True,
+9.0,70N to 80N,70.0,0,6,True,True,Tiksi; Verkhoyansk; Norilsk
+9.0,60N to 70N,60.0,0,316,True,True,
+9.0,50N to 60N,50.0,0,856,True,True,"Vladivostok, Russia; Haborovsk, Russia (note: some parts of the city are slightly below 50N but it's a significant urban area); Parts of North Korea might fall into this range but specific cities are less clear due to the country's geography and available data"
+9.0,40N to 50N,40.0,0,134140,True,True,Sapporo; Asahikawa; Obihiro
+9.0,30N to 40N,30.0,0,2984475,True,True,Tokyo; Seoul; Busan; Yokohama; Osaka
+9.0,20N to 30N,20.0,0,31636,True,True,
+9.0,10N to 20N,10.0,0,0,True,True,Palau; Guam; Parts of the Philippines such as Manila
+9.0,0 to 10N,0.0,0,1395,True,True,Jayapura; Manokwari; Kupang
+9.0,10S to 0,-10.0,0,17746,True,True,
+9.0,20S to 10S,-20.0,0,0,True,True,
+9.0,30S to 20S,-30.0,0,0,True,True,Hanga Roa
+9.0,40S to 30S,-40.0,0,0,True,True,
+9.0,50S to 40S,-50.0,0,0,True,True,
+9.0,60S to 50S,-60.0,0,0,True,True,
+9.0,70S to 60S,-70.0,0,0,True,True,
+9.0,80S to 70S,-80.0,0,0,True,True,
+9.0,90S to 80S,-90.0,0,0,True,True,
+8.75,80N to 90N,80.0,0,0,True,True,
+8.75,70N to 80N,70.0,0,0,True,True,
+8.75,60N to 70N,60.0,0,0,True,True,
+8.75,50N to 60N,50.0,0,0,True,True,
+8.75,40N to 50N,40.0,0,0,True,True,
+8.75,30N to 40N,30.0,0,0,True,True,Beijing; Shanghai; Guangzhou; Chongqing
+8.75,20N to 30N,20.0,0,0,True,True,
+8.75,10N to 20N,10.0,0,0,True,True,
+8.75,0 to 10N,0.0,0,0,True,True,Pontianak; Kuching; Sandakan
+8.75,10S to 0,-10.0,0,0,True,True,
+8.75,20S to 10S,-20.0,0,0,True,True,
+8.75,30S to 20S,-30.0,0,0,True,True,
+8.75,40S to 30S,-40.0,100,4,True,True,Eucla
+8.75,50S to 40S,-50.0,0,0,True,True,Eucla
+8.75,60S to 50S,-60.0,0,0,True,True,
+8.75,70S to 60S,-70.0,0,0,True,True,
+8.75,80S to 70S,-80.0,0,0,True,True,
+8.75,90S to 80S,-90.0,0,0,True,True,
+8.0,80N to 90N,80.0,0,0,True,True,
+8.0,70N to 80N,70.0,0,0,True,True,
+8.0,60N to 70N,60.0,0,1,True,True,
+8.0,50N to 60N,50.0,0,2917,True,True,Qiqihar; Mudanjiang; Heihe
+8.0,40N to 50N,40.0,0,223251,True,True,Hailar; Manzhouli; Yakeshi
+8.0,30N to 40N,30.0,0,1108765,True,True,Taipei; Xiamen
+8.0,20N to 30N,20.0,0,973975,True,True,Lanzhou; Yinchuan; Xi'an
+8.0,10N to 20N,10.0,0,1246100,True,True,Hong Kong; Manila; Singapore; Taipei; Kuala Lumpur
+8.0,0 to 10N,0.0,0,578990,True,True,Kuala Lumpur; Manila; Singapore
+8.0,10S to 0,-10.0,0,41250,True,True,
+8.0,20S to 10S,-20.0,0,2790,True,True,
+8.0,30S to 20S,-30.0,0,7445,True,True,
+8.0,40S to 30S,-40.0,800000,100678,True,True,Perth
+8.0,50S to 40S,-50.0,0,0,True,True,
+8.0,60S to 50S,-60.0,0,0,True,True,
+8.0,70S to 60S,-70.0,0,0,True,True,
+8.0,80S to 70S,-80.0,0,0,True,True,
+8.0,90S to 80S,-90.0,0,0,True,True,
+7.0,80N to 90N,80.0,0,0,True,True,
+7.0,70N to 80N,70.0,0,5,True,True,
+7.0,60N to 70N,60.0,0,92,True,True,
+7.0,50N to 60N,50.0,0,5532,True,True,Novosibirsk; Krasnoyarsk
+7.0,40N to 50N,40.0,0,88,True,True,Ürümqi; Karamay; Aksu
+7.0,30N to 40N,30.0,0,0,True,True,Ürümqi; Lanzhou; Xining; Yinchuan
+7.0,20N to 30N,20.0,0,229355,True,True,Ho Chi Minh City; Hanoi; Nanning
+7.0,10N to 20N,10.0,100000,456356,True,True,Bangkok; Ho Chi Minh City
+7.0,0 to 10N,0.0,1000000,87490,True,True,Bangkok; Hanoi; Ho Chi Minh City; Phnom Penh; Vientiane; Jakarta; Kuala Lumpur
+7.0,10S to 0,-10.0,100000,199417,True,True,Jakarta; Bandung; Semarang; Surabaya; Denpasar
+7.0,20S to 10S,-20.0,100000,139,True,True,Bandung; Surabaya; Malang; Yogyakarta; Denpasar
+7.0,30S to 20S,-30.0,800000,0,True,True,Perth
+7.0,40S to 30S,-40.0,250000,0,True,True,Perth; Mandurah; Bunbury; Geraldton; Kalgoorlie
+7.0,50S to 40S,-50.0,150000,0,True,True,Perth; Albany
+7.0,60S to 50S,-60.0,0,0,True,True,
+7.0,70S to 60S,-70.0,0,0,True,True,
+7.0,80S to 70S,-80.0,0,0,True,True,
+7.0,90S to 80S,-90.0,0,0,True,True,
+6.5,80N to 90N,80.0,0,0,True,True,
+6.5,70N to 80N,70.0,0,0,True,True,
+6.5,60N to 70N,60.0,0,0,True,True,
+6.5,50N to 60N,50.0,0,0,True,True,
+6.5,40N to 50N,40.0,100000,0,True,True,Almaty; Ulaanbaatar
+6.5,30N to 40N,30.0,500,0,True,True,West Island; Home Island
+6.5,20N to 30N,20.0,150000,10827,True,True,Yangon; Mandalay; Naypyidaw
+6.5,10N to 20N,10.0,15000,11319,True,True,Yangon; Mandalay; Naypyidaw; Bago; Monywa
+6.5,0 to 10N,0.0,15000,43,True,True,Yangon; Mandalay; Naypyidaw
+6.5,10S to 0,-10.0,1000,0,True,True,Yangon
+6.5,20S to 10S,-20.0,182,20,True,True,
+6.5,30S to 20S,-30.0,20,0,True,True,West Island; Home Island
+6.5,40S to 30S,-40.0,500,0,True,True,West Island; Home Island
+6.5,50S to 40S,-50.0,150,0,True,True,West Island
+6.5,60S to 50S,-60.0,100,0,True,True,West Island; Home Island
+6.5,70S to 60S,-70.0,0,0,True,True,
+6.5,80S to 70S,-80.0,0,0,True,True,
+6.5,90S to 80S,-90.0,0,0,True,True,West Island; Home Island
+6.0,80N to 90N,80.0,0,0,True,True,
+6.0,70N to 80N,70.0,50,0,True,True,"Longyearbyen (Svalbard, Norway); Barentsburg (Svalbard, Norway); Ny-Ålesund (Svalbard, Norway)"
+6.0,60N to 70N,60.0,150000,0,True,True,Norilsk; Vorkuta; Yakutsk (partially within this latitude range); Nizhnevartovsk
+6.0,50N to 60N,50.0,1500000,832,True,True,Omsk; Novosibirsk; Barnaul; Kokshetau
+6.0,40N to 50N,40.0,100000,29078,True,True,Dhaka; Thimphu; Almaty
+6.0,30N to 40N,30.0,0,11466,True,True,Dhaka; Thimphu; Omsk; Novosibirsk
+6.0,20N to 30N,20.0,0,29476,True,True,Almaty; Dhaka; Thimphu
+6.0,10N to 20N,10.0,0,0,True,True,Belize City
+6.0,0 to 10N,0.0,0,0,True,True,Dhaka; Chittagong; Sylhet; Khulna
+6.0,10S to 0,-10.0,0,0,True,True,
+6.0,20S to 10S,-20.0,0,0,True,True,
+6.0,30S to 20S,-30.0,0,0,True,True,
+6.0,40S to 30S,-40.0,0,0,True,True,
+6.0,50S to 40S,-50.0,0,0,True,True,
+6.0,60S to 50S,-60.0,0,0,True,True,
+6.0,70S to 60S,-70.0,0,0,True,True,
+6.0,80S to 70S,-80.0,0,0,True,True,
+6.0,90S to 80S,-90.0,0,0,True,True,
+5.75,80N to 90N,80.0,0,0,True,True,
+5.75,70N to 80N,70.0,0,0,True,True,
+5.75,60N to 70N,60.0,0,0,True,True,
+5.75,50N to 60N,50.0,0,0,True,True,Kathmandu
+5.75,40N to 50N,40.0,0,0,True,True,Kathmandu (partial); Pokhara (partial)
+5.75,30N to 40N,30.0,0,2,True,True,Kathmandu; Pokhara; Bharatpur
+5.75,20N to 30N,20.0,0,8077,True,True,Kathmandu; Pokhara; Bharatpur
+5.75,10N to 20N,10.0,1000000,0,True,True,Kathmandu; Pokhara; Bharatpur
+5.75,0 to 10N,0.0,0,0,True,True,None in the specified latitude range
+5.75,10S to 0,-10.0,0,0,True,True,
+5.75,20S to 10S,-20.0,0,0,True,True,
+5.75,30S to 20S,-30.0,0,0,True,True,
+5.75,40S to 30S,-40.0,0,0,True,True,
+5.75,50S to 40S,-50.0,0,0,True,True,
+5.75,60S to 50S,-60.0,0,0,True,True,
+5.75,70S to 60S,-70.0,0,0,True,True,
+5.75,80S to 70S,-80.0,0,0,True,True,
+5.75,90S to 80S,-90.0,0,0,True,True,
+5.5,80N to 90N,80.0,0,0,True,True,
+5.5,70N to 80N,70.0,0,0,True,True,
+5.5,60N to 70N,60.0,0,0,True,True,
+5.5,50N to 60N,50.0,0,0,True,True,
+5.5,40N to 50N,40.0,0,0,True,True,
+5.5,30N to 40N,30.0,0,56613,True,True,Delhi; Jaipur; Kanpur; Lucknow; Varanasi
+5.5,20N to 30N,20.0,0,1229889,True,True,Nagpur; Bhopal; Indore
+5.5,10N to 20N,10.0,0,739466,True,True,Mumbai; Pune; Hyderabad; Bangalore; Chennai; Kochi
+5.5,0 to 10N,0.0,0,216281,True,True,Chennai; Kerala
+5.5,10S to 0,-10.0,0,0,True,True,
+5.5,20S to 10S,-20.0,0,0,True,True,
+5.5,30S to 20S,-30.0,0,0,True,True,
+5.5,40S to 30S,-40.0,0,0,True,True,
+5.5,50S to 40S,-50.0,0,0,True,True,
+5.5,60S to 50S,-60.0,0,0,True,True,
+5.5,70S to 60S,-70.0,0,0,True,True,
+5.5,80S to 70S,-80.0,0,0,True,True,
+5.5,90S to 80S,-90.0,0,0,True,True,
+5.0,80N to 90N,80.0,0,0,True,True,
+5.0,70N to 80N,70.0,0,4,True,True,
+5.0,60N to 70N,60.0,0,1068,True,True,
+5.0,50N to 60N,50.0,0,10748,True,True,Oral (Uralsk); Aqtöbe; Kostanay
+5.0,40N to 50N,40.0,0,8788,True,True,Srinagar; Muzaffarabad; Naran; Chitral; Vladikavkaz
+5.0,30N to 40N,30.0,0,33467,True,True,Quetta; Khuzdar; Jaisalmer
+5.0,20N to 30N,20.0,0,16478,True,True,Karachi; Hyderabad; Ahmedabad
+5.0,10N to 20N,10.0,0,0,True,True,
+5.0,0 to 10N,0.0,0,20,True,True,"Malé; Other potential coastal cities or towns in India, Pakistan, or other relevant countries"
+5.0,10S to 0,-10.0,0,1,True,True,
+5.0,20S to 10S,-20.0,0,0,True,True,
+5.0,30S to 20S,-30.0,0,0,True,True,
+5.0,40S to 30S,-40.0,0,0,True,True,
+5.0,50S to 40S,-50.0,0,0,True,True,
+5.0,60S to 50S,-60.0,0,0,True,True,
+5.0,70S to 60S,-70.0,0,0,True,True,
+5.0,80S to 70S,-80.0,0,0,True,True,
+5.0,90S to 80S,-90.0,0,0,True,True,
+4.5,80N to 90N,80.0,0,0,True,True,
+4.5,70N to 80N,70.0,0,0,True,True,
+4.5,60N to 70N,60.0,0,0,True,True,
+4.5,50N to 60N,50.0,0,0,True,True,
+4.5,40N to 50N,40.0,0,0,True,True,Kabul; Mazar-i-Sharif
+4.5,30N to 40N,30.0,0,25,True,True,Kabul; Kandahar; Herat; Mazar-i-Sharif
+4.5,20N to 30N,20.0,0,1,True,True,Kabul; Kandahar; Herat; Mazar-i-Sharif
+4.5,10N to 20N,10.0,0,0,True,True,Kandahar; Lashkar Gah
+4.5,0 to 10N,0.0,0,0,True,True,
+4.5,10S to 0,-10.0,0,0,True,True,
+4.5,20S to 10S,-20.0,0,0,True,True,
+4.5,30S to 20S,-30.0,0,0,True,True,
+4.5,40S to 30S,-40.0,0,0,True,True,
+4.5,50S to 40S,-50.0,0,0,True,True,
+4.5,60S to 50S,-60.0,0,0,True,True,
+4.5,70S to 60S,-70.0,0,0,True,True,
+4.5,80S to 70S,-80.0,0,0,True,True,
+4.5,90S to 80S,-90.0,0,0,True,True,
+4.0,80N to 90N,80.0,0,0,True,True,
+4.0,70N to 80N,70.0,0,0,True,True,
+4.0,60N to 70N,60.0,0,0,True,True,
+4.0,50N to 60N,50.0,0,3743,True,True,Astrakhan; Izhevsk; Perm
+4.0,40N to 50N,40.0,100000,2950,True,True,Baku; Makhachkala; Astrakhan
+4.0,30N to 40N,30.0,0,364,True,True,Baku; Tbilisi; Dubai; Abu Dhabi; Muscat; Kuwait City; Riyadh; Tehran
+4.0,20N to 30N,20.0,0,60620,True,True,Muscat; Dubai; Abu Dhabi; Ras al-Khaimah; Sharjah
+4.0,10N to 20N,10.0,0,1188,True,True,"Muscat, Oman; Dubai, UAE; Abu Dhabi, UAE; Riyadh is slightly out of the latitude range but Mecca and Jeddah are within the range in Saudi Arabia"
+4.0,0 to 10N,0.0,0,0,True,True,Muscat; Mumbai; Nairobi
+4.0,10S to 0,-10.0,0,3191,True,True,
+4.0,20S to 10S,-20.0,0,742,True,True,
+4.0,30S to 20S,-30.0,0,49010,True,True,
+4.0,40S to 30S,-40.0,0,0,True,True,
+4.0,50S to 40S,-50.0,0,0,True,True,
+4.0,60S to 50S,-60.0,0,0,True,True,
+4.0,70S to 60S,-70.0,0,0,True,True,
+4.0,80S to 70S,-80.0,0,0,True,True,
+4.0,90S to 80S,-90.0,0,0,True,True,
+3.5,80N to 90N,80.0,0,0,True,True,
+3.5,70N to 80N,70.0,0,0,True,True,
+3.5,60N to 70N,60.0,0,0,True,True,
+3.5,50N to 60N,50.0,0,0,True,True,Tabriz; Zanjan;  Ardabil
+3.5,40N to 50N,40.0,0,0,True,True,Tabriz; Rasht
+3.5,30N to 40N,30.0,0,1396,True,True,Tehran; Isfahan; Tabriz; Shiraz
+3.5,20N to 30N,20.0,0,321,True,True,Kerman; Bandar Abbas
+3.5,10N to 20N,10.0,0,0,True,True,None directly within 10N-20N and UTC+03:30
+3.5,0 to 10N,0.0,0,0,True,True,Khorramshahr; Abadan; Bandar-e Emam Khomeyni
+3.5,10S to 0,-10.0,0,0,True,True,
+3.5,20S to 10S,-20.0,0,0,True,True,
+3.5,30S to 20S,-30.0,0,0,True,True,
+3.5,40S to 30S,-40.0,0,0,True,True,
+3.5,50S to 40S,-50.0,0,0,True,True,
+3.5,60S to 50S,-60.0,0,0,True,True,
+3.5,70S to 60S,-70.0,0,0,True,True,
+3.5,80S to 70S,-80.0,0,0,True,True,
+3.5,90S to 80S,-90.0,0,0,True,True,
+3.0,80N to 90N,80.0,0,0,True,True,
+3.0,70N to 80N,70.0,0,1,True,True,
+3.0,60N to 70N,60.0,200000,2405,True,True,Murmansk; Tromsø; Svalbard
+3.0,50N to 60N,50.0,20000000,39616,True,True,Moscow; Minsk; Kiev
+3.0,40N to 50N,40.0,0,15306,True,True,Istanbul; Athens; Bucharest
+3.0,30N to 40N,30.0,0,62993,True,True,Istanbul; Cairo; Athens; Ankara; Beirut
+3.0,20N to 30N,20.0,0,35404,True,True,Riyadh; Baghdad; Kuwait City; Doha
+3.0,10N to 20N,10.0,0,5746,True,True,Addis Ababa; Nairobi; Kampala; Mogadishu; Sana'a
+3.0,0 to 10N,0.0,0,167923,True,True,Nairobi; Addis Ababa; Djibouti City
+3.0,10S to 0,-10.0,1000000,239216,True,True,Nairobi; Dar es Salaam; Mombasa
+3.0,20S to 10S,-20.0,0,67399,True,True,"Antananarivo, Madagascar; Toamasina, Madagascar"
+3.0,30S to 20S,-30.0,0,33770,True,True,
+3.0,40S to 30S,-40.0,0,0,True,True,Comodoro Rivadavia; Port Elizabeth (metropolitan area partially within)
+3.0,50S to 40S,-50.0,0,0,True,True,
+3.0,60S to 50S,-60.0,0,0,True,True,
+3.0,70S to 60S,-70.0,0,0,True,True,
+3.0,80S to 70S,-80.0,0,0,True,True,
+3.0,90S to 80S,-90.0,0,0,True,True,
+2.0,80N to 90N,80.0,0,0,True,True,
+2.0,70N to 80N,70.0,0,9,True,True,
+2.0,60N to 70N,60.0,0,193178,True,True,
+2.0,50N to 60N,50.0,1000000,226572,True,True,Oslo; Stockholm; Helsinki
+2.0,40N to 50N,40.0,0,1086207,True,True,Athens; Istanbul; Cairo; Beirut; Damascus
+2.0,30N to 40N,30.0,1000000,236177,True,True,Cairo; Beirut; Damascus; Amman; Tel Aviv
+2.0,20N to 30N,20.0,0,23900,True,True,Cairo; Alexandria; Tripoli; Benghazi; Amman
+2.0,10N to 20N,10.0,0,1513,True,True,Khartoum; Juba; Asmara
+2.0,0 to 10N,0.0,0,27138,True,True,Kinshasa; Kisangani; Mbandaka
+2.0,10S to 0,-10.0,0,132400,True,True,
+2.0,20S to 10S,-20.0,0,266730,True,True,Johannesburg; Pretoria
+2.0,30S to 20S,-30.0,0,749118,True,True,"Cape Town does not fall exactly within these latitudes but is nearby; Parts of Namibia and Botswana might be considered but are mostly outside the specified latitudes; In South America, cities like Porto Alegre in Brazil and parts of Uruguay could fit the latitude criteria"
+2.0,40S to 30S,-40.0,2500000,242252,True,True,Johannesburg; Pretoria
+2.0,50S to 40S,-50.0,0,0,True,True,
+2.0,60S to 50S,-60.0,0,0,True,True,
+2.0,70S to 60S,-70.0,0,0,True,True,
+2.0,80S to 70S,-80.0,0,0,True,True,
+2.0,90S to 80S,-90.0,0,0,True,True,
+1.0,80N to 90N,80.0,0,0,True,True,
+1.0,70N to 80N,70.0,0,1643,True,True,
+1.0,60N to 70N,60.0,200000,140637,True,True,"Tromsø, Norway; Narvik, Norway; Kiruna, Sweden; Rovaniemi, Finland"
+1.0,50N to 60N,50.0,0,3349058,True,True,London; Paris; Amsterdam; Berlin; Copenhagen; Oslo; Stockholm
+1.0,40N to 50N,40.0,0,5217540,True,True,Paris; Lyon; Bordeaux; Toulouse; Barcelona; Milan; Turin; Zagreb
+1.0,30N to 40N,30.0,100000,603178,True,True,Rabat; Casablanca; Tangier; Algiers; Oran; Tunis; Sfax; Seville; Granada; Malaga
+1.0,20N to 30N,20.0,0,154,True,True,"None notable in the specified latitudes; However, cities like Tripoli (Libya), Benghazi (Libya), and Algiers (Algeria) are nearby but outside the specified latitudes"
+1.0,10N to 20N,10.0,0,188277,True,True,Dakar; Bamako; Niamey; N'Djamena
+1.0,0 to 10N,0.0,0,469996,True,True,Libreville; Brazzaville; Kinshasa; Yaoundé; Malabo; São Tomé
+1.0,10S to 0,-10.0,1000000,164165,True,True,Macapá; Santarém; Manaus
+1.0,20S to 10S,-20.0,0,83705,True,True,
+1.0,30S to 20S,-30.0,0,0,True,True,Windhoek (Namibia); Gaborone (Botswana); Mbabane (Eswatini)
+1.0,40S to 30S,-40.0,0,0,True,True,No major cities fall within both UTC+01:00 and the latitude range of 40S to 30S.
+1.0,50S to 40S,-50.0,0,0,True,True,
+1.0,60S to 50S,-60.0,0,0,True,True,
+1.0,70S to 60S,-70.0,0,0,True,True,
+1.0,80S to 70S,-80.0,0,0,True,True,
+1.0,90S to 80S,-90.0,0,0,True,True,
+0.0,80N to 90N,80.0,0,0,True,True,
+0.0,70N to 80N,70.0,0,0,True,True,
+0.0,60N to 70N,60.0,20000,6810,True,True,Reykjavik; Tromsø; Bodø; Harstad; Longyearbyen
+0.0,50N to 60N,50.0,25000000,2931786,True,True,London; Dublin; Paris; Brussels; Amsterdam
+0.0,40N to 50N,40.0,20000000,161216,True,True,London; Dublin; Lisbon
+0.0,30N to 40N,30.0,0,185978,True,True,"Lisbon, Portugal; Casablanca, Morocco (though not fully in the specified latitudes, it's a significant city near this range); Parts of Western Sahara and Mauritania"
+0.0,20N to 30N,20.0,0,43292,True,True,Dakar; Nouakchott; El Aaiún
+0.0,10N to 20N,10.0,0,66260,True,True,Nouakchott; Timbuktu
+0.0,0 to 10N,0.0,1000000,269146,True,True,Accra; Lomé; Cotonou; Lagos
+0.0,10S to 0,-10.0,0,29,True,True,None significant in the specified latitudes and timezone
+0.0,20S to 10S,-20.0,0,114,True,True,
+0.0,30S to 20S,-30.0,0,0,True,True,
+0.0,40S to 30S,-40.0,0,10,True,True,
+0.0,50S to 40S,-50.0,0,0,True,True,
+0.0,60S to 50S,-60.0,0,0,True,True,
+0.0,70S to 60S,-70.0,0,0,True,True,
+0.0,80S to 70S,-80.0,0,0,True,True,
+0.0,90S to 80S,-90.0,0,0,True,True,
+-1.0,80N to 90N,80.0,0,0,True,True,
+-1.0,70N to 80N,70.0,0,0,True,True,
+-1.0,60N to 70N,60.0,0,0,True,True,
+-1.0,50N to 60N,50.0,0,0,True,True,
+-1.0,40N to 50N,40.0,0,0,True,True,
+-1.0,30N to 40N,30.0,0,7599,True,True,Praia; Mindelo
+-1.0,20N to 30N,20.0,150000,0,True,True,Praia; Mindelo
+-1.0,10N to 20N,10.0,150000,8187,True,True,Praia; Mindelo
+-1.0,0 to 10N,0.0,0,0,True,True,Praia; Mindelo
+-1.0,10S to 0,-10.0,200,0,True,True,Georgetown (Ascension Island)
+-1.0,20S to 10S,-20.0,0,0,True,True,
+-1.0,30S to 20S,-30.0,0,0,True,True,
+-1.0,40S to 30S,-40.0,0,0,True,True,Stanley (Falkland Islands)
+-1.0,50S to 40S,-50.0,0,0,True,True,
+-1.0,60S to 50S,-60.0,0,0,True,True,
+-1.0,70S to 60S,-70.0,0,0,True,True,
+-1.0,80S to 70S,-80.0,0,0,True,True,
+-1.0,90S to 80S,-90.0,0,0,True,True,
+-1.5,80N to 90N,80.0,0,0,False,True,
+-1.5,70N to 80N,70.0,0,0,False,True,
+-1.5,60N to 70N,60.0,0,0,False,True,
+-1.5,50N to 60N,50.0,0,0,False,True,
+-1.5,40N to 50N,40.0,0,0,False,True,
+-1.5,30N to 40N,30.0,0,0,False,True,
+-1.5,20N to 30N,20.0,0,0,False,True,
+-1.5,10N to 20N,10.0,0,0,False,True,
+-1.5,0 to 10N,0.0,0,0,False,True,
+-1.5,10S to 0,-10.0,0,0,False,True,
+-1.5,20S to 10S,-20.0,0,0,False,True,
+-1.5,30S to 20S,-30.0,0,0,False,True,
+-1.5,40S to 30S,-40.0,0,0,False,True,
+-1.5,50S to 40S,-50.0,0,0,False,True,
+-1.5,60S to 50S,-60.0,0,0,False,True,
+-1.5,70S to 60S,-70.0,0,0,False,True,
+-1.5,80S to 70S,-80.0,0,0,False,True,
+-1.5,90S to 80S,-90.0,0,0,False,True,
+-2.0,80N to 90N,80.0,0,0,True,True,
+-2.0,70N to 80N,70.0,0,108,True,True,
+-2.0,60N to 70N,60.0,0,2005,True,True,
+-2.0,50N to 60N,50.0,0,0,True,True,
+-2.0,40N to 50N,40.0,0,0,True,True,
+-2.0,30N to 40N,30.0,0,0,True,True,
+-2.0,20N to 30N,20.0,0,0,True,True,
+-2.0,10N to 20N,10.0,0,0,True,True,
+-2.0,0 to 10N,0.0,0,0,True,True,
+-2.0,10S to 0,-10.0,100000,91,True,True,Fernando de Noronha (Brazil); Natal (Brazil)
+-2.0,20S to 10S,-20.0,0,0,True,True,Vila dos Remédios (Fernando de Noronha); King Edward Point (South Georgia)
+-2.0,30S to 20S,-30.0,0,0,True,True,
+-2.0,40S to 30S,-40.0,0,0,True,True,
+-2.0,50S to 40S,-50.0,0,0,True,True,
+-2.0,60S to 50S,-60.0,0,0,True,True,
+-2.0,70S to 60S,-70.0,0,0,True,True,
+-2.0,80S to 70S,-80.0,0,0,True,True,
+-2.0,90S to 80S,-90.0,0,0,True,True,
+-2.5,80N to 90N,80.0,0,0,False,True,
+-2.5,70N to 80N,70.0,0,0,False,True,
+-2.5,60N to 70N,60.0,0,0,False,True,St. John's; Corner Brook
+-2.5,50N to 60N,50.0,150000,0,False,True,St. John's; Mount Pearl
+-2.5,40N to 50N,40.0,0,0,False,True,St. John's
+-2.5,30N to 40N,30.0,0,0,False,True,
+-2.5,20N to 30N,20.0,0,0,False,True,
+-2.5,10N to 20N,10.0,0,0,False,True,
+-2.5,0 to 10N,0.0,0,0,False,True,
+-2.5,10S to 0,-10.0,0,0,False,True,
+-2.5,20S to 10S,-20.0,0,0,False,True,
+-2.5,30S to 20S,-30.0,0,0,False,True,
+-2.5,40S to 30S,-40.0,0,0,False,True,
+-2.5,50S to 40S,-50.0,0,0,False,True,
+-2.5,60S to 50S,-60.0,0,0,False,True,
+-2.5,70S to 60S,-70.0,0,0,False,True,
+-2.5,80S to 70S,-80.0,0,0,False,True,
+-2.5,90S to 80S,-90.0,0,0,False,True,
+-3.0,80N to 90N,80.0,0,0,True,True,
+-3.0,70N to 80N,70.0,0,0,True,True,
+-3.0,60N to 70N,60.0,0,0,True,True,
+-3.0,50N to 60N,50.0,150000,0,True,True,St. John's; Happy Valley-Goose Bay
+-3.0,40N to 50N,40.0,0,149,True,True,
+-3.0,30N to 40N,30.0,0,0,True,True,
+-3.0,20N to 30N,20.0,0,0,True,True,"Natal, Brazil"
+-3.0,10N to 20N,10.0,0,0,True,True,None notable within the specific latitude range
+-3.0,0 to 10N,0.0,0,43571,True,True,Macapá; Cayenne; Paramaribo; Georgetown
+-3.0,10S to 0,-10.0,1000000,1586176,True,True,Macapá; Belém; Manaus; Cayenne
+-3.0,20S to 10S,-20.0,10000000,1339977,True,True,Salvador; Maceió; Recife
+-3.0,30S to 20S,-30.0,0,3610430,True,True,"Buenos Aires is outside this latitude but Montevideo, Uruguay is at 34S which is slightly outside our target; Parts of the Brazilian states of Rio Grande do Sul and Santa Catarina fall within these latitudes"
+-3.0,40S to 30S,-40.0,0,2080227,True,True,Buenos Aires; Montevideo; Curitiba; Porto Alegre
+-3.0,50S to 40S,-50.0,0,98335,True,True,
+-3.0,60S to 50S,-60.0,0,20733,True,True,
+-3.0,70S to 60S,-70.0,0,0,True,True,
+-3.0,80S to 70S,-80.0,0,0,True,True,
+-3.0,90S to 80S,-90.0,0,0,True,True,
+-3.5,80N to 90N,80.0,0,0,True,True,
+-3.5,70N to 80N,70.0,0,0,True,True,
+-3.5,60N to 70N,60.0,0,0,True,True,St. John's; Corner Brook
+-3.5,50N to 60N,50.0,150000,590,True,True,St. John's; Mount Pearl; Conception Bay South
+-3.5,40N to 50N,40.0,150000,17226,True,True,St. John's; Mount Pearl; Conception Bay South
+-3.5,30N to 40N,30.0,0,0,True,True,
+-3.5,20N to 30N,20.0,0,0,True,True,St. John's; Corner Brook
+-3.5,10N to 20N,10.0,0,0,True,True,St. John's
+-3.5,0 to 10N,0.0,0,0,True,True,St. John's
+-3.5,10S to 0,-10.0,0,0,True,True,
+-3.5,20S to 10S,-20.0,0,0,True,True,
+-3.5,30S to 20S,-30.0,0,0,True,True,
+-3.5,40S to 30S,-40.0,0,0,True,True,St. John's
+-3.5,50S to 40S,-50.0,0,0,True,True,
+-3.5,60S to 50S,-60.0,0,0,True,True,
+-3.5,70S to 60S,-70.0,0,0,True,True,
+-3.5,80S to 70S,-80.0,0,0,True,True,
+-3.5,90S to 80S,-90.0,0,0,True,True,
+-4.0,80N to 90N,80.0,0,0,True,True,
+-4.0,70N to 80N,70.0,0,27,True,True,
+-4.0,60N to 70N,60.0,0,0,True,True,
+-4.0,50N to 60N,50.0,250000,1110,True,True,St. John's; Corner Brook
+-4.0,40N to 50N,40.0,500000,67647,True,True,"St. John's, Newfoundland and Labrador; Halifax, Nova Scotia"
+-4.0,30N to 40N,30.0,0,1481,True,True,
+-4.0,20N to 30N,20.0,1000000,0,True,True,"San Juan, Puerto Rico; Santo Domingo, Dominican Republic; Nassau, Bahamas; Bridgetown, Barbados"
+-4.0,10N to 20N,10.0,0,571277,True,True,"St. John's, Antigua and Barbuda; The Valley, Anguilla; Road Town, British Virgin Islands"
+-4.0,0 to 10N,0.0,15000,139037,True,True,Basseterre (St. Kitts and Nevis); Charlestown (Nevis); Road Town (British Virgin Islands); The Valley (Anguilla)
+-4.0,10S to 0,-10.0,0,160562,True,True,
+-4.0,20S to 10S,-20.0,0,402637,True,True,
+-4.0,30S to 20S,-30.0,0,102567,True,True,
+-4.0,40S to 30S,-40.0,0,0,True,True,Stanley (Falkland Islands)
+-4.0,50S to 40S,-50.0,0,0,True,True,
+-4.0,60S to 50S,-60.0,0,0,True,True,
+-4.0,70S to 60S,-70.0,0,0,True,True,
+-4.0,80S to 70S,-80.0,0,0,True,True,
+-4.0,90S to 80S,-90.0,0,0,True,True,
+-4.5,80N to 90N,80.0,0,0,False,True,
+-4.5,70N to 80N,70.0,0,0,False,True,
+-4.5,60N to 70N,60.0,0,0,False,True,
+-4.5,50N to 60N,50.0,0,0,False,True,
+-4.5,40N to 50N,40.0,0,0,False,True,
+-4.5,30N to 40N,30.0,0,0,False,True,Caracas; Maracay; Valencia
+-4.5,20N to 30N,20.0,0,0,False,True,Caracas; Maracaibo; Barquisimeto
+-4.5,10N to 20N,10.0,0,0,False,True,Caracas
+-4.5,0 to 10N,0.0,0,0,False,True,Caracas; Maracaibo; Barquisimeto
+-4.5,10S to 0,-10.0,0,0,False,True,
+-4.5,20S to 10S,-20.0,0,0,False,True,
+-4.5,30S to 20S,-30.0,0,0,False,True,
+-4.5,40S to 30S,-40.0,0,0,False,True,Comodoro Rivadavia (Argentina); Rio Gallegos (Argentina)
+-4.5,50S to 40S,-50.0,0,0,False,True,
+-4.5,60S to 50S,-60.0,0,0,False,True,
+-4.5,70S to 60S,-70.0,0,0,False,True,
+-4.5,80S to 70S,-80.0,0,0,False,True,
+-4.5,90S to 80S,-90.0,0,0,False,True,
+-5.0,80N to 90N,80.0,0,0,True,True,
+-5.0,70N to 80N,70.0,0,113,True,True,
+-5.0,60N to 70N,60.0,0,799,True,True,"Kuujjuaq, Quebec; Inukjuak, Quebec; Igloolik, Nunavut; Hall Beach, Nunavut"
+-5.0,50N to 60N,50.0,2500000,14087,True,True,Quebec City; Montreal; Ottawa
+-5.0,40N to 50N,40.0,10000000,3657765,True,True,New York City; Boston; Philadelphia; Toronto; Montreal; Baltimore
+-5.0,30N to 40N,30.0,0,2575456,True,True,New York City; Philadelphia; Washington D.C.; Nashville; Charlotte
+-5.0,20N to 30N,20.0,0,850367,True,True,"Nassau, Bahamas; Miami, Florida; Key West, Florida; Santiago de Cuba, Cuba; Port-au-Prince, Haiti; Santo Domingo, Dominican Republic"
+-5.0,10N to 20N,10.0,0,443606,True,True,Panama City; San Jose; Havana
+-5.0,0 to 10N,0.0,1000000,1405980,True,True,Guayaquil; Manta; Esmeraldas
+-5.0,10S to 0,-10.0,0,877371,True,True,Bogota; Quito; Lima
+-5.0,20S to 10S,-20.0,10000000,742742,True,True,Lima; Quito; Bogota
+-5.0,30S to 20S,-30.0,0,268,True,True,There are no major cities directly within these coordinates that fit the criteria.
+-5.0,40S to 30S,-40.0,0,0,True,True,
+-5.0,50S to 40S,-50.0,0,0,True,True,
+-5.0,60S to 50S,-60.0,0,0,True,True,
+-5.0,70S to 60S,-70.0,0,0,True,True,
+-5.0,80S to 70S,-80.0,0,0,True,True,
+-5.0,90S to 80S,-90.0,0,0,True,True,
+-6.0,80N to 90N,80.0,0,0,True,True,
+-6.0,70N to 80N,70.0,500,63,True,True,"Alert, Nunavut; Longyearbyen, Svalbard; Ilulissat"
+-6.0,60N to 70N,60.0,5000,1787,True,True,"Yellowknife, Canada; Whitehorse, Canada; Inuvik, Canada; Sisimiut, Greenland; Ilulissat, Greenland"
+-6.0,50N to 60N,50.0,750000,206384,True,True,"Winnipeg, Manitoba, Canada; Regina, Saskatchewan, Canada; Saskatoon, Saskatchewan, Canada; Prince Albert, Saskatchewan, Canada; Fargo, North Dakota, USA; Grand Forks, North Dakota, USA"
+-6.0,40N to 50N,40.0,3410000,1189799,True,True,"Chicago, Illinois, USA; Milwaukee, Wisconsin, USA; Minneapolis, Minnesota, USA; Kansas City, Missouri, USA; Des Moines, Iowa, USA; Omaha, Nebraska, USA; Winnipeg, Manitoba, Canada; Regina, Saskatchewan, Canada"
+-6.0,30N to 40N,30.0,10000000,2116863,True,True,Mexico City; Monterrey; Guadalajara; San Antonio; Austin
+-6.0,20N to 30N,20.0,12500000,2482125,True,True,Mexico City; Guadalajara; Monterrey; San Antonio; Houston
+-6.0,10N to 20N,10.0,1500000,3892735,True,True,"San José, Costa Rica; Managua, Nicaragua; Tegucigalpa, Honduras; Guatemala City, Guatemala; Belize City, Belize"
+-6.0,0 to 10N,0.0,1500000,41179,True,True,"Panama City, Panama; San José, Costa Rica; Quito, Ecuador"
+-6.0,10S to 0,-10.0,100000,1030,True,True,Quito; Guayaquil; Manta; Puerto Ayora
+-6.0,20S to 10S,-20.0,1500000,0,True,True,Quito; Lima (peripherally); Cuenca; Loja
+-6.0,30S to 20S,-30.0,1000000,0,True,True,Santiago; Mendoza; Valparaíso
+-6.0,40S to 30S,-40.0,1500000,0,True,True,Santiago; Mendoza; Valparaíso
+-6.0,50S to 40S,-50.0,150000,0,True,True,Punta Arenas; Ushuaia
+-6.0,60S to 50S,-60.0,0,0,True,True,
+-6.0,70S to 60S,-70.0,0,0,True,True,Villa Las Estrellas (Chile); Esperanza Base (Argentina); Presidente Eduardo Frei Montalva Base (Chile)
+-6.0,80S to 70S,-80.0,0,0,True,True,
+-6.0,90S to 80S,-90.0,0,0,True,True,
+-7.0,80N to 90N,80.0,0,0,True,True,
+-7.0,70N to 80N,70.0,150,0,True,True,Yellowknife; Inuvik; Sisimiut
+-7.0,60N to 70N,60.0,150000,1853,True,True,Fairbanks; Whitehorse; Yellowknife
+-7.0,50N to 60N,50.0,1340000,26126,True,True,Calgary; Edmonton; Grande Prairie; Boise; Butte
+-7.0,40N to 50N,40.0,1200000,457048,True,True,"Boise, Idaho; Helena, Montana; Calgary, Alberta"
+-7.0,30N to 40N,30.0,2500000,723552,True,True,"Phoenix, Arizona; Albuquerque, New Mexico; Denver, Colorado"
+-7.0,20N to 30N,20.0,378000,311425,True,True,"Phoenix, Arizona; Tucson, Arizona; Hermosillo, Mexico"
+-7.0,10N to 20N,10.0,0,0,True,True,Mexico City; San Jose; Panama City
+-7.0,0 to 10N,0.0,0,0,True,True,None
+-7.0,10S to 0,-10.0,0,0,True,True,
+-7.0,20S to 10S,-20.0,0,0,True,True,Phoenix; Denver; Salt Lake City
+-7.0,30S to 20S,-30.0,0,0,True,True,
+-7.0,40S to 30S,-40.0,0,0,True,True,
+-7.0,50S to 40S,-50.0,0,0,True,True,
+-7.0,60S to 50S,-60.0,0,0,True,True,
+-7.0,70S to 60S,-70.0,0,0,True,True,
+-7.0,80S to 70S,-80.0,0,0,True,True,
+-7.0,90S to 80S,-90.0,0,0,True,True,
+-8.0,80N to 90N,80.0,0,0,True,True,
+-8.0,70N to 80N,70.0,0,0,True,True,
+-8.0,60N to 70N,60.0,0,0,True,True,"Utqiagvik (formerly known as Barrow), Alaska; Other small towns or villages in northern Alaska"
+-8.0,50N to 60N,50.0,1500000,0,True,True,Vancouver; Victoria
+-8.0,40N to 50N,40.0,0,515771,True,True,San Francisco; Portland; Seattle; Vancouver
+-8.0,30N to 40N,30.0,10000000,1824006,True,True,Los Angeles; San Francisco; Seattle; Portland
+-8.0,20N to 30N,20.0,0,234,True,True,Los Angeles; San Diego; Tijuana; Phoenix
+-8.0,10N to 20N,10.0,0,0,True,True,Mexicali; Tijuana
+-8.0,0 to 10N,0.0,0,0,True,True,None directly within both constraints
+-8.0,10S to 0,-10.0,0,0,True,True,
+-8.0,20S to 10S,-20.0,0,0,True,True,
+-8.0,30S to 20S,-30.0,0,3,True,True,
+-8.0,40S to 30S,-40.0,0,0,True,True,
+-8.0,50S to 40S,-50.0,0,0,True,True,Punta Arenas; Ushuaia
+-8.0,60S to 50S,-60.0,0,0,True,True,
+-8.0,70S to 60S,-70.0,0,0,True,True,
+-8.0,80S to 70S,-80.0,0,0,True,True,
+-8.0,90S to 80S,-90.0,0,0,True,True,
+-9.0,80N to 90N,80.0,0,0,True,True,
+-9.0,70N to 80N,70.0,0,390,True,True,
+-9.0,60N to 70N,60.0,0,26985,True,True,Fairbanks; Utqiagvik (Barrow)
+-9.0,50N to 60N,50.0,0,5075,True,True,Juneau; Sitka
+-9.0,40N to 50N,40.0,15000,0,True,True,Juneau; Sitka; Petersburg
+-9.0,30N to 40N,30.0,0,0,True,True,Adak; Unalaska
+-9.0,20N to 30N,20.0,0,0,True,True,Adak; Dutch Harbor
+-9.0,10N to 20N,10.0,0,0,True,True,
+-9.0,0 to 10N,0.0,0,0,True,True,
+-9.0,10S to 0,-10.0,0,0,True,True,
+-9.0,20S to 10S,-20.0,0,0,True,True,
+-9.0,30S to 20S,-30.0,0,64,True,True,Rikitea; Hanga Roa
+-9.0,40S to 30S,-40.0,0,0,True,True,
+-9.0,50S to 40S,-50.0,0,0,True,True,
+-9.0,60S to 50S,-60.0,0,0,True,True,
+-9.0,70S to 60S,-70.0,0,0,True,True,
+-9.0,80S to 70S,-80.0,0,0,True,True,
+-9.0,90S to 80S,-90.0,0,0,True,True,
+-9.5,10S to 0,-10.0,0,198,True,False,
+-9.5,20S to 10S,-20.0,0,15,True,False,
+-10.0,80N to 90N,80.0,0,0,True,True,
+-10.0,70N to 80N,70.0,0,0,True,True,
+-10.0,60N to 70N,60.0,0,0,True,True,
+-10.0,50N to 60N,50.0,0,26,True,True,
+-10.0,40N to 50N,40.0,0,0,True,True,Honolulu
+-10.0,30N to 40N,30.0,0,0,True,True,
+-10.0,20N to 30N,20.0,200000,52372,True,True,Honolulu
+-10.0,10N to 20N,10.0,0,7533,True,True,
+-10.0,0 to 10N,0.0,0,0,True,True,
+-10.0,10S to 0,-10.0,0,0,True,True,"Honolulu (note: while Honolulu is at a similar latitude, it is actually in the UTC-10:00 timezone during standard time, but observes daylight saving time as UTC-9:00)"
+-10.0,20S to 10S,-20.0,0,8206,True,True,Honolulu
+-10.0,30S to 20S,-30.0,0,219,True,True,Papeete
+-10.0,40S to 30S,-40.0,0,0,True,True,
+-10.0,50S to 40S,-50.0,0,0,True,True,
+-10.0,60S to 50S,-60.0,0,0,True,True,
+-10.0,70S to 60S,-70.0,0,0,True,True,
+-10.0,80S to 70S,-80.0,0,0,True,True,
+-10.0,90S to 80S,-90.0,0,0,True,True,
+-11.0,80N to 90N,80.0,0,0,True,True,
+-11.0,70N to 80N,70.0,0,0,True,True,
+-11.0,60N to 70N,60.0,0,0,True,True,
+-11.0,50N to 60N,50.0,0,0,True,True,
+-11.0,40N to 50N,40.0,0,0,True,True,
+-11.0,30N to 40N,30.0,0,0,True,True,
+-11.0,20N to 30N,20.0,0,0,True,True,
+-11.0,10N to 20N,10.0,0,0,True,True,Pago Pago
+-11.0,0 to 10N,0.0,0,0,True,True,Pago Pago; Apia
+-11.0,10S to 0,-10.0,0,0,True,True,
+-11.0,20S to 10S,-20.0,0,1704,True,True,None; Some small settlements or research stations might exist but no major cities
+-11.0,30S to 20S,-30.0,0,0,True,True,
+-11.0,40S to 30S,-40.0,0,0,True,True,
+-11.0,50S to 40S,-50.0,0,0,True,True,
+-11.0,60S to 50S,-60.0,0,0,True,True,
+-11.0,70S to 60S,-70.0,0,0,True,True,
+-11.0,80S to 70S,-80.0,0,0,True,True,
+-11.0,90S to 80S,-90.0,0,0,True,True,
+-12.0,80N to 90N,80.0,0,0,False,True,
+-12.0,70N to 80N,70.0,0,0,False,True,
+-12.0,60N to 70N,60.0,0,0,False,True,
+-12.0,50N to 60N,50.0,0,0,False,True,
+-12.0,40N to 50N,40.0,0,0,False,True,
+-12.0,30N to 40N,30.0,0,0,False,True,
+-12.0,20N to 30N,20.0,0,0,False,True,
+-12.0,10N to 20N,10.0,0,0,False,True,
+-12.0,0 to 10N,0.0,0,0,False,True,
+-12.0,10S to 0,-10.0,0,0,False,True,
+-12.0,20S to 10S,-20.0,0,0,False,True,
+-12.0,30S to 20S,-30.0,0,0,False,True,
+-12.0,40S to 30S,-40.0,0,0,False,True,
+-12.0,50S to 40S,-50.0,0,0,False,True,
+-12.0,60S to 50S,-60.0,0,0,False,True,
+-12.0,70S to 60S,-70.0,0,0,False,True,
+-12.0,80S to 70S,-80.0,0,0,False,True,
+-12.0,90S to 80S,-90.0,0,0,False,True,

@@ -1,0 +1,38 @@
+utc_offset,population,believing_households,santa_households,santa_households_low,santa_households_high,share,mean_lat,mean_lon,main_zones
+14.0,11704,920,147,42,322,2e-06,3.0,-158.55,Pacific/Kiritimati
+13.75,636,31,25,19,27,0.0,-43.95,-176.5,Pacific/Chatham
+13.0,5610695,285663,207017,156307,233461,0.003201,-39.08,169.77,Pacific/Auckland Pacific/Apia Pacific/Tongatapu
+12.0,1473961,93689,11438,3597,23398,0.000177,-12.78,168.42,Pacific/Fiji Pacific/Tarawa Pacific/Majuro
+11.0,19135437,1006430,658552,501112,736058,0.010183,-35.11,148.62,Australia/Sydney Australia/Melbourne Australia/Hobart
+10.5,1871060,92922,71922,55287,78984,0.001112,-34.83,138.65,Australia/Adelaide Australia/Broken_Hill
+10.0,19708830,1299030,277335,185370,380358,0.004288,-20.48,150.34,Australia/Brisbane Pacific/Port_Moresby Pacific/Guam
+9.5,267308,13275,10275,7898,11284,0.000159,-14.53,131.99,Australia/Darwin
+9.0,217896162,7940773,3170570,2066101,3805283,0.049025,35.62,134.76,Asia/Tokyo Asia/Seoul Asia/Jayapura
+8.75,104,5,4,3,4,0.0,-31.79,127.9,Australia/Eucla
+8.0,1635845273,79261969,4286162,1312005,8987313,0.066275,21.08,117.66,Asia/Shanghai Asia/Manila Asia/Taipei
+7.0,438879553,27383934,978476,278258,2034791,0.01513,10.59,106.32,Asia/Ho_Chi_Minh Asia/Bangkok Asia/Jakarta
+6.5,55271415,3601681,22209,3366,73424,0.000343,19.6,96.13,Asia/Yangon Indian/Cocos
+6.0,214627348,16010662,70852,15301,186384,0.001096,34.95,86.05,Asia/Urumqi Asia/Dhaka Asia/Bishkek
+5.75,29012144,2231155,8078,19,22421,0.000125,27.6,84.57,Asia/Kathmandu
+5.5,1499524778,93796493,2242249,663485,5585330,0.034671,19.85,81.75,Asia/Kolkata Asia/Colombo
+5.0,357727757,26797466,70574,1727,190398,0.001091,36.45,69.49,Asia/Karachi Asia/Yekaterinburg Asia/Almaty
+4.5,45230933,3861977,26,0,2013,0.0,34.79,64.69,Asia/Kabul
+4.0,45809217,2359558,121807,53278,220647,0.001883,6.67,55.44,Asia/Dubai Indian/Reunion Indian/Mauritius
+3.5,93230384,5716297,1716,1,11438,2.7e-05,33.91,52.29,Asia/Tehran
+3.0,742412601,57998491,669781,166109,1917020,0.010357,5.77,38.17,Africa/Nairobi Africa/Dar_es_Salaam Africa/Kampala
+2.0,590357643,46497418,3185194,1753748,5299301,0.049251,15.74,26.97,Africa/Johannesburg Europe/Bucharest Europe/Sofia
+1.0,905865325,60107428,10218354,6933993,13248040,0.158002,44.0,8.58,Europe/Paris Europe/Rome Europe/Berlin
+0.0,318039636,22861881,3664642,2718076,4490385,0.056665,47.12,-3.14,Europe/London Europe/Lisbon Europe/Dublin
+-1.0,758863,42190,15787,7833,23267,0.000244,26.51,-25.19,Atlantic/Cape_Verde Atlantic/Azores
+-2.0,57919,3416,2203,1343,2777,3.4e-05,62.54,-49.37,America/Nuuk America/Noronha America/Scoresbysund
+-3.0,276297821,15726008,8779599,5365799,11025609,0.135755,-21.99,-50.62,America/Sao_Paulo America/Fortaleza America/Argentina/Buenos_Aires
+-3.5,532198,22258,17816,13267,19365,0.000275,48.16,-54.38,America/St_Johns
+-4.0,76337086,4795156,1446345,726590,2087771,0.022364,2.63,-64.38,America/La_Paz America/Santo_Domingo America/Caracas
+-5.0,329427266,17653238,10568554,7396755,12202618,0.163417,25.93,-78.03,America/New_York America/Bogota America/Lima
+-6.0,274352371,16376566,9931965,7070013,11655343,0.153573,26.39,-95.61,America/Mexico_City America/Chicago America/Monterrey
+-7.0,40441209,2056261,1520005,1148976,1687260,0.023503,36.14,-110.74,America/Denver America/Phoenix America/Mazatlan
+-8.0,61870326,2950441,2340013,1817201,2533034,0.036183,37.67,-119.52,America/Los_Angeles America/Tijuana Pacific/Pitcairn
+-9.0,862165,40205,32513,25386,34983,0.000503,61.28,-149.04,America/Anchorage America/Juneau America/Nome
+-9.5,7004,332,213,132,302,3e-06,-9.41,-139.63,Pacific/Marquesas
+-10.0,1875264,87729,68356,52011,76490,0.001057,16.35,-156.47,Pacific/Honolulu Pacific/Tahiti Pacific/Rarotonga
+-11.0,47183,2881,1704,1084,2455,2.6e-05,-14.35,-170.68,Pacific/Pago_Pago Pacific/Niue
