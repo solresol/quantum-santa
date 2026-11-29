@@ -168,3 +168,87 @@ function hat(ctx, x, y, s, rot = 0, a = 1) {
   ctx.beginPath(); ctx.arc(0.76, -0.44, 0.17, 0, Math.PI * 2); ctx.fill();
   ctx.restore();
 }
+
+// --- small icons and layout helpers shared by the scenes ---------------------------------
+const SERIF = { family: F.serif, italic: true, weight: 400, size: 68, ls: 0 };
+const HEAD = { x: 112, y: 112, size: 52 };
+// headline row above the map; fades in at a, out by b
+function headline(ctx, t, a, b, runs, o = {}) {
+  const al = env(t, a, b, 0.4, 0.3); if (al <= 0.003) return;
+  const u = prog(t, a, a + 0.4, E.out3);
+  rich(ctx, runs, o.x ?? HEAD.x, (o.y ?? HEAD.y) + (1 - u) * 14, { size: HEAD.size, weight: 700, ls: -1.6, alpha: al, ...o });
+}
+function headRight(ctx, t, a, b, runs, o = {}) {
+  const al = env(t, a, b, 0.4, 0.3); if (al <= 0.003) return;
+  rich(ctx, runs, 1808, HEAD.y - 2, { family: F.mono, size: 30, weight: 500, align: 'right', alpha: al, color: C.dim, ...o });
+}
+// a labelled pill; anchor is its left edge unless o.align is 'center' or 'right'
+function chip(ctx, label, x, y, a = 1, o = {}) {
+  if (a <= 0.003) return 0;
+  const st = { family: F.mono, size: o.size || 24, weight: 600 };
+  const w = mw(ctx, label, st) + 32, h = (o.size || 24) + 22, col = o.color || C.teal;
+  const x0 = o.align === 'center' ? x - w / 2 : o.align === 'right' ? x - w : x;
+  ctx.save(); ctx.globalAlpha *= a;
+  rr(ctx, x0, y - h / 2, w, h, h / 2); ctx.fillStyle = rgba('#050A1E', 0.9); ctx.fill();
+  ctx.strokeStyle = rgba(col, 0.85); ctx.lineWidth = 1.5; ctx.stroke();
+  txt(ctx, label, x0 + 16, y + (o.size || 24) * 0.36, { ...st, color: col });
+  ctx.restore();
+  return w;
+}
+function house(ctx, x, y, s, a = 1, o = {}) {              // (x, y) is the middle of the ground line
+  if (a <= 0.003) return;
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = o.fill || '#1B2A66'; ctx.strokeStyle = o.stroke || '#7F92E8'; ctx.lineWidth = 0.05; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.rect(0.22, -1.15, 0.16, 0.42); ctx.fill(); ctx.stroke();                      // chimney
+  ctx.beginPath(); ctx.moveTo(-0.5, 0); ctx.lineTo(-0.5, -0.62); ctx.lineTo(0, -1.08); ctx.lineTo(0.5, -0.62); ctx.lineTo(0.5, 0); ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = rgba(C.gold, o.lit ?? 0.9); ctx.fillRect(-0.14, -0.5, 0.28, 0.26);                 // window
+  ctx.restore();
+}
+function gift(ctx, x, y, s, a = 1) {                       // (x, y) is the middle of the base
+  if (a <= 0.003) return;
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = C.red; rr(ctx, -0.5, -0.8, 1, 0.8, 0.08); ctx.fill();
+  ctx.fillStyle = '#FFF7EE'; ctx.fillRect(-0.09, -0.8, 0.18, 0.8); ctx.fillRect(-0.5, -0.5, 1, 0.14);
+  ctx.strokeStyle = '#FFF7EE'; ctx.lineWidth = 0.09; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(0, -0.8); ctx.quadraticCurveTo(-0.4, -1.25, -0.3, -0.84); ctx.moveTo(0, -0.8); ctx.quadraticCurveTo(0.4, -1.25, 0.3, -0.84); ctx.stroke();
+  ctx.restore();
+}
+// an eye that is watching (open = 1) or asleep (open = 0); s is its half-width
+function eye(ctx, x, y, s, open, a = 1, color = C.ink) {
+  if (a <= 0.003) return;
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y);
+  ctx.strokeStyle = color; ctx.lineWidth = Math.max(3, s * 0.06); ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  if (open > 0.1) {
+    const eh = s * 0.56 * open, p = new Path2D();
+    p.moveTo(-s, 0); p.quadraticCurveTo(0, -eh * 1.75, s, 0); p.quadraticCurveTo(0, eh * 1.75, -s, 0); p.closePath();
+    ctx.fillStyle = '#0B1230'; ctx.fill(p);
+    ctx.save(); ctx.clip(p);
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(0, 0, s * 0.38, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#0B1230'; ctx.beginPath(); ctx.arc(0, 0, s * 0.17, 0, 6.283); ctx.fill();
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(s * 0.09, -s * 0.09, s * 0.05, 0, 6.283); ctx.fill();
+    ctx.restore(); ctx.stroke(p);
+  } else {
+    ctx.beginPath(); ctx.moveTo(-s, -s * 0.04); ctx.quadraticCurveTo(0, s * 0.46, s, -s * 0.04); ctx.stroke();
+    for (let k = -2; k <= 2; k++) {
+      const u = k / 2.6, lx = u * s, ly = -s * 0.04 + s * 0.25 * (1 - u * u);
+      ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx + k * s * 0.07, ly + s * 0.24); ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+function arrow(ctx, x0, y0, x1, y1, color, w = 3, a = 1) {
+  if (a <= 0.003) return;
+  const ang = Math.atan2(y1 - y0, x1 - x0), h = 6 + w * 3;
+  ctx.save(); ctx.globalAlpha *= a; ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = w; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - Math.cos(ang) * h * 0.7, y1 - Math.sin(ang) * h * 0.7); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - h * Math.cos(ang - 0.42), y1 - h * Math.sin(ang - 0.42)); ctx.lineTo(x1 - h * Math.cos(ang + 0.42), y1 - h * Math.sin(ang + 0.42)); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+// big centred statement with words rising in on their spoken times
+function statement(ctx, t, segId, firstWord, runs, x, y, o = {}) {
+  const w = SEG[segId].words;
+  let i = firstWord;
+  const times = runs.map(r => { const tt = w[Math.min(i, w.length - 1)].s - 0.06; i += r.n ?? r.t.trim().split(/\s+/).length; return tt; });
+  rich(ctx, rising(t, runs, times, 0.36, o.rise ?? 24), x, y, { align: 'center', ...o });
+}

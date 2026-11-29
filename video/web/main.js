@@ -2,10 +2,7 @@
 // Timeline: renderAt(t) paints the complete frame for time t (seconds).
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
-const SCENES = [
-  sceneGlobe, sceneHook, sceneMidnight, sceneWave, sceneWhatIf,
-  ...(window.SCENES2 || []), ...(window.SCENES3 || []),
-];
+const SCENES = [...(window.SCENES_A || []), ...(window.SCENES_B || []), ...(window.SCENES_C || []), ...(window.SCENES_D || []), ...(window.SCENES_E || [])];
 
 window.renderAt = (t, opt = {}) => {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -24,8 +21,7 @@ window.ready = (async () => {
   await Promise.all(fonts.map(f => document.fonts.load(f)));
   const [w110, w50] = await Promise.all(['110m', '50m'].map(r => fetch(`/node_modules/world-atlas/countries-${r}.json`).then(x => x.json())));
   initGrain(); initGlobe(w110); initMap(w110, w50);
-  if (window.initScenes2) initScenes2();
-  if (window.initScenes3) initScenes3();
+  await initLayers();
   return TIMING.total;
 })();
 

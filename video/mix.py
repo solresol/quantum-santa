@@ -45,19 +45,17 @@ fade = np.clip(t / 0.25, 0, 1) * np.clip((TOTAL - t) / 1.6, 0, 1)
 music *= (duck * swell * fade)[:, None]
 
 # --- sound effects: (file, cue time, peak level dB, align-to-onset)
-zero = wt("midnight", "midnight", 0, "e") + 0.12
 cues = [
-    ("tick", zero - 2, -21, True), ("tick", zero - 1, -21, True), ("chime", zero, -17, True),
-    ("impact", wt("midnight", "instant") - 0.9, -17, False),
-    ("bloom", wt("wave", "wave") - 0.15, -18, False),
-    ("typing", SEG["llm"]["s"] + 0.1, -24, False),
-    ("thump", wt("llm", "Seven"), -13, True),
-    ("sparkle", wt("makefile", "The", 1) - 0.1, -22, False),
-    ("thump", wt("errors", "uninhabited") + 0.25, -14, True),
-    ("thump", wt("errors", "zero", 0), -13, True), ("thump", wt("errors", "zero", 1), -13, True),
-    ("boom", wt("superpos", "Santa"), -12, True),
-    ("chime", wt("insight", "model", 1), -19, True),
-    ("bells", SEG["outro"]["s"] - 0.1, -19, False),
+    ("boom", wt("hook2", "twenty-four"), -14, True), ("bloom", wt("hook2", "wave") - 0.15, -19, False),
+    ("sparkle", wt("census", "evidence"), -24, False), ("chime", wt("count", "sixty-five"), -19, True),
+    ("impact", wt("hops", "twenty-four") - 0.9, -18, False),
+    ("thump", wt("gforce", "bullet") + 0.3, -15, True), ("thump", wt("gforce", "ultracentrifuge") + 0.3, -15, True), ("thump", wt("gforce", "Santa") + 0.3, -12, True),
+    ("bloom", wt("rule", "interfere") - 0.2, -19, False), ("chime", wt("order", "did", 1), -19, True),
+    ("sparkle", wt("scale", "does") - 0.1, -23, False),
+    ("thump", wt("copen", "exactly"), -15, True),
+    ("bloom", wt("psi", "Santa's") - 0.2, -19, False),
+    ("thump", wt("catch", "last"), -14, True), ("boom", wt("record", "three"), -14, True),
+    ("bells", SEG["outro"]["s"] - 0.1, -20, False), ("chime", wt("outro", "Don't") + 0.2, -19, True),
 ]
 fx = np.zeros((N, 2), np.float32)
 cache = {}

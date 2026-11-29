@@ -5,15 +5,30 @@
 // ---------------------------------------------------------------------------
 
 // --- data lookups ------------------------------------------------------------
-const CELL = {};
-for (const c of DATA.cells) CELL[c.tz + ',' + c.lat] = c;
-const cell = (tz, lat) => CELL[tz + ',' + lat];
-const TZS = DATA.tzs, LATS = DATA.lats;
+const ZONES = DATA.zones;                               // UTC offsets, east to west
+const PHYS = DATA.physics;
 const tzName = tz => {
   const a = Math.abs(tz), h = Math.floor(a), m = Math.round((a - h) * 60);
-  return `UTC${tz < 0 ? '−' : '+'}${h}${m ? ':' + String(m).padStart(2, '0') : ''}`;
+  return `UTC${tz < 0 ? '\u2212' : '+'}${h}${m ? ':' + String(m).padStart(2, '0') : ''}`;
 };
-const blobR = h => (h > 0 ? 2.4 + Math.sqrt(h / 25e6) * 44 : 0);
+
+// --- the night ------------------------------------------------------------------
+// Children are asleep from 22:00 to 06:00 local time. T counts hours from the first bedtime
+// (22:00 at UTC+14); zone z is open for T in [14 - z, 14 - z + 8], fading in and out smoothly
+// exactly as in santa_physics.py.
+const NIGHT = 8, T_END = (ZONES[0].off - ZONES[ZONES.length - 1].off) + NIGHT;
+const nightW = (off, T) => { const u = (T - (ZONES[0].off - off)) / NIGHT; return u > 0 && u < 1 ? Math.sin(Math.PI * u) ** 2 : 0; };
+// where the probability is centred at time T: [lat, lon] of the mean position vector
+function centroid(T) {
+  let x = 0, y = 0, z = 0, w = 0;
+  for (const zn of ZONES) {
+    const k = zn.n * nightW(zn.off, T); if (k <= 0) continue;
+    const la = zn.lat * Math.PI / 180, lo = zn.lon * Math.PI / 180;
+    x += k * Math.cos(la) * Math.cos(lo); y += k * Math.cos(la) * Math.sin(lo); z += k * Math.sin(la); w += k;
+  }
+  if (w <= 0) return null;
+  return [Math.atan2(z, Math.hypot(x, y)) * 180 / Math.PI, Math.atan2(y, x) * 180 / Math.PI, Math.hypot(x, y, z) / w];
+}
 
 // --- background ----------------------------------------------------------------
 const STARS = (() => {
@@ -60,23 +75,25 @@ function initGlobe(world110) {
   Globe.land = topojson.feature(world110, world110.objects.land);
   Globe.grat = d3.geoGraticule().step([15, 10])();      // meridians every 15 degrees = one hour of time zone
   Globe.proj = d3.geoOrthographic().clipAngle(90).precision(0.3);
-  Globe.lune0 = lune(-7.5, 7.5);
-  // one dot per 150,000 households the model placed in UTC+0, scattered on land inside each cell
-  const r = rng(2024), dots = [];
-  for (const lat of LATS) {
-    const c = cell(0, lat); if (!c || !c.h) continue;
-    const n = Math.max(1, Math.round(c.h / 1.5e5));
-    for (let i = 0; i < n; i++) {
-      let p = null;
-      for (let k = 0; k < 60 && !p; k++) {
-        const q = [-7.5 + r() * 15, lat - 5 + r() * 10];
-        if (d3.geoContains(Globe.land, q)) p = q;
-      }
-      if (!p) p = [-7.5 + r() * 15, lat - 5 + r() * 10];
-      dots.push({ lon: p[0], lat: p[1], d: r(), ph: r() * 6.283, sz: 0.8 + r() * 0.7 });
-    }
+  // every one-degree cell of the census, brightness by households (log scale)
+  Globe.cells = DATA.cells.map(([lat, lon, zi, n]) => ({ lat, lon, zi, n, b: clamp((Math.log10(n) - 1.3) / 3.6) }))
+    .filter(c => c.b > 0);
+}
+// household lights on the globe; weight(cell) may dim or recolour them
+function drawGlobeLights(ctx, g, alpha = 1, color = C.gold, weight = null) {
+  if (alpha <= 0.003) return;
+  const proj = Globe.proj, k = Math.max(0.8, g.R / 420);
+  ctx.save();
+  ctx.fillStyle = color;
+  for (const c of Globe.cells) {
+    if (!globeVisible(g, c.lon, c.lat)) continue;
+    const w = weight ? weight(c) : 1; if (w <= 0.003) continue;
+    const [x, y] = proj([c.lon, c.lat]);
+    const fore = Math.cos(d3.geoDistance([c.lon, c.lat], [g.lon, g.lat]));          // lights thin out towards the limb
+    ctx.globalAlpha = Math.min(1, alpha * g.a * w * (0.12 + 0.78 * c.b * c.b) * (0.35 + 0.65 * fore));
+    ctx.beginPath(); ctx.arc(x, y, (0.7 + 1.5 * c.b) * k * (0.45 + 0.55 * fore), 0, 6.283); ctx.fill();
   }
-  Globe.dots = dots;
+  ctx.restore();
 }
 function drawGlobe(ctx, g) {
   if (g.a <= 0.003) return;
@@ -184,5 +201,70 @@ function drawMapFrame(ctx, a = 1) {
   ctx.save(); ctx.globalAlpha = a;
   rr(ctx, MAP.x0, MAP.y0, MAP.x1 - MAP.x0, MAP.y1 - MAP.y0, 20);
   ctx.lineWidth = 1.5; ctx.strokeStyle = rgba('#3A4A8C', 0.8); ctx.stroke();
+  ctx.restore();
+}
+
+// --- quarter-degree map layers ---------------------------------------------------------
+const LAYER = {};
+function loadImage(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src; }); }
+async function initLayers() {
+  for (const name of ['pop', 'believe', 'santa']) {
+    const im = await loadImage(`layer_${name}.png`);
+    const sharp = document.createElement('canvas'); sharp.width = im.width; sharp.height = im.height;
+    sharp.getContext('2d').drawImage(im, 0, 0);
+    const bloom = document.createElement('canvas'); bloom.width = im.width; bloom.height = im.height;
+    const bc = bloom.getContext('2d'); bc.filter = 'blur(2.5px)'; bc.drawImage(im, 0, 0);
+    LAYER[name] = { sharp, bloom };
+  }
+  // one teal canvas per UTC offset, cut from the Santa layer with the zone index image
+  const zim = await loadImage('layer_zone.png');
+  const zc = document.createElement('canvas'); zc.width = zim.width; zc.height = zim.height;
+  const zctx = zc.getContext('2d'); zctx.drawImage(zim, 0, 0);
+  const zid = zctx.getImageData(0, 0, zc.width, zc.height).data;
+  const sd = LAYER.santa.sharp.getContext('2d').getImageData(0, 0, zc.width, zc.height).data;
+  const W4 = zc.width, H4 = zc.height;
+  LAYER.zones = ZONES.map((zn, i) => {
+    let x0 = W4, x1 = -1, y0 = H4, y1 = -1;
+    for (let y = 0; y < H4; y++) for (let x = 0; x < W4; x++) if (zid[(y * W4 + x) * 4] === i + 1) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    if (x1 < 0) return null;
+    const w = x1 - x0 + 1, h = y1 - y0 + 1;
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+    const cx = cv.getContext('2d'), im = cx.createImageData(w, h);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const p = ((y + y0) * W4 + x + x0) * 4;
+      if (zid[p] !== i + 1) continue;
+      const q = (y * w + x) * 4;
+      im.data[q] = 110; im.data[q + 1] = 245; im.data[q + 2] = 215; im.data[q + 3] = sd[p + 3];
+    }
+    cx.putImageData(im, 0, 0);
+    const gold = document.createElement('canvas'); gold.width = w; gold.height = h;      // same households in gold
+    const gx = gold.getContext('2d'); gx.drawImage(cv, 0, 0); gx.globalCompositeOperation = 'source-in'; gx.fillStyle = 'rgb(255,205,110)'; gx.fillRect(0, 0, w, h);
+    const bl = document.createElement('canvas'); bl.width = w + 16; bl.height = h + 16;
+    const bx = bl.getContext('2d'); bx.filter = 'blur(3px)'; bx.drawImage(cv, 8, 8);
+    return { cv, bl, gold, lon: -180 + x0 * 0.25, lat: 90 - y0 * 0.25, w: w * 0.25, h: h * 0.25 };
+  });
+}
+function drawWrapped(ctx, cam, img, lon, lat, wdeg, hdeg) {
+  for (const off of [-360, 0, 360]) {
+    const x = mx(cam, lon + off), w = wdeg * cam.s;
+    if (x + w < MAP.x0 || x > MAP.x1) continue;
+    ctx.drawImage(img, x, my(cam, lat), w, hdeg * cam.s);
+  }
+}
+// name: 'pop' | 'believe' | 'santa'; drawn additively inside the map viewport
+function drawLayer(ctx, cam, name, alpha, glowBoost = 0.7, mode = 'lighter') {
+  if (alpha <= 0.003) return;
+  const L = LAYER[name];
+  ctx.save(); mapClip(ctx); ctx.globalCompositeOperation = mode;
+  ctx.globalAlpha = Math.min(1, alpha * glowBoost); drawWrapped(ctx, cam, L.bloom, -180, 90, 360, 180);
+  ctx.globalAlpha = Math.min(1, alpha); drawWrapped(ctx, cam, L.sharp, -180, 90, 360, 180);
+  ctx.restore();
+}
+// the households of one UTC offset: teal for probability, or gold for plain households
+function drawZone(ctx, cam, i, alpha, gold = false) {
+  const z = LAYER.zones[i]; if (!z || alpha <= 0.003) return;
+  ctx.save(); mapClip(ctx); ctx.globalCompositeOperation = 'lighter';
+  if (!gold) { ctx.globalAlpha = Math.min(1, alpha * 0.9); drawWrapped(ctx, cam, z.bl, z.lon - 2, z.lat + 2, z.w + 4, z.h + 4); }
+  ctx.globalAlpha = Math.min(1, alpha); drawWrapped(ctx, cam, gold ? z.gold : z.cv, z.lon, z.lat, z.w, z.h);
   ctx.restore();
 }

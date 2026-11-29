@@ -1,83 +1,118 @@
 {
-  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
-  "voice_name": "George (ElevenLabs premade)",
+  "voice_id": "vTdXuGkq3ozMNBhP2Hz7",
+  "voice_name": "Greg (the author's own voice, ElevenLabs)",
   "model_id": "eleven_v4",
+  "tempo": 1.07,
   "segments": [
     {
       "id": "hook",
-      "gap": 0.5,
-      "text": "Santa has a physics problem."
-    },
-    {
-      "id": "midnight",
-      "gap": 0.5,
-      "text": "He arrives at midnight. And in London's time zone alone, that means forty-six million households... at the same instant."
-    },
-    {
-      "id": "wave",
-      "gap": 0.6,
-      "text": "A particle can't do that. A wave can."
-    },
-    {
-      "id": "whatif",
-      "gap": 0.55,
-      "text": "So one Christmas, a programmer asked: what if Santa isn't a man in a sleigh, but a probability distribution? It would explain why it only works when nobody's watching."
-    },
-    {
-      "id": "sweep",
-      "gap": 0.5,
-      "text": "Midnight takes twenty-six hours to sweep around the planet. Wherever that line falls, Santa is smeared along it, most likely to be found wherever the believers are."
-    },
-    {
-      "id": "table",
       "gap": 0.45,
-      "text": "So to find him, you need one table: believing households, for every time zone, at every latitude. Seven hundred and twenty cells."
+      "text": "Santa has a physics problem. And this year, I actually did the maths."
     },
     {
-      "id": "llm",
-      "gap": 0.5,
-      "text": "Nobody publishes that table. So a language model was asked instead. Seven hundred and twenty times."
-    },
-    {
-      "id": "makefile",
-      "gap": 0.55,
-      "text": "The scheduler was three quarters of a megabyte of Makefile, one prompt per target. The answers took three days, right across Christmas."
-    },
-    {
-      "id": "total",
-      "gap": 0.8,
-      "text": "The total: one hundred and seventy-three million households. Normalise each time zone, and there it is. Santa's wavefunction."
-    },
-    {
-      "id": "fineprint",
-      "gap": 0.5,
-      "text": "Then you read the fine print."
-    },
-    {
-      "id": "errors",
-      "gap": 0.7,
-      "text": "Brisbane appears three times. Twice in the wrong hemisphere. The home of Sydney and Melbourne is described as Southern Ocean, mostly uninhabited. For Berlin, Paris and Stockholm, the model writes, there are millions of households. Then it answers: zero. Tokyo: zero. It even invented time zones."
-    },
-    {
-      "id": "superpos",
-      "gap": 0.7,
-      "text": "So something here really is in superposition. Cities in two places at once. Capitals tunnelling out of existence. It just isn't Santa."
-    },
-    {
-      "id": "insight",
-      "gap": 0.75,
-      "text": "Ask a language model seven hundred and twenty questions about the Earth, and you don't get a map of the Earth. You get a map of the model."
-    },
-    {
-      "id": "readme",
+      "id": "hook2",
       "gap": 0.65,
-      "text": "The project's README admits it: the quantum part is a playful metaphor. The uncertainty, though, is real."
+      "text": "As a particle, he needs at least twenty-four million g. As a wave: about a hundredth of one."
+    },
+    {
+      "id": "v1",
+      "gap": 0.5,
+      "text": "First, how many houses? Two years ago, I asked a language model. It put Brisbane in the northern hemisphere, and gave Tokyo nobody at all. So this time, no guessing."
+    },
+    {
+      "id": "census",
+      "gap": 0.45,
+      "text": "I took a one-kilometre population grid of the whole planet. The United Nations' count of children aged three to eight: believing age. And for every country, the evidence on who actually expects Santa on Christmas night."
+    },
+    {
+      "id": "notsanta",
+      "gap": 0.45,
+      "text": "Not the Christ Child, in Austria. Not the Three Kings, in January. Not Grandfather Frost, at New Year."
+    },
+    {
+      "id": "count",
+      "gap": 0.75,
+      "text": "The answer: about sixty-five million households, in thirty-seven time zones."
+    },
+    {
+      "id": "night",
+      "gap": 0.5,
+      "text": "Now make him a particle. He can only be where children are asleep. Say, ten p.m. to six a.m. From the first bedtime in the Line Islands to the last dawn in American Samoa, that's thirty-three hours. Under two milliseconds per house."
+    },
+    {
+      "id": "hops",
+      "gap": 0.5,
+      "text": "The shortest possible route is thirteen million kilometres. And every hop, about a hundred metres, start to stop, has to fit in that time. Even with zero seconds inside each house, he needs at least twenty-four million g."
+    },
+    {
+      "id": "gforce",
+      "gap": 0.8,
+      "text": "A bullet in a rifle barrel: ninety thousand. An ultracentrifuge: one million. Santa: twenty-four million. He's not delivering presents. He's a thin film."
+    },
+    {
+      "id": "rule",
+      "gap": 0.55,
+      "text": "So he can't be a particle. Here's the alternative. Quantum mechanics has a rule. If something can happen two ways, and anything records which way it went, you add the probabilities. That's ordinary life. But if nothing in the universe records it, you add amplitudes instead, and the two ways interfere, like waves."
+    },
+    {
+      "id": "order",
+      "gap": 0.5,
+      "text": "So. Did Santa come to your house before your friend's, or after? Either way, you both wake up to presents. If nothing recorded the order, no camera, no child awake, not one stray photon, then those two histories can't be told apart, even in principle. And the rule says: he did both."
+    },
+    {
+      "id": "switch",
+      "gap": 0.5,
+      "text": "That's less mad than it sounds. Physicists have put the order of two operations into superposition, using a single photon."
+    },
+    {
+      "id": "scale",
+      "gap": 0.75,
+      "text": "Now scale it up. Sixty-five million houses can be visited in a number of different orders that has four hundred and seventy-seven million digits. He doesn't pick one. He does all of them."
+    },
+    {
+      "id": "worlds",
+      "gap": 0.5,
+      "text": "What does that mean? Depends who you ask. Many worlds says every order really happens. In one world he came to you first. In another, last. While nothing observes him, those worlds haven't separated. They overlap, and that overlap is the wave. If you peek, they split, and you're stuck in just one."
+    },
+    {
+      "id": "copen",
+      "gap": 0.45,
+      "text": "Copenhagen says there's no fact about where he is, until someone looks. Then he's in exactly one place, and nowhere else. Which is the real reason you have to be asleep."
+    },
+    {
+      "id": "pilot",
+      "gap": 0.75,
+      "text": "And pilot-wave theory says there's one real Santa, on one real route, steered by a wave that feels out every chimney at once. Same presents, all three."
+    },
+    {
+      "id": "gentle",
+      "gap": 0.5,
+      "text": "And the forces? A wave has no route to accelerate along. The only thing that moves is probability. Its centre drifts west with the night, at about twelve hundred kilometres an hour, and its acceleration is about a hundredth of a g. Gentler than a lift."
+    },
+    {
+      "id": "psi",
+      "gap": 0.8,
+      "text": "This is that probability, hour by hour: where you'd find him, if you looked. Santa's wave function, from real data."
+    },
+    {
+      "id": "catch",
+      "gap": 0.5,
+      "text": "There's one catch. To stay a wave, nothing can observe him. And in air, six thousand trillion trillion molecules hit a Santa-sized object every second. Each one is a tiny witness. His superposition would last about ten to the minus twenty-eight seconds."
+    },
+    {
+      "id": "record",
+      "gap": 0.5,
+      "text": "The heaviest thing ever caught behaving like a wave is a speck of sodium. Santa is three hundred thousand billion billion times heavier."
+    },
+    {
+      "id": "isolated",
+      "gap": 0.8,
+      "text": "So he'd have to be the best-isolated object in the universe. Never seen. Never touched. Never photographed. Which, to be fair, does fit the evidence."
     },
     {
       "id": "outro",
       "gap": 0,
-      "text": "Quantum Santa. All seven hundred and twenty answers are on GitHub."
+      "text": "It's a metaphor. But the numbers are real, and they're all on GitHub. Merry Christmas. Don't look."
     }
-  ],
-  "tempo": 1.12
+  ]
 }

@@ -25,14 +25,12 @@
  ],
  "sections": [
   {
-   "section_name": "Midnight",
+   "section_name": "Problem",
    "positive_local_styles": [
-    "sparse and hushed",
-    "soft ticking clock pulse",
-    "single celesta notes",
-    "low warm pad swell",
-    "anticipation",
-    "night sky stillness"
+    "bold curious opening",
+    "single celesta notes over a low warm pad",
+    "soft ticking pulse",
+    "anticipation"
    ],
    "negative_local_styles": [
     "vocals",
@@ -41,17 +39,16 @@
     "choir",
     "heavy drums"
    ],
-   "duration_ms": 10307,
+   "duration_ms": 11569,
    "lines": []
   },
   {
-   "section_name": "The Idea",
+   "section_name": "The Census",
    "positive_local_styles": [
-    "playful curious pizzicato strings",
+    "playful methodical pizzicato strings",
     "bright celesta motif",
-    "light bouncing pulse",
-    "sense of wonder",
-    "witty science documentary"
+    "light marimba counting pattern",
+    "tidy and precise"
    ],
    "negative_local_styles": [
     "vocals",
@@ -60,18 +57,17 @@
     "choir",
     "heavy drums"
    ],
-   "duration_ms": 23507,
+   "duration_ms": 35608,
    "lines": []
   },
   {
-   "section_name": "The Machine",
+   "section_name": "The Particle",
    "positive_local_styles": [
-    "methodical marimba ostinato",
-    "soft analog synth arpeggio",
-    "pizzicato bass",
-    "gentle steady build",
-    "computation and counting feel",
-    "celesta accents"
+    "driving staccato strings ostinato",
+    "rising tension",
+    "frantic but comic",
+    "accelerating pulse",
+    "pizzicato bass"
    ],
    "negative_local_styles": [
     "vocals",
@@ -80,15 +76,68 @@
     "choir",
     "heavy drums"
    ],
-   "duration_ms": 30729,
+   "duration_ms": 39071,
    "lines": []
   },
   {
-   "section_name": "Fine Print",
+   "section_name": "The Rule",
    "positive_local_styles": [
-    "mischievous sneaky tiptoe pizzicato",
-    "comedic bassoon and clarinet",
-    "slightly off-kilter",
+    "mysterious and spacious",
+    "slow shimmering celesta and harp arpeggios",
+    "soft sustained strings",
+    "sense of wonder"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 53963,
+   "lines": []
+  },
+  {
+   "section_name": "Interpretations",
+   "positive_local_styles": [
+    "whimsical waltz feel",
+    "clarinet and bassoon trading phrases",
+    "pizzicato strings",
+    "light and witty"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 38037,
+   "lines": []
+  },
+  {
+   "section_name": "The Wave",
+   "positive_local_styles": [
+    "warm flowing strings",
+    "gentle rolling harp",
+    "tender celesta melody",
+    "calm awe"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 21599,
+   "lines": []
+  },
+  {
+   "section_name": "The Catch",
+   "positive_local_styles": [
+    "sneaky tiptoe pizzicato",
+    "wry bassoon",
     "raised-eyebrow humour",
     "light and dry"
    ],
@@ -99,15 +148,14 @@
     "choir",
     "heavy drums"
    ],
-   "duration_ms": 30900,
+   "duration_ms": 33688,
    "lines": []
   },
   {
-   "section_name": "The Model",
+   "section_name": "Don't Look",
    "positive_local_styles": [
-    "warm reflective strings",
+    "warm resolution",
     "tender celesta melody",
-    "gentle resolution",
     "soft sleigh bells",
     "quiet final chime",
     "clean ending"
@@ -119,7 +167,7 @@
     "choir",
     "heavy drums"
    ],
-   "duration_ms": 24700,
+   "duration_ms": 12420,
    "lines": []
   }
  ]
