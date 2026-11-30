@@ -87,15 +87,6 @@ ever shown to interfere with themselves are nanoparticles some 3 × 10²³ times
 For this to work he would have to be the best-isolated object in the universe: never seen, never
 touched, never photographed. Which does match the evidence.
 
-## The first attempt
-
-The original version of this project (Christmas 2024) asked a language model, llama3.3, to
-estimate the households in each of 720 cells. It put Brisbane in the northern hemisphere twice,
-described the cell containing Sydney and Melbourne as "Southern Ocean ... mostly uninhabited",
-and gave Tokyo and Berlin zero. Its total, 173.7 million, was not absurd; its map was. More than
-half of the households in the data-driven census sit in cells the model called empty. The old
-answers are kept in `legacy/llama3.3/` and `compare_with_llm.py` lines the two up.
-
 ## Running it
 
 ```
@@ -104,7 +95,6 @@ python fetch_sources.py          # downloads about 650 MB into cache/
 python population_grid.py
 python santa_households.py       # writes data/*.csv
 python santa_physics.py          # writes data/physics.json
-python compare_with_llm.py
 python make_sqlite_database.py   # santa_routes.db, from data/
 python worldmap.py
 python probability_histogram.py
@@ -120,7 +110,6 @@ rebuilt without downloading anything. Each program stands alone.
 | `sibling_model.py` | How many believing-age children share a household |
 | `santa_households.py` | The census: believing households x Santa share, by place and time zone |
 | `santa_physics.py` | Route, accelerations, number of orders, decoherence |
-| `compare_with_llm.py` | The old language-model answers against the data |
 | `make_sqlite_database.py`, `worldmap.py`, `probability_histogram.py` | Database and charts |
 | `sources/` | The researched Santa traditions, regional weights and research notes |
 | `video/` | The explainer video and everything needed to rebuild it |

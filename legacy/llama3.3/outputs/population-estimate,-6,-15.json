@@ -1,6 +1,0 @@
-{
-  "reasoning": "The timezone UTC-06:00 corresponds to Central Time in the Americas. The latitudes between 20S and 10S span across parts of South America, including countries such as Peru, Ecuador, and Colombia, but also parts of Brazil and Bolivia. Given this geographic range, we focus on areas with significant urban populations where Christmas traditions might be observed, potentially including belief in Santa Claus. Major cities within or near this latitude and timezone range include Quito (Ecuador), Lima is slightly outside the desired latitude range but could be considered due to its proximity and large population, and other smaller towns.",
-  "major_cities": ["Quito", "Lima (peripherally)", "Cuenca", "Loja"],
-  "estimated_number_of_households": 1500000
-}
-

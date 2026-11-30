@@ -234,7 +234,6 @@ def main():
         t.sort_values(["utc_offset", "lat_south"], ascending=[False, False]).to_csv(os.path.join(DATA, name), index=False)
         return len(t)
     nb1 = bands(1.0, "timezone_latitude.csv")
-    nb10 = bands(10.0, "timezone_latitude_10deg.csv")
 
     z = g.groupby("utc_offset").agg(population=("population", "sum"), believing_households=("believing_households", "sum"),
                                     santa_households=("santa_households", "sum"), santa_households_low=("santa_households_low", "sum"),
@@ -262,7 +261,7 @@ def main():
     log(f"Santa households: {tot.santa_households / 1e6:.1f}M (range {tot.santa_households_low / 1e6:.1f}M - {tot.santa_households_high / 1e6:.1f}M) "
         f"across {len(z)} UTC offsets")
     log(f"cells with at least one household: {n1:,} at 1 degree, {n4:,} at a quarter degree; "
-        f"{nb1:,} (offset, 1-degree band) cells; {nb10:,} (offset, 10-degree band) cells")
+        f"{nb1:,} (offset, 1-degree band) cells")
     log(c_out[["iso3", "country", "believing_households", "santa_share", "santa_households", "evidence_grade"]].head(25).to_string(index=False))
 
 if __name__ == "__main__":

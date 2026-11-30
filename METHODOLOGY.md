@@ -1,10 +1,8 @@
 # Methodology: counting Santa's households
 
-The first version of this project asked a language model to guess the number of
-Santa-believing households in 720 cells of the globe. The guesses were poor (see
-[legacy/llama3.3](legacy/llama3.3/README.md) and `compare_with_llm.py`). This version replaces
-them with a census built from public data and a documented model. Nothing in `data/` is guessed
-cell by cell: every cell is computed from a 1 km population grid and per-country parameters.
+How many households is Santa expected at on Christmas night, and where are they? This is a
+census built from public data and a documented model. Nothing in `data/` is guessed cell by
+cell: every cell is computed from a 1 km population grid and per-country parameters.
 
 ## 1. What is being counted
 
@@ -108,23 +106,23 @@ What drives the uncertainty, in order:
 - **The sibling model**: a mean birth spacing anywhere between 2.0 and 3.1 years moves `k` by
   about 5%.
 
-## 4. Is 720 cells enough? The resolution of the "wave function"
+## 4. The resolution of the "wave function"
 
-The original grid was 40 time zones by 18 ten-degree latitude bands. Ten degrees is 1,100 km:
-too coarse to tell Sydney from Brisbane, and it had no longitude at all inside a time zone. Since
-the cells are now computed rather than asked for, resolution is free:
+A time zone by latitude band is the natural shape for the "wave function", but a coarse one
+hides a lot: a ten-degree band is 1,100 km, too coarse to tell Sydney from Brisbane, and a band
+has no longitude at all inside a time zone. Since every cell is computed from the 1 km grid,
+resolution is free, and the result is published at several:
 
 | File | Cells | What it is |
 | --- | --- | --- |
 | `data/santa_households_quarter_deg.csv` | 186,920 | quarter-degree cell x UTC offset: the map |
 | `data/santa_households_1deg.csv` | 14,047 | one-degree cell x UTC offset |
 | `data/timezone_latitude.csv` | 1,419 | UTC offset x one-degree latitude band, with the probability within each zone |
-| `data/timezone_latitude_10deg.csv` | 207 | the original 720-cell layout, for comparison with the language model |
 | `data/timezones.csv` | 37 | one row per UTC offset |
 | `data/countries.csv` | 235 | every input and result per country |
 
-Only the real offsets appear (the old grid had several that do not exist, and missed UTC−9:30 and
-UTC+13:45).
+Only offsets that are really in force on Christmas night appear, including the odd ones such as
+UTC−9:30 and UTC+13:45.
 
 ## 5. The physics (`santa_physics.py`, `data/physics.json`)
 
@@ -180,9 +178,6 @@ about 1/34,000 of the width of a proton. He cannot outrun the collapse.
   checked line by line; where a row is judgement the table says so.
 - A later round of searches for parent surveys in Brazil and the Philippines found none, so
   those two rows remain judgement.
-- `compare_with_llm.py`: the language model's total was 173.7 million; cell by cell its
-  correlation with the data is 0.38, and 36 million of the 64.7 million real households sit in
-  cells it called empty.
 
 ## 7. Known limits and what would improve it
 
@@ -204,7 +199,6 @@ python fetch_sources.py        # about 650 MB into cache/ (not committed)
 python population_grid.py      # 1 km raster -> cache/population_cells.npz
 python santa_households.py     # -> data/*.csv
 python santa_physics.py        # -> data/physics.json
-python compare_with_llm.py     # -> data/llm_vs_data.csv
 python make_sqlite_database.py && python worldmap.py && python probability_histogram.py
 ```
 
