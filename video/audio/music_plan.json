@@ -1,0 +1,174 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "light orchestral",
+  "celesta",
+  "pizzicato strings",
+  "witty science explainer underscore",
+  "subtle Christmas colour",
+  "minimal",
+  "clean mix",
+  "100 bpm",
+  "D major"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "choir",
+  "heavy drums",
+  "rock",
+  "aggressive",
+  "distortion",
+  "bombastic trailer",
+  "dubstep"
+ ],
+ "sections": [
+  {
+   "section_name": "Problem",
+   "positive_local_styles": [
+    "bold curious opening",
+    "single celesta notes over a low warm pad",
+    "soft ticking pulse",
+    "anticipation"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 10048,
+   "lines": []
+  },
+  {
+   "section_name": "The Census",
+   "positive_local_styles": [
+    "playful methodical pizzicato strings",
+    "bright celesta motif",
+    "light marimba counting pattern",
+    "tidy and precise"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 28420,
+   "lines": []
+  },
+  {
+   "section_name": "The Particle",
+   "positive_local_styles": [
+    "driving staccato strings ostinato",
+    "rising tension",
+    "frantic but comic",
+    "accelerating pulse",
+    "pizzicato bass"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 37104,
+   "lines": []
+  },
+  {
+   "section_name": "The Rule",
+   "positive_local_styles": [
+    "mysterious and spacious",
+    "slow shimmering celesta and harp arpeggios",
+    "soft sustained strings",
+    "sense of wonder"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 52094,
+   "lines": []
+  },
+  {
+   "section_name": "Interpretations",
+   "positive_local_styles": [
+    "whimsical waltz feel",
+    "clarinet and bassoon trading phrases",
+    "pizzicato strings",
+    "light and witty"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 39850,
+   "lines": []
+  },
+  {
+   "section_name": "The Wave",
+   "positive_local_styles": [
+    "warm flowing strings",
+    "gentle rolling harp",
+    "tender celesta melody",
+    "calm awe"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 22129,
+   "lines": []
+  },
+  {
+   "section_name": "The Catch",
+   "positive_local_styles": [
+    "sneaky tiptoe pizzicato",
+    "wry bassoon",
+    "raised-eyebrow humour",
+    "light and dry"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 41766,
+   "lines": []
+  },
+  {
+   "section_name": "Don't Look",
+   "positive_local_styles": [
+    "warm resolution",
+    "tender celesta melody",
+    "soft sleigh bells",
+    "quiet final chime",
+    "clean ending"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 13049,
+   "lines": []
+  }
+ ]
+}

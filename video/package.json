@@ -1,0 +1,12 @@
+{
+  "name": "quantum-santa-video",
+  "private": true,
+  "type": "module",
+  "description": "Explainer video build for quantum-santa",
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2",
+    "@fontsource/instrument-serif": "5.2.5"
+  }
+}

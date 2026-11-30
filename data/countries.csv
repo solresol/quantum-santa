@@ -1,0 +1,236 @@
+iso3,country,population_2026,ghs_pop_2025,children_3_8,u15_per_child_household,u15_source,children_per_believing_household,believing_households,christmas_share,santa_role,santa_share,santa_share_low,santa_share_high,evidence_grade,gift_bringer,santa_households,santa_households_low,santa_households_high
+USA,United States of America,349035487,343741614,22891417,1.697,"UN HSC 2015, adjusted to 2026",1.406,16276005,0.93,0.87,0.8091,0.72,0.87,A,Santa Claus,13168916,10286136,14160125
+BRA,Brazil,213562666,219062487,16114136,1.506,"UN HSC 2010, adjusted to 2026",1.31,12299712,0.8,0.66,0.528,0.36,0.68,B,Santa (Papai Noel) at midnight 24th,6494248,3838462,8363804
+MEX,Mexico,132997661,130142067,12349267,1.715,"UN HSC 2015, adjusted to 2026",1.414,8731119,0.75,0.8,0.6,0.48,0.72,A,Santa 24-25 Dec (Nino Dios in centre-west); Three Kings 6 Jan as well in most homes,5238671,3683414,6286406
+GBR,United Kingdom,69931528,68181389,4489596,1.747,"UN HSC 2011, adjusted to 2026",1.428,3143467,0.9,0.95,0.855,0.78,0.91,A,Santa (Father Christmas),2687665,2157982,2860555
+FRA,France,66746398,64820319,4110981,1.636,"UN HSC 2011, adjusted to 2026",1.378,2982521,0.89,0.96,0.8544,0.76,0.91,B,Santa (Pere Noel),2548266,1981792,2714094
+JPN,Japan,122427730,121960425,5110512,1.481,predicted from child-woman ratio,1.297,3939522,0.72,0.84,0.6048,0.48,0.7,A,Santa (Santa-san); present left by the pillow overnight 24 Dec,2382623,1636147,2757665
+IND,India,1476625572,1454459976,137681223,1.871,"UN HSC 2020, adjusted to 2026",1.489,92441799,0.04,0.6,0.024,0.008,0.06,C,none for most; Santa (Christmas Baba) among Christians and some urban families,2218603,656671,5546508
+CHN,China,1412914090,1424819583,74517483,1.214,"UN HSC 2000, adjusted to 2026",1.141,65299445,0.06,0.55,0.033,0.01,0.08,C,none for most; Santa (Shengdan Laoren) gifts in a minority of urban families,2154882,554086,5223956
+ARG,Argentina,46003732,46331313,3440381,1.611,"UN HSC 2019, adjusted to 2026",1.366,2518896,0.85,0.8,0.68,0.52,0.8,B,Santa (Papa Noel) at midnight 24th; Three Kings 6 Jan as well,1712849,1143534,2015117
+ITA,Italy,58926166,58492614,2547119,1.479,"UN HSC 2011, adjusted to 2026",1.296,1965426,0.93,0.93,0.8649,0.78,0.92,A,Santa (Babbo Natale); Gesu Bambino rare; S Lucia 13 Dec and Befana 6 Jan extra,1699897,1326265,1808192
+PHL,Philippines,117724473,120848576,11784539,1.809,"UN HSC 2017, adjusted to 2026",1.458,8079941,0.7,0.3,0.21,0.08,0.38,C,Parents and godparents (ninong/ninang aguinaldo) openly; Santa in a minority of homes,1696788,571071,3070378
+DEU,Germany,83644258,83291996,4725486,1.686,"UN HSC 2011, adjusted to 2026",1.402,3371250,0.92,0.5,0.46,0.38,0.53,A,Weihnachtsmann north and east; Christkind south and west,1550775,1123581,1786762
+COL,Colombia,53936231,52524941,4285076,1.483,"UN HSC 2015, adjusted to 2026",1.298,3300879,0.88,0.48,0.4224,0.28,0.52,A,Nino Dios; Santa (Papa Noel) close second and rising,1394291,799774,1716457
+CAN,Canada,40467726,39408655,2366686,1.678,"UN HSC 2011, adjusted to 2026",1.398,1692496,0.92,0.87,0.8004,0.68,0.87,B,Santa Claus (Pere Noel in Quebec),1354673,1008842,1472471
+PER,Peru,34922147,34968833,3229873,1.619,"UN HSC 2012, adjusted to 2026",1.37,2358338,0.8,0.6,0.48,0.32,0.62,B,Santa (Papa Noel) in cities; Nino Jesus in rural Andes; open exchange at midnight,1132002,659141,1462169
+POL,Poland,37843197,39696454,2104400,1.55,"UN HSC 2011, adjusted to 2026",1.332,1579986,0.97,0.72,0.6984,0.55,0.82,B,"Swiety Mikolaj or Gwiazdor (Santa-like); Aniolek, Dzieciatko, Gwiazdka regionally",1103463,755970,1295589
+AUS,Australia,27227097,26956362,1872880,1.649,predicted from child-woman ratio,1.385,1352170,0.9,0.86,0.774,0.68,0.85,A,Santa (Father Christmas),1046580,804513,1149345
+ESP,Spain,47850793,47434656,2185677,1.519,"UN HSC 2011, adjusted to 2026",1.317,1660033,0.68,0.84,0.5712,0.45,0.66,A,Three Kings 6 Jan; Papa Noel 24-25 Dec now in most homes; Tio de Nadal and Olentzero regionally,948211,648264,1095622
+ZAF,South Africa,65453089,61689045,6991081,1.952,"UN HSC 2016, adjusted to 2026",1.522,4592852,0.76,0.26,0.1976,0.11,0.33,B,"Father Christmas (Kersvader) in white, coloured and middle-class homes; Christmas clothes from parents elsewhere",907548,450316,1515641
+ROU,Romania,18800600,19319787,1151832,1.585,"UN HSC 2011, adjusted to 2026",1.351,852342,0.97,0.93,0.9021,0.8,0.95,C,Santa (Mos Craciun); Jezuska/angel for Hungarian minority,768898,594405,809725
+KOR,Republic of Korea,51600391,51692721,1715935,1.325,predicted from child-woman ratio,1.209,1419860,0.75,0.72,0.54,0.35,0.7,B,Santa (Santa Harabeoji); parents and daycare Santa events,766724,425499,993902
+CHL,Chile,19945850,19688176,1221342,1.436,"UN HSC 2017, adjusted to 2026",1.271,960800,0.92,0.82,0.7544,0.6,0.85,B,Santa (Viejito Pascuero) at midnight 24th,724827,497403,816680
+VNM,Viet Nam,102177434,99926017,8636883,1.654,"UN HSC 2020, adjusted to 2026",1.388,6224216,0.15,0.75,0.1125,0.04,0.22,B,Santa (Ong gia Noel) in urban families; hired Santa delivers on 24 Dec,700224,217902,1369328
+ECU,Ecuador,18444505,18588109,1691536,1.567,"UN HSC 2010, adjusted to 2026",1.342,1260922,0.8,0.5,0.4,0.22,0.55,C,Santa (Papa Noel) and Nino Jesus,504369,241569,693507
+GTM,Guatemala,18967983,18666596,2271556,2.008,"UN HSC 2015, adjusted to 2026",1.543,1472237,0.62,0.5,0.31,0.18,0.46,B,Santa (urban) and Nino Dios at midnight 24th; few presents in poor rural homes,456394,237073,677229
+NGA,Nigeria,242431835,234365550,38848508,2.779,"UN HSC 2018, adjusted to 2026",1.818,21371159,0.34,0.06,0.0204,0.006,0.06,B,Parents (Christmas clothes); Father Christmas as paid grotto at school/church/mall,435972,118337,1282270
+HND,Honduras,11184763,10932238,1356453,1.794,"UN HSC 2019, adjusted to 2026",1.45,935210,0.68,0.65,0.442,0.28,0.56,B,Santa (San Nicolas),413363,231067,523717
+SWE,Sweden,10701044,10735058,701205,1.665,predicted from child-woman ratio,1.393,503410,0.9,0.82,0.738,0.6,0.86,C,Santa (Jultomten) in person on 24 Dec,371516,264524,432932
+PRT,Portugal,10395366,10198484,519404,1.411,"UN HSC 2011, adjusted to 2026",1.257,413133,0.97,0.86,0.8342,0.7,0.92,B,Santa (Pai Natal); Menino Jesus in some families,344635,249089,380082
+IDN,Indonesia,287886783,281958693,26818283,1.605,"UN HSC 2017, adjusted to 2026",1.362,19684527,0.05,0.3,0.015,0.004,0.035,C,Parents or church openly; Sinterklas at church and mall events,295268,68716,688958
+BOL,Bolivia (Plurinational State of),12749297,12669795,1487048,1.895,"UN HSC 2008, adjusted to 2026",1.499,991791,0.5,0.55,0.275,0.12,0.42,C,Santa (Papa Noel) in cities; few presents in rural areas; some at Epiphany,272742,105775,416552
+DOM,Dominican Republic,11609499,11606026,1194997,1.667,"UN HSC 2019, adjusted to 2026",1.394,857513,0.5,0.6,0.3,0.15,0.45,B,Three Kings 6 Jan main; Nino Jesus 25 Dec in Cibao; Santa rising,257254,112660,385881
+IRL,Ireland,5356947,5120153,367925,1.745,"UN HSC 2016, adjusted to 2026",1.428,257700,0.96,0.98,0.9408,0.88,0.97,C,Santa (Santa Claus; Daidi na Nollag),242444,199582,249969
+VEN,Venezuela (Bolivarian Republic of),28633721,29948816,2563912,1.828,"UN HSC 2001, adjusted to 2026",1.468,1746352,0.75,0.18,0.135,0.06,0.25,C,Nino Jesus; San Nicolas (Santa) minor,235758,92704,436588
+BGR,Bulgaria,6667663,6611532,371838,1.494,"UN HSC 2011, adjusted to 2026",1.304,285075,0.8,0.95,0.76,0.6,0.86,C,Santa (Dyado Koleda),216657,148135,245165
+BEL,Belgium,11774649,11781448,715091,1.692,"UN HSC 2011, adjusted to 2026",1.404,509186,0.68,0.62,0.4216,0.28,0.56,C,Sinterklaas/Saint-Nicolas 6 Dec; Pere Noel in French-speaking homes; Kerstman minor in Flanders,214673,125100,285144
+NZL,New Zealand,5287480,5310695,364195,1.671,predicted from child-woman ratio,1.396,260953,0.9,0.87,0.783,0.68,0.87,A,Santa (Father Christmas),204326,155475,227029
+NOR,Norway,5652987,5554629,344202,1.59,predicted from child-woman ratio,1.354,254210,0.93,0.85,0.7905,0.65,0.88,B,Santa (Julenissen) in person on 24 Dec,200953,144080,223705
+KEN,Kenya,58636406,57566546,8348130,2.149,"UN HSC 2020, adjusted to 2026",1.601,5215262,0.55,0.07,0.0385,0.012,0.1,B,"Parents (new clothes, small gifts); Father Christmas in malls, urban middle-class homes",200788,56306,521526
+FIN,Finland,5621734,5554760,293699,1.559,predicted from child-woman ratio,1.337,219661,0.96,0.92,0.8832,0.78,0.94,C,Santa (Joulupukki) in person on 24 Dec,194004,149133,206481
+SLV,El Salvador,6391257,6437739,589658,1.535,"UN HSC 2014, adjusted to 2026",1.325,445121,0.75,0.55,0.4125,0.25,0.55,B,Santa; Nino Dios traditional,183613,96696,244817
+HTI,Haiti,12037516,11935631,1461477,2.042,"UN HSC 2017, adjusted to 2026",1.557,938710,0.3,0.65,0.195,0.08,0.32,C,Santa (Tonton Nwel) in better-off homes; no presents in many poor homes,183048,67272,300387
+DNK,Denmark,6023521,5971912,378464,1.612,predicted from child-woman ratio,1.366,276966,0.93,0.7,0.651,0.45,0.82,C,Santa (Julemanden); many presents handed out from under the tree,180305,108820,227112
+COD,Democratic Republic of the Congo,116452162,108763721,22358754,3.157,"UN HSC 2017, adjusted to 2026",1.928,11599801,0.5,0.03,0.015,0.004,0.05,C,"Parents (new clothes, meal); Pere Noel at events only",173997,43429,579990
+AGO,Angola,40215180,38864331,7294586,3.021,"UN HSC 2016, adjusted to 2026",1.889,3861350,0.6,0.075,0.045,0.012,0.12,B,Family (roupa nova e sapatos); Pai Natal a symbol only,173761,43143,463362
+PRY,Paraguay,7095274,6941949,810792,1.787,"UN HSC 2016, adjusted to 2026",1.447,560344,0.5,0.55,0.275,0.12,0.42,C,Three Kings 6 Jan main; Santa (Papa Noel) partial,154095,59304,235345
+PAN,Panama,4625720,4584349,437777,1.827,"UN HSC 2013, adjusted to 2026",1.467,298340,0.85,0.6,0.51,0.33,0.64,B,Santa; Nino Dios also,152154,87093,190938
+CHE,Switzerland,9007794,8942436,534592,1.733,"UN HSC 2000, adjusted to 2026",1.422,375896,0.9,0.44,0.396,0.25,0.55,B,Christkind (German-speaking); Pere Noel (Romandie); Samichlaus 6 Dec,148855,82664,206743
+TWN,"China, Taiwan Province of China",23011292,23963271,953029,1.37,predicted from child-woman ratio,1.234,772349,0.28,0.65,0.182,0.07,0.32,C,Santa (Shengdan Laogonggong) in a secular urban minority,140568,46419,247152
+CIV,Côte d'Ivoire,33494339,30312445,5436457,2.747,"UN HSC 2016, adjusted to 2026",1.808,3006375,0.38,0.12,0.0456,0.012,0.12,B,"Parents buy toys (fete des enfants); Pere Noel at arbres de Noel, better-off homes",137091,33257,360765
+NIC,Nicaragua,7097333,7232650,786610,1.89,"UN HSC 2005, adjusted to 2026",1.497,525316,0.65,0.4,0.26,0.14,0.4,B,Nino Dios; Santa second,136582,65355,210126
+NLD,Netherlands,18448770,17658020,1098258,1.685,"UN HSC 2011, adjusted to 2026",1.402,783555,0.68,0.25,0.17,0.06,0.32,B,Sinterklaas 5 Dec; Christmas presents mostly given openly; Kerstman minor,133204,41233,250738
+CMR,Cameroon,30640816,30409067,5165925,3.046,"UN HSC 2018, adjusted to 2026",1.896,2724796,0.5,0.09,0.045,0.012,0.12,C,Parents; Pere Noel at school and company arbre de Noel,122616,30466,326976
+GRC,Greece,9897121,10263156,471326,1.613,"UN HSC 2011, adjusted to 2026",1.367,344901,0.4,0.85,0.34,0.15,0.55,C,Agios Vasilis 31 Dec/1 Jan; Christmas-day presents growing,117266,45171,189696
+URY,Uruguay,3382539,3427647,215786,1.496,"UN HSC 2012, adjusted to 2026",1.305,165332,0.88,0.8,0.704,0.55,0.82,C,Santa (Papa Noel) at midnight 24th; Three Kings 6 Jan as well,116394,78763,135572
+LTU,Lithuania,2797338,2671481,156336,1.502,"UN HSC 2011, adjusted to 2026",1.308,119507,0.95,0.93,0.8835,0.78,0.94,C,Santa (Kaledu Senelis),105585,80781,112337
+TZA,United Republic of Tanzania,72563779,71486721,12748987,2.642,"UN HSC 2015, adjusted to 2026",1.775,7181023,0.42,0.035,0.0147,0.004,0.045,C,Parents (new clothes); Santa urban minority,105561,26381,323146
+UGA,Uganda,52761470,51442319,9327133,2.836,"UN HSC 2019, adjusted to 2026",1.835,5082210,0.55,0.035,0.0193,0.005,0.06,B,"Parents (new clothes); Father Christmas recent, parties only",98087,23503,304933
+MDG,Madagascar,33522055,31797306,5362089,2.312,"UN HSC 2018, adjusted to 2026",1.664,3223218,0.42,0.07,0.0294,0.008,0.08,C,"Parents, small presents; Dadabe Noely urban minority",94763,23372,257857
+ZWE,Zimbabwe,17273584,17314934,2708880,2.173,"UN HSC 2019, adjusted to 2026",1.61,1682420,0.58,0.095,0.0551,0.015,0.15,B,"Parents (new clothes, rice and chicken); Father Christmas urban minority",92701,22741,252363
+GHA,Ghana,35697560,35332689,5002947,2.301,"UN HSC 2019, adjusted to 2026",1.659,3014909,0.5,0.06,0.03,0.008,0.08,C,"Parents (Bronya clothes, treats); Father Christmas at church and parties",90447,21851,241193
+HRV,Croatia,3822346,3940713,202220,1.55,predicted from child-woman ratio,1.332,151779,0.95,0.6,0.57,0.35,0.75,C,Djed Bozicnjak (Santa); Mali Isus; Sveti Nikola 6 Dec,86514,46216,113834
+LBN,Lebanon,5897463,5067373,541375,1.966,predicted from child-woman ratio,1.528,354353,0.29,0.8,0.232,0.14,0.33,C,Papa Noel / Baba Noel on Christmas Eve,82210,44271,116936
+MOZ,Mozambique,36639856,35778148,6638240,2.614,"UN HSC 2018, adjusted to 2026",1.766,3758273,0.4,0.05,0.02,0.005,0.06,C,Parents (Dia da Familia); Pai Natal urban minority,75165,17242,225496
+PRI,Puerto Rico,3222688,3275311,122977,1.357,"UN HSC 2010, adjusted to 2026",1.227,100222,0.88,0.85,0.748,0.58,0.85,B,Santa 25 Dec and Three Kings 6 Jan,74966,49864,85188
+ZMB,Zambia,22521914,21509340,3717235,2.653,"UN HSC 2018, adjusted to 2026",1.779,2089345,0.62,0.055,0.0341,0.01,0.1,C,"Parents (new clothes, meal); Father Christmas at malls",71247,19196,208934
+UKR,Ukraine,39535852,36712351,1902986,1.385,"UN HSC 2012, adjusted to 2026",1.243,1531499,0.3,0.15,0.045,0.01,0.12,B,St Nicholas 6 Dec; New Year presents; Christmas 25 Dec since 2023 without a Santa figure,68917,13165,183780
+CRI,Costa Rica,5174783,5280891,351432,1.504,"UN HSC 2018, adjusted to 2026",1.309,268478,0.93,0.27,0.2511,0.16,0.33,A,Nino Dios; parents openly; Santa (Colacho) third,67415,37231,88598
+RUS,Russian Federation,143394457,145703552,8843567,1.549,"UN HSC 2010, adjusted to 2026",1.332,6641358,0.02,0.5,0.01,0.002,0.03,B,Ded Moroz 31 Dec; Christmas 7 Jan,66414,11555,199241
+EGY,Egypt,120101180,116235737,14312870,2.097,"UN HSC 2014, adjusted to 2026",1.582,9049454,0.01,0.7,0.007,0.002,0.02,C,Baba Noel on Coptic Christmas 7 Jan and New Year; little on 24-25 Dec,63346,16235,180989
+MYS,Malaysia,36385116,35073481,2846200,1.798,"UN HSC 2000, adjusted to 2026",1.453,1959314,0.07,0.45,0.0315,0.01,0.06,C,Parents openly among Christians; Santa in some urban homes,61718,17295,117559
+HKG,"China, Hong Kong SAR",7378600,7571469,274781,1.281,predicted from child-woman ratio,1.182,232422,0.5,0.5,0.25,0.1,0.4,B,Santa (secular) alongside presents given openly by parents,58105,19838,92969
+LVA,Latvia,1835933,1790076,106831,1.601,"UN HSC 2011, adjusted to 2026",1.361,78521,0.77,0.92,0.7084,0.55,0.82,C,Santa (Ziemassvetku vecitis) on 24 Dec; New Year for part of Russian speakers,55624,37682,64387
+SVN,Slovenia,2114573,2139884,117339,1.7,"UN HSC 2011, adjusted to 2026",1.408,83331,0.72,0.92,0.6624,0.45,0.8,C,Bozicek (Santa) 24-25 Dec; Miklavz 6 Dec; Dedek Mraz 31 Dec,55199,32924,66665
+PNG,Papua New Guinea,10947853,10707011,1460070,2.292,"UN HSC 2000, adjusted to 2026",1.656,881623,0.25,0.25,0.0625,0.02,0.15,C,Church and village feast; gifts openly; Santa at town events,55101,15969,132243
+ARE,United Arab Emirates,11574684,9561203,757892,1.505,predicted from child-woman ratio,1.31,578699,0.15,0.6,0.09,0.04,0.17,B,Santa among expatriate families,52083,20065,98379
+JAM,Jamaica,2833411,2823199,195997,1.526,"UN HSC 2011, adjusted to 2026",1.32,148472,0.75,0.45,0.3375,0.18,0.5,C,Santa; toys often bought openly at Grand Market on Christmas Eve,50109,23205,74236
+PAK,Pakistan,259299792,249693050,37313171,3.02,"UN HSC 2013, adjusted to 2026",1.889,19754595,0.008,0.3,0.0024,0.0,0.006,C,none; church Christmas (Bara Din) among Christians,47411,0,118528
+SGP,Singapore,5905750,6097972,275944,1.301,predicted from child-woman ratio,1.194,231048,0.4,0.5,0.2,0.08,0.33,C,Santa (secular) alongside presents given openly,46210,15803,76246
+EST,Estonia,1331064,1291459,79917,1.625,"UN HSC 2011, adjusted to 2026",1.373,58216,0.82,0.95,0.779,0.65,0.88,C,Santa (Jouluvana) on 24 Dec; New Year for part of Russian speakers,45350,33063,51230
+LKA,Sri Lanka,23348314,22000246,1959429,1.772,predicted from child-woman ratio,1.439,1361250,0.06,0.5,0.03,0.01,0.06,C,Santa (Naththal Seeya) among Christians,40837,11993,81675
+MWI,Malawi,22785535,22207031,3640699,2.05,"UN HSC 2019, adjusted to 2026",1.561,2332170,0.5,0.035,0.0175,0.004,0.05,C,"Parents (new clothes, meal); Father Christmas rare",40813,8358,116609
+BEN,Benin,15170420,14476691,2542163,2.994,"UN HSC 2018, adjusted to 2026",1.882,1351002,0.37,0.08,0.0296,0.008,0.08,C,Parents; Pere Noel at events and better-off homes,39990,10055,108080
+CUB,Cuba,10892659,11152631,609330,1.413,"UN HSC 2019, adjusted to 2026",1.258,484266,0.2,0.4,0.08,0.02,0.18,C,Mostly none (toys scarce); Three Kings 6 Jan remembered; some Santa,38741,8343,87168
+THA,Thailand,71559622,72358677,3781660,1.408,"UN HSC 2019, adjusted to 2026",1.255,3012727,0.03,0.4,0.012,0.002,0.03,C,none; Santa only in malls and schools,36153,5188,90382
+TTO,Trinidad and Tobago,1513272,1540986,102270,1.701,"UN HSC 2011, adjusted to 2026",1.408,72619,0.8,0.6,0.48,0.3,0.62,C,Santa; Christmas shared by Hindus and Muslims,34857,19128,45024
+REU,Réunion,886296,996743,69117,1.822,predicted from child-woman ratio,1.465,47184,0.6675,0.96,0.6408,0.456,0.91,C,by analogy with France (scaled by 0.75),30235,19026,42937
+GUY,Guyana,840891,832392,97623,1.961,"UN HSC 2019, adjusted to 2026",1.526,63981,0.78,0.6,0.468,0.28,0.6,C,Santa; Christmas shared across religions,29943,15980,38389
+NAM,Namibia,3153249,2716092,485926,2.615,"UN HSC 2013, adjusted to 2026",1.767,275077,0.72,0.15,0.108,0.04,0.25,C,"Father Christmas (Kersvader, Weihnachtsmann) in white, coloured, urban homes; parents elsewhere",29708,10096,68769
+TGO,Togo,9930921,9454186,1575262,2.541,"UN HSC 2017, adjusted to 2026",1.742,904406,0.4,0.08,0.032,0.008,0.08,C,Parents; Pere Noel at events and better-off homes,28941,6621,72353
+COG,Congo,6637787,6395079,1048897,2.46,"UN HSC 2014, adjusted to 2026",1.715,611565,0.58,0.08,0.0464,0.012,0.12,B,"Parents (jour des enfants); Pere Noel paid supermarket visit, richer homes",28377,6694,73388
+RWA,Rwanda,14889701,14851518,2228747,2.116,"UN HSC 2020, adjusted to 2026",1.589,1402980,0.55,0.035,0.0193,0.005,0.06,C,"Parents (Christmas clothes, meal); Pere Noel rare",27078,6295,84179
+SYR,Syrian Arab Republic,26472497,25410017,2784940,2.383,"UN HSC 2006, adjusted to 2026",1.69,1648076,0.03,0.5,0.015,0.004,0.03,C,Baba Noel among Christians,24721,5993,49442
+GAB,Gabon,2647400,2562209,393496,2.712,"UN HSC 2012, adjusted to 2026",1.798,218889,0.68,0.15,0.102,0.03,0.22,C,Parents; Pere Noel at public arbres de Noel and urban homes,22327,6046,48155
+MMR,Myanmar,55184827,54936521,5290663,1.83,"UN HSC 2016, adjusted to 2026",1.469,3602080,0.03,0.2,0.006,0.001,0.02,C,none; church Christmas among Christian minorities,21612,3187,72042
+SEN,Senegal,19366552,18715205,2899628,4.221,"UN HSC 2017, adjusted to 2026",2.085,1390968,0.06,0.25,0.015,0.004,0.05,C,Pere Noel in Dakar middle class incl. some Muslim families; otherwise none,20865,5298,69548
+BFA,Burkina Faso,24601699,24448631,3952297,3.012,"UN HSC 2014, adjusted to 2026",1.887,2094837,0.18,0.055,0.0099,0.002,0.03,C,Parents among Christian minority; Pere Noel at events,20739,3900,62845
+MDA,Republic of Moldova,2961262,3225738,212709,1.714,"UN HSC 2012, adjusted to 2026",1.414,150416,0.15,0.9,0.135,0.04,0.3,C,"Mos Craciun, mostly at New Year; Christmas 7 Jan for most",20306,5288,45125
+HUN,Hungary,9585819,9878594,558720,1.619,"UN HSC 2011, adjusted to 2026",1.37,407873,0.97,0.05,0.0485,0.02,0.1,C,Jezuska (Baby Jesus) and angels; Mikulas/Telapo 6 Dec,19782,7125,40787
+MUS,Mauritius,1265063,1302941,71780,1.443,predicted from child-woman ratio,1.275,56277,0.51,0.68,0.3468,0.18,0.5,C,"Pere Noel (Bonhomme Noel), across communities",19517,8744,28138
+CYP,Cyprus,1382337,1276508,90809,1.698,"UN HSC 2011, adjusted to 2026",1.407,64542,0.34,0.85,0.289,0.12,0.5,C,Agios Vasilis 31 Dec/1 Jan; none for Turkish Cypriots,18653,6799,32271
+MLT,Malta,549013,538297,27760,1.469,"UN HSC 2011, adjusted to 2026",1.29,21518,0.94,0.92,0.8648,0.75,0.93,C,Santa (Father Christmas),18609,13953,20012
+IRQ,Iraq,48007435,47544415,6626177,2.886,"UN HSC 2018, adjusted to 2026",1.851,3580413,0.01,0.5,0.005,0.001,0.02,C,Baba Noel among Christians; some secular celebration,17902,3319,71608
+AUT,Austria,9107266,9030963,518661,1.653,"UN HSC 2011, adjusted to 2026",1.387,373954,0.88,0.05,0.044,0.02,0.09,A,Christkind; Nikolo 6 Dec,16454,6545,33656
+BDI,Burundi,14729164,13905536,2547861,2.589,"UN HSC 2016, adjusted to 2026",1.758,1449352,0.45,0.025,0.0113,0.003,0.04,C,"Parents (new clothes, meal); Pere Noel rare",16378,3986,57974
+LBR,Liberia,5853955,5690951,909788,2.456,"UN HSC 2019, adjusted to 2026",1.714,530800,0.55,0.055,0.0303,0.008,0.09,C,Parents; Old Man Bayka begs rather than gives; Santa urban minority,16083,3873,47772
+BLZ,Belize,428659,422736,43723,1.883,"UN HSC 2015, adjusted to 2026",1.495,29256,0.78,0.65,0.507,0.3,0.65,C,Santa; Nino Dios in Mestizo and Maya homes,14833,7798,19016
+JOR,Jordan,11589538,11447643,1351538,2.304,"UN HSC 2017, adjusted to 2026",1.661,813920,0.03,0.6,0.018,0.005,0.035,C,Baba Noel among Christians,14651,3687,28487
+BWA,Botswana,2603392,2742798,344518,2.283,"UN HSC 2011, adjusted to 2026",1.652,208489,0.7,0.1,0.07,0.02,0.18,C,"Parents (new clothes, homemade gifts); Father Christmas urban minority",14594,3775,37528
+GUF,French Guiana,318884,325093,39038,2.212,predicted from child-woman ratio,1.625,24020,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),14292,8673,18015
+ETH,Ethiopia,138902185,132177698,22393118,2.462,"UN HSC 2019, adjusted to 2026",1.716,13051079,0.005,0.2,0.001,0.0,0.005,B,"none on 25 Dec; Genna 7 Jan, no gift tradition",13051,0,65255
+LUX,Luxembourg,687443,664688,42681,1.683,"UN HSC 2011, adjusted to 2026",1.401,30474,0.85,0.5,0.425,0.25,0.6,C,Kleeschen 6 Dec; Christkind; Pere Noel/Pai Natal in immigrant homes,12951,6681,18284
+SAU,Saudi Arabia,35165789,38040508,3252821,1.938,predicted from child-woman ratio,1.517,2144775,0.012,0.5,0.006,0.002,0.02,C,none; private Santa among expatriate families,12869,3819,42895
+BGD,Bangladesh,177818039,175339297,19546394,1.659,"UN HSC 2019, adjusted to 2026",1.39,14063142,0.003,0.3,0.0009,0.0,0.003,C,none,12657,0,42189
+BHS,Bahamas,404634,417790,26498,1.536,predicted from child-woman ratio,1.325,19997,0.88,0.7,0.616,0.42,0.76,C,Santa,12318,7298,15198
+TCD,Chad,21560386,19252953,4080317,3.466,"UN HSC 2019, adjusted to 2026",2.001,2039641,0.2,0.03,0.006,0.001,0.02,C,Parents among Christian minority; Pere Noel negligible,12238,1923,40793
+BLR,Belarus,8937018,9420099,496201,1.516,"UN HSC 2019, adjusted to 2026",1.315,377335,0.08,0.4,0.032,0.01,0.07,C,Dzied Maroz 31 Dec; 25 Dec only among Catholics,12075,3274,26413
+KWT,Kuwait,5102772,4384843,357634,1.631,predicted from child-woman ratio,1.376,259968,0.08,0.55,0.044,0.015,0.09,C,Santa among expatriate families,11439,3408,23397
+NCL,New Caledonia,297893,298873,24951,1.751,predicted from child-woman ratio,1.43,17448,0.6675,0.96,0.6408,0.456,0.91,C,by analogy with France (scaled by 0.75),11181,7004,15878
+LSO,Lesotho,2389341,2373093,317024,1.771,"UN HSC 2018, adjusted to 2026",1.439,220280,0.65,0.075,0.0488,0.012,0.14,C,Parents (Christmas clothes); Father Christmas minority,10750,2329,30839
+OMN,Oman,5671457,4880383,550269,2.037,predicted from child-woman ratio,1.554,354010,0.05,0.55,0.0275,0.01,0.06,C,Santa among expatriate families,9735,3171,21241
+TUR,Türkiye,87926085,86724443,6950693,1.763,"UN HSC 2004, adjusted to 2026",1.436,4841381,0.004,0.5,0.002,0.0005,0.01,C,none (Noel Baba is a New Year figure),9683,2132,48414
+GLP,Guadeloupe,372458,396874,22241,1.732,predicted from child-woman ratio,1.422,15643,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),9308,5504,11733
+SUR,Suriname,645265,625494,63636,2.044,"UN HSC 2018, adjusted to 2026",1.558,40854,0.45,0.5,0.225,0.1,0.38,C,Kinderdag (ex-Sinterklaas) 5 Dec main; Santa (Kerstman) minor,9192,3660,15524
+FJI,Fiji,937288,949992,98409,2.05,"UN HSC 2014, adjusted to 2026",1.561,63047,0.4,0.35,0.14,0.05,0.28,C,Church and family feast; Santa in towns,8827,2824,17653
+BRB,Barbados,282728,282580,18962,1.568,"UN HSC 2012, adjusted to 2026",1.342,14127,0.88,0.7,0.616,0.42,0.76,C,Santa / Father Christmas,8702,5167,10737
+BIH,Bosnia and Herzegovina,3114247,3205286,156726,1.592,"UN HSC 2011, adjusted to 2026",1.355,115656,0.15,0.5,0.075,0.03,0.12,C,Djed Mraz 31 Dec; Christmas presents only among Catholics,8674,3026,13879
+PYF,French Polynesia,283086,311452,18363,1.618,predicted from child-woman ratio,1.369,13409,0.6675,0.96,0.6408,0.456,0.91,C,by analogy with France (scaled by 0.75),8593,5340,12202
+NPL,Nepal,29629406,32901287,3241464,1.732,"UN HSC 2019, adjusted to 2026",1.422,2280013,0.012,0.3,0.0036,0.0,0.01,C,none,8208,0,22800
+CPV,Cabo Verde,529643,610209,48502,1.824,predicted from child-woman ratio,1.466,33080,0.75,0.33,0.2475,0.08,0.45,C,Pai Natal (Portuguese-style); parents openly in poorer homes,8187,2341,14886
+KAZ,Kazakhstan,21083624,20029202,2530373,2.157,"UN HSC 2015, adjusted to 2026",1.604,1577656,0.01,0.5,0.005,0.0,0.015,C,Ayaz Ata / Ded Moroz 31 Dec,7888,0,23665
+MTQ,Martinique,337716,365819,18334,1.696,predicted from child-woman ratio,1.406,13040,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),7759,4578,9780
+GNQ,Equatorial Guinea,1984472,1786858,298265,3.086,"UN HSC 2000, adjusted to 2026",1.907,156375,0.55,0.09,0.0495,0.01,0.15,C,Parents; Papa Noel minority; Reyes 6 Jan also known,7741,1459,23456
+QAT,Qatar,3173568,2758540,202256,2.209,"UN HSC 2012, adjusted to 2026",1.624,124516,0.1,0.6,0.06,0.02,0.12,C,Santa among expatriate families,7471,2248,14942
+ALB,Albania,2751026,2816762,168744,1.594,"UN HSC 2017, adjusted to 2026",1.356,124401,0.1,0.6,0.06,0.02,0.12,C,Babagjyshi at New Year; Christmas presents among some Christians,7464,2170,14928
+CAF,Central African Republic,5698991,6034235,1086027,3.072,"UN HSC 2018, adjusted to 2026",1.903,570584,0.42,0.03,0.0126,0.003,0.04,C,"Parents (clothes, meal); Pere Noel rare",7189,1597,22823
+SVK,Slovakia,5451343,5613632,338325,1.624,"UN HSC 2011, adjusted to 2026",1.372,246544,0.97,0.03,0.0291,0.01,0.07,C,Jezisko (Baby Jesus); Mikulas 6 Dec,7174,2154,17258
+SWZ,Eswatini,1269864,1229877,167212,2.336,"UN HSC 2014, adjusted to 2026",1.673,99955,0.7,0.1,0.07,0.02,0.17,C,Parents (Christmas clothes); Father Christmas urban minority,6997,1814,16992
+ISR,Israel,9647689,9826187,1055359,2.221,"UN HSC 1995, adjusted to 2026",1.629,647983,0.015,0.7,0.0105,0.004,0.02,C,Baba Noel among Christian Arabs; Ded Moroz 31 Dec among Russian speakers,6804,2341,12960
+GUM,Guam,170199,175263,17637,2.177,predicted from child-woman ratio,1.612,10944,0.6975,0.87,0.6068,0.432,0.87,C,by analogy with United States (scaled by 0.75),6641,4261,9522
+SLE,Sierra Leone,8996751,9104778,1359912,2.563,"UN HSC 2019, adjusted to 2026",1.749,777370,0.16,0.05,0.008,0.002,0.025,C,Parents among Christian minority; Father Christmas marginal,6219,1424,19434
+LCA,Saint Lucia,180498,181310,12273,1.432,"UN HSC 2012, adjusted to 2026",1.269,9672,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),5755,3337,7254
+TLS,Timor-Leste,1436937,1412296,189073,2.278,"UN HSC 2016, adjusted to 2026",1.651,114551,0.25,0.2,0.05,0.01,0.12,C,Church and family; Baby Jesus crib; little Santa,5728,1037,13746
+MAC,"China, Macao SAR",723196,637294,37046,1.343,predicted from child-woman ratio,1.219,30392,0.4,0.45,0.18,0.06,0.32,C,Santa (Pai Natal) minority; parents openly,5470,1563,9725
+SRB,Serbia,6641966,7143736,377939,1.655,"UN HSC 2019, adjusted to 2026",1.388,272349,0.05,0.4,0.02,0.005,0.05,C,Deda Mraz 31 Dec; Christmas 7 Jan,5447,1192,13617
+BHR,Bahrain,1675573,1511985,119915,1.692,predicted from child-woman ratio,1.404,85379,0.1,0.6,0.06,0.02,0.12,C,Santa among expatriate families,5123,1498,10246
+GIN,Guinea,15441992,14881281,2550556,3.334,"UN HSC 2021, adjusted to 2026",1.969,1295542,0.07,0.055,0.0039,0.001,0.012,C,Christian minority only; Pere Noel marginal,5053,1217,15547
+MLI,Mali,25932278,24873710,4821261,3.166,"UN HSC 2018, adjusted to 2026",1.93,2498455,0.02,0.1,0.002,0.0,0.006,C,Christian minority only; Pere Noel marginal,4997,0,14991
+SSD,South Sudan,12436041,11442839,1750224,3.349,"UN HSC 2010, adjusted to 2026",1.972,887522,0.28,0.02,0.0056,0.001,0.02,C,"none (church, food); Santa negligible",4970,834,17750
+UZB,Uzbekistan,37724227,36280384,5044864,2.277,"UN HSC 2006, adjusted to 2026",1.65,3057096,0.003,0.5,0.0015,0.0,0.005,C,Qorbobo / Ded Moroz 31 Dec,4586,0,15285
+CZE,Czechia,10527784,10477157,643847,1.641,"UN HSC 2011, adjusted to 2026",1.381,466255,0.97,0.01,0.0097,0.003,0.03,A,Jezisek (Baby Jesus); Mikulas 5-6 Dec,4523,1223,13988
+MAR,Morocco,38762443,39134845,3809251,1.995,"UN HSC 2014, adjusted to 2026",1.538,2475963,0.003,0.6,0.0018,0.0,0.006,C,none,4457,0,14856
+CUW,Curaçao,185457,193837,9143,1.496,predicted from child-woman ratio,1.305,7005,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),4168,2427,5254
+DZA,Algeria,48028338,46902146,5740988,2.336,"UN HSC 2018, adjusted to 2026",1.673,3431780,0.002,0.6,0.0012,0.0,0.004,C,none,4118,0,13727
+ISL,Iceland,402332,380010,28465,1.619,predicted from child-woman ratio,1.37,20777,0.96,0.2,0.192,0.05,0.6,C,Yule Lads leave shoe gifts 12-24 Dec; main presents from family on 24 Dec,3989,907,12466
+GRD,Grenada,117373,128504,8273,1.605,predicted from child-woman ratio,1.362,6072,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),3613,2120,4554
+JEY,Jersey,104119,113891,5520,1.527,predicted from child-woman ratio,1.321,4180,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,3574,2831,3804
+SYC,Seychelles,134980,108671,10772,1.761,predicted from child-woman ratio,1.435,7509,0.85,0.5,0.425,0.15,0.65,C,Father Christmas (Papa Nwel) and parents,3191,992,4881
+VCT,Saint Vincent and the Grenadines,99254,102872,7559,1.789,predicted from child-woman ratio,1.448,5220,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),3106,1842,3915
+SLB,Solomon Islands,858293,768638,124410,2.487,predicted from child-woman ratio,1.724,72163,0.2,0.2,0.04,0.01,0.1,C,Church and village feast; little Santa,2887,659,7216
+KHM,Cambodia,18051220,17310961,2167588,1.915,"UN HSC 2014, adjusted to 2026",1.507,1437979,0.005,0.4,0.002,0.0,0.008,C,none,2876,0,11504
+ATG,Antigua and Barbuda,94634,95319,6412,1.566,predicted from child-woman ratio,1.341,4781,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),2845,1665,3586
+ABW,Aruba,108175,106043,6478,1.632,predicted from child-woman ratio,1.376,4707,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),2801,1646,3530
+IMN,Isle of Man,84075,85082,4253,1.581,predicted from child-woman ratio,1.349,3152,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,2695,2143,2868
+CYM,Cayman Islands,77217,70445,5069,1.48,predicted from child-woman ratio,1.296,3910,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),2327,1353,2933
+VIR,United States Virgin Islands,83414,97364,5550,1.748,predicted from child-woman ratio,1.429,3884,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),2311,1368,2913
+GNB,Guinea-Bissau,2297816,2238172,349351,3.179,"UN HSC 2018, adjusted to 2026",1.933,180755,0.15,0.08,0.012,0.003,0.035,C,Parents among Christian minority; Pai Natal marginal,2169,508,6326
+GRL,Greenland,55650,51860,4780,1.802,predicted from child-woman ratio,1.454,3286,0.93,0.7,0.651,0.45,0.82,C,by analogy with Denmark,2139,1306,2695
+GGY,Guernsey,64637,64027,3229,1.542,predicted from child-woman ratio,1.328,2431,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,2079,1649,2213
+WSM,Samoa,220544,232231,33356,3.336,"UN HSC 2019, adjusted to 2026",1.969,16941,0.4,0.3,0.12,0.04,0.28,C,Father gives practical presents openly; church,2033,637,4743
+FRO,Faroe Islands,56554,53623,4472,1.861,predicted from child-woman ratio,1.484,3013,0.93,0.7,0.651,0.45,0.82,C,by analogy with Denmark,1961,1203,2471
+DMA,Dominica,65530,73685,4337,1.594,predicted from child-woman ratio,1.357,3197,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),1902,1115,2398
+STP,Sao Tome and Principe,245000,240979,36195,2.126,"UN HSC 2019, adjusted to 2026",1.592,22730,0.6,0.13,0.078,0.02,0.2,C,Parents; Pai Natal minority,1773,408,4546
+PSE,State of Palestine,5692794,5266932,855507,2.594,"UN HSC 2019, adjusted to 2026",1.759,486224,0.006,0.6,0.0036,0.001,0.008,C,Baba Noel among Christians; Orthodox keep 7 Jan,1750,446,3890
+KIR,Kiribati,138456,137973,19155,2.595,"UN HSC 2018, adjusted to 2026",1.76,10884,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),1741,499,3809
+GIB,Gibraltar,40888,12365,2827,1.657,predicted from child-woman ratio,1.389,2036,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,1741,1390,1852
+IRN,Iran (Islamic Republic of),93168493,90421395,7700093,1.579,"UN HSC 2011, adjusted to 2026",1.348,5710812,0.0005,0.5,0.0003,0.0,0.002,C,none; tiny Assyrian and Armenian minorities,1713,0,11422
+ASM,American Samoa,45342,43155,4427,2.123,predicted from child-woman ratio,1.591,2782,0.6975,0.87,0.6068,0.432,0.87,C,by analogy with United States (scaled by 0.75),1688,1079,2420
+KNA,Saint Kitts and Nevis,47017,47935,3427,1.566,predicted from child-woman ratio,1.341,2556,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),1521,890,1917
+AND,Andorra,83775,79179,3264,1.372,predicted from child-woman ratio,1.235,2642,0.68,0.84,0.5712,0.45,0.66,C,by analogy with Spain,1509,1021,1744
+BMU,Bermuda,64476,63778,3288,1.528,predicted from child-woman ratio,1.321,2488,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),1481,864,1866
+TCA,Turks and Caicos Islands,47170,46797,3157,1.502,"UN HSC 2019, adjusted to 2026",1.308,2413,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),1436,836,1810
+SDN,Sudan,53282717,50829129,8836275,2.97,"UN HSC 2014, adjusted to 2026",1.875,4712108,0.003,0.1,0.0003,0.0,0.002,C,"none (0.5 pct Christian, many keep Coptic 7 Jan)",1414,0,9424
+FSM,Micronesia (Fed. States of),114196,106249,14170,2.235,predicted from child-woman ratio,1.634,8672,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),1387,392,3035
+MNG,Mongolia,3556796,3542649,428869,2.062,"UN HSC 2018, adjusted to 2026",1.567,273662,0.01,0.5,0.005,0.0,0.02,C,Uvliin Uvgun (Grandfather Winter) at New Year 31 Dec,1368,0,5473
+NER,Niger,28814879,29229282,5378047,3.33,"UN HSC 2012, adjusted to 2026",1.968,2733061,0.005,0.1,0.0005,0.0,0.002,C,none (under 1 pct Christian),1367,0,5466
+MNP,Northern Mariana Islands,42933,50255,3402,2.045,predicted from child-woman ratio,1.558,2183,0.6975,0.87,0.6068,0.432,0.87,C,by analogy with United States (scaled by 0.75),1325,845,1899
+MCO,Monaco,38108,79301,2210,1.764,predicted from child-woman ratio,1.436,1539,0.89,0.96,0.8544,0.76,0.91,C,by analogy with France,1315,1030,1400
+VUT,Vanuatu,342576,350198,52565,2.429,"UN HSC 2007, adjusted to 2026",1.705,30828,0.2,0.2,0.04,0.01,0.1,C,Church and village feast; little Santa,1233,281,3083
+AZE,Azerbaijan,10454855,10459644,807448,1.871,"UN HSC 2006, adjusted to 2026",1.489,542208,0.004,0.5,0.002,0.0005,0.01,C,Shakhta Baba at New Year; none at Christmas,1084,241,5422
+SXM,Sint Maarten (Dutch part),44473,19517,2294,1.484,predicted from child-woman ratio,1.299,1766,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),1051,611,1325
+GEO,Georgia,3804644,3730779,297175,1.789,"UN HSC 2018, adjusted to 2026",1.448,205200,0.01,0.5,0.005,0.001,0.02,C,Tovlis Babua at New Year; Christmas 7 Jan,1026,181,4104
+VGB,British Virgin Islands,39960,31946,2017,1.336,predicted from child-woman ratio,1.215,1661,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),988,569,1246
+SMR,San Marino,33632,25898,1418,1.484,predicted from child-woman ratio,1.299,1092,0.93,0.93,0.8649,0.78,0.92,C,by analogy with Italy,944,737,1005
+LAO,Lao People's Democratic Republic,7974025,7735239,948680,1.951,"UN HSC 2017, adjusted to 2026",1.522,623349,0.005,0.3,0.0015,0.0,0.006,C,none,935,0,3740
+XKX,Kosovo (under UNSC res. 1244),1666992,1635697,117685,1.972,"UN HSC 2019, adjusted to 2026",1.53,76902,0.02,0.6,0.012,0.003,0.03,C,New Year (Babadimri); none at Christmas,923,206,2307
+BES,"Bonaire, Sint Eustatius and Saba",31932,27399,1984,1.537,predicted from child-woman ratio,1.326,1497,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),890,520,1122
+TUN,Tunisia,12415143,12708699,1100565,1.949,"UN HSC 2018, adjusted to 2026",1.521,723512,0.002,0.6,0.0012,0.0,0.004,C,none,868,0,2894
+KGZ,Kyrgyzstan,7400471,6856164,950859,2.261,"UN HSC 2018, adjusted to 2026",1.644,578457,0.003,0.5,0.0015,0.0,0.006,C,Ayaz Ata / Ded Moroz 31 Dec,868,0,3471
+GMB,Gambia,2884087,2893447,451727,4.244,"UN HSC 2020, adjusted to 2026",2.085,216696,0.035,0.1,0.0035,0.001,0.012,C,Christian minority only; Father Christmas marginal,758,206,2600
+ARM,Armenia,2930918,2767904,209722,1.735,"UN HSC 2016, adjusted to 2026",1.423,147370,0.01,0.5,0.005,0.001,0.02,C,Dzmer Pap at New Year; Christmas 6 Jan,737,130,2947
+MAF,Saint Martin (French part),23923,58392,1869,2.068,predicted from child-woman ratio,1.57,1191,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),708,427,893
+TON,Tonga,103307,108942,13563,2.531,"UN HSC 2019, adjusted to 2026",1.739,7801,0.35,0.25,0.0875,0.03,0.22,C,Church and feast; gifts within the family openly,683,214,1716
+MNE,Montenegro,626244,627163,43513,1.894,"UN HSC 2018, adjusted to 2026",1.499,29026,0.04,0.5,0.02,0.005,0.04,C,Djed Mraz 31 Dec; Christmas 7 Jan,581,129,1161
+PRK,Dem. People's Republic of Korea,26633694,26138178,2046468,1.71,predicted from child-woman ratio,1.412,1449194,0.002,0.2,0.0004,0.0,0.003,C,none,580,0,4348
+TKM,Turkmenistan,7736632,6885082,970665,2.512,"UN HSC 2019, adjusted to 2026",1.732,560288,0.002,0.5,0.001,0.0,0.004,C,Ayaz Baba / Ded Moroz 31 Dec,560,0,2241
+TJK,Tajikistan,10978602,10535963,1583568,2.693,"UN HSC 2017, adjusted to 2026",1.792,883685,0.001,0.5,0.0005,0.0,0.002,C,Boboi Barfi / Ded Moroz 31 Dec,442,0,1767
+BRN,Brunei Darussalam,469780,462924,37814,1.696,predicted from child-woman ratio,1.406,26890,0.04,0.4,0.016,0.003,0.03,C,none publicly (public Christmas banned); private among Christians,430,71,807
+MHL,Marshall Islands,35101,40289,4663,2.571,predicted from child-woman ratio,1.752,2662,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),426,122,932
+MKD,North Macedonia,1804062,2088740,114182,1.728,"UN HSC 2018, adjusted to 2026",1.42,80411,0.01,0.5,0.005,0.001,0.02,C,Dedo Mraz 31 Dec; Christmas 7 Jan,402,71,1608
+AIA,Anguilla,14846,15037,837,1.499,predicted from child-woman ratio,1.307,641,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),381,222,480
+BLM,Saint Barthélemy,11572,11043,875,1.664,predicted from child-woman ratio,1.393,628,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),374,220,471
+ERI,Eritrea,3682667,3939174,542782,2.589,predicted from child-woman ratio,1.758,308787,0.01,0.1,0.001,0.0,0.005,C,none on 25 Dec; Lidet 7 Jan,309,0,1544
+LBY,Libya,7539849,7042460,777303,1.953,predicted from child-woman ratio,1.523,510464,0.001,0.5,0.0005,0.0,0.002,C,none,255,0,1021
+SOM,Somalia,20305912,20159243,3937666,3.307,"UN HSC 2011, adjusted to 2026",1.963,2006216,0.001,0.1,0.0001,0.0,0.001,C,none,201,0,2006
+DJI,Djibouti,1199459,1172212,135805,2.247,"UN HSC 2006, adjusted to 2026",1.639,82878,0.008,0.25,0.002,0.0,0.006,C,"none (about 1 pct Christian, part Ethiopian Orthodox 7 Jan)",166,0,497
+NRU,Nauru,12125,12979,1737,2.533,predicted from child-woman ratio,1.739,999,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),160,46,350
+BTN,Bhutan,802219,1007920,58104,1.554,"UN HSC 2010, adjusted to 2026",1.334,43554,0.012,0.3,0.0036,0.0,0.01,C,by analogy with Nepal,157,0,436
+SHN,Saint Helena,5169,5196,247,1.64,predicted from child-woman ratio,1.38,179,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,153,122,163
+SPM,Saint Pierre and Miquelon,5537,5787,232,1.544,predicted from child-woman ratio,1.329,175,0.89,0.96,0.8544,0.76,0.91,C,by analogy with France,149,115,159
+MRT,Mauritania,5461322,5022146,944921,3.173,"UN HSC 2015, adjusted to 2026",1.931,489226,0.002,0.15,0.0003,0.0,0.002,C,none,147,0,978
+FLK,Falkland Islands (Malvinas),3490,3817,214,1.576,predicted from child-woman ratio,1.347,159,0.9,0.95,0.855,0.78,0.91,C,by analogy with United Kingdom,136,108,145
+PLW,Palau,17642,17762,1184,1.749,predicted from child-woman ratio,1.429,828,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),133,36,290
+MSR,Montserrat,4352,4359,291,1.591,predicted from child-woman ratio,1.355,215,0.85,0.7,0.595,0.4,0.75,C,by analogy with Other small Caribbean islands (default),128,75,161
+COK,Cook Islands,12851,15957,1076,2.094,predicted from child-woman ratio,1.58,681,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),109,31,238
+TUV,Tuvalu,9386,11243,1249,2.895,"UN HSC 2019, adjusted to 2026",1.853,674,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),108,31,236
+WLF,Wallis and Futuna Islands,11138,11387,690,1.703,predicted from child-woman ratio,1.409,490,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),78,21,171
+COM,Comoros,899015,883075,134541,2.589,"UN HSC 2012, adjusted to 2026",1.758,76529,0.004,0.25,0.001,0.0,0.004,C,none (0.5 pct Christian),77,0,306
+LIE,Liechtenstein,40388,41263,2310,1.569,predicted from child-woman ratio,1.343,1721,0.88,0.05,0.044,0.02,0.09,C,by analogy with Austria,76,30,155
+ESH,Western Sahara,610822,2539,55850,1.831,predicted from child-woman ratio,1.469,38007,0.003,0.6,0.0018,0.0,0.006,C,by analogy with Morocco,68,0,228
+MYT,Mayotte,347544,356021,58906,2.755,predicted from child-woman ratio,1.81,32536,0.004,0.25,0.001,0.0,0.004,C,by analogy with Comoros,33,0,130
+MDV,Maldives,531517,515223,37065,2.089,"UN HSC 2017, adjusted to 2026",1.578,23483,0.003,0.3,0.0009,0.0,0.003,C,by analogy with Bangladesh,21,0,70
+NIU,Niue,1841,1935,149,1.931,predicted from child-woman ratio,1.514,98,0.4,0.4,0.16,0.05,0.35,C,by analogy with Other small Pacific islands (default),16,4,34
+AFG,Afghanistan,45047067,44180542,7823065,3.604,"UN HSC 2015, adjusted to 2026",2.032,3850015,0.0,0.0,0.0,0.0,0.0005,C,none,0,0,1925
+YEM,Yemen,42961661,35956987,7407969,3.299,"UN HSC 2013, adjusted to 2026",1.961,3777798,0.0,0.0,0.0,0.0,0.0005,C,none,0,0,1889

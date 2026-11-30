@@ -2,7 +2,7 @@ rules:
 
 branch: 'main'
 gha_enabled: True
-description: 'solresol/quantum-santa is a set of programs to populate and read outputs/ and santa_routes.db . Almost everything is a separate standalone program. methodology.sh is the sequencing code.'
+description: 'solresol/quantum-santa estimates where Santa-believing households are (data/) from public population data and computes the physics of visiting them. Almost everything is a separate standalone program; METHODOLOGY.md gives the order they run in.'
 
 # This sets whether to create pull requests as drafts. If this is set to True, then all pull requests will be created as drafts and GitHub Actions will not be triggered.
 draft: False

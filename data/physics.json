@@ -1,0 +1,245 @@
+{
+ "assumptions": {
+  "night_start_local": 22.0,
+  "night_end_local": 6.0,
+  "santa_mass_kg": 100.0,
+  "dwell_time_per_household_s": 0.0
+ },
+ "particle": {
+  "households": 64672478,
+  "first_zone_utc_offset": 14.0,
+  "last_zone_utc_offset": -11.0,
+  "hours_available": 33.0,
+  "average_time_per_household_ms": 1.8369483305711558,
+  "households_per_second": 544.3811256732919,
+  "shortest_route_km": 13328863.303772734,
+  "average_speed_km_per_s": 112.19581905532604,
+  "typical_hop_m": 95.0662055702023,
+  "min_peak_acceleration_m_s2": 234501105.39427534,
+  "min_peak_acceleration_g": 23912457.91317885,
+  "binding_run_of_zones": {
+   "from_utc_offset": 2.0,
+   "to_utc_offset": -6.0,
+   "hours": 16.0
+  },
+  "min_peak_acceleration_g_ignoring_time_zones": 11491364.338827504,
+  "peak_speed_on_typical_hop_km_per_s": 149.30884197478682,
+  "peak_speed_fraction_of_light": 0.0004980406877840363,
+  "force_on_santa_newtons": 23450110539.427532,
+  "kinetic_energy_spent_joules": 3.1256331783838984e+20
+ },
+ "wave": {
+  "delivery_orders_log10": 477051687.0105287,
+  "delivery_orders_digits": 477051688,
+  "typical_acceleration_of_mean_position_g": 0.008641961119930723,
+  "peak_acceleration_of_mean_position_m_s2": 0.41717913109882065,
+  "peak_acceleration_of_mean_position_g": 0.042540432369751205,
+  "typical_speed_of_mean_position_km_per_h": 1175.763507464508,
+  "peak_speed_of_mean_position_km_per_h": 3579.9937409335935,
+  "particle_to_wave_acceleration_ratio": 2767017530.087029,
+  "hours_between_1_and_99_percent": 20.783333333333335
+ },
+ "decoherence": {
+  "air_molecule_collisions_per_second": 6.003307678865602e+27,
+  "coherence_time_in_air_s": 1.6657483732184157e-28,
+  "de_broglie_wavelength_at_peak_speed_m": 4.437828371288901e-41,
+  "santa_mass_in_daltons": 6.0221407497506215e+28
+ },
+ "hurry": {
+  "zone_utc_offset": -5.0,
+  "households": 10568554,
+  "time_allowed_s": 1.6657483732184157e-28,
+  "newtonian_acceleration_g": 1.3678388411749258e+71,
+  "newtonian_acceleration_log10_g": 71.13603493180558,
+  "speed_needed_on_typical_hop_in_units_of_c": 1.9036892579205958e+21,
+  "distance_light_travels_m": 4.993787992166502e-20,
+  "proton_diameters_light_travels": 2.9724928524800605e-05
+ },
+ "zones": [
+  {
+   "utc_offset": 14.0,
+   "households": 147,
+   "sum_sqrt_hop_sqrt_m": 1970.3973380091834
+  },
+  {
+   "utc_offset": 13.75,
+   "households": 25,
+   "sum_sqrt_hop_sqrt_m": 600.9976292968869
+  },
+  {
+   "utc_offset": 13.0,
+   "households": 207017,
+   "sum_sqrt_hop_sqrt_m": 1955310.203749956
+  },
+  {
+   "utc_offset": 12.0,
+   "households": 11438,
+   "sum_sqrt_hop_sqrt_m": 165630.8739947069
+  },
+  {
+   "utc_offset": 11.0,
+   "households": 658552,
+   "sum_sqrt_hop_sqrt_m": 5659245.270343142
+  },
+  {
+   "utc_offset": 10.5,
+   "households": 71922,
+   "sum_sqrt_hop_sqrt_m": 679559.4957073097
+  },
+  {
+   "utc_offset": 10.0,
+   "households": 277335,
+   "sum_sqrt_hop_sqrt_m": 3023537.8178283432
+  },
+  {
+   "utc_offset": 9.5,
+   "households": 10275,
+   "sum_sqrt_hop_sqrt_m": 111209.81156026166
+  },
+  {
+   "utc_offset": 9.0,
+   "households": 3170570,
+   "sum_sqrt_hop_sqrt_m": 26172773.765668977
+  },
+  {
+   "utc_offset": 8.75,
+   "households": 4,
+   "sum_sqrt_hop_sqrt_m": 118.46775992017929
+  },
+  {
+   "utc_offset": 8.0,
+   "households": 4286162,
+   "sum_sqrt_hop_sqrt_m": 54860851.122712255
+  },
+  {
+   "utc_offset": 7.0,
+   "households": 978476,
+   "sum_sqrt_hop_sqrt_m": 13363486.73694344
+  },
+  {
+   "utc_offset": 6.5,
+   "households": 22209,
+   "sum_sqrt_hop_sqrt_m": 496840.7502943829
+  },
+  {
+   "utc_offset": 6.0,
+   "households": 70852,
+   "sum_sqrt_hop_sqrt_m": 1298339.519925842
+  },
+  {
+   "utc_offset": 5.75,
+   "households": 8078,
+   "sum_sqrt_hop_sqrt_m": 242782.79523032845
+  },
+  {
+   "utc_offset": 5.5,
+   "households": 2242249,
+   "sum_sqrt_hop_sqrt_m": 33511224.609529097
+  },
+  {
+   "utc_offset": 5.0,
+   "households": 70574,
+   "sum_sqrt_hop_sqrt_m": 1843665.6151093708
+  },
+  {
+   "utc_offset": 4.5,
+   "households": 26,
+   "sum_sqrt_hop_sqrt_m": 642.754885418638
+  },
+  {
+   "utc_offset": 4.0,
+   "households": 121807,
+   "sum_sqrt_hop_sqrt_m": 1384046.4823108627
+  },
+  {
+   "utc_offset": 3.5,
+   "households": 1716,
+   "sum_sqrt_hop_sqrt_m": 71040.94135957991
+  },
+  {
+   "utc_offset": 3.0,
+   "households": 669781,
+   "sum_sqrt_hop_sqrt_m": 12708378.557776215
+  },
+  {
+   "utc_offset": 2.0,
+   "households": 3185194,
+   "sum_sqrt_hop_sqrt_m": 37111151.18240027
+  },
+  {
+   "utc_offset": 1.0,
+   "households": 10218354,
+   "sum_sqrt_hop_sqrt_m": 101998766.69299503
+  },
+  {
+   "utc_offset": 0.0,
+   "households": 3664642,
+   "sum_sqrt_hop_sqrt_m": 30784937.189762417
+  },
+  {
+   "utc_offset": -1.0,
+   "households": 15787,
+   "sum_sqrt_hop_sqrt_m": 161964.35414482708
+  },
+  {
+   "utc_offset": -2.0,
+   "households": 2203,
+   "sum_sqrt_hop_sqrt_m": 18639.777720741677
+  },
+  {
+   "utc_offset": -3.0,
+   "households": 8779599,
+   "sum_sqrt_hop_sqrt_m": 71733788.25282675
+  },
+  {
+   "utc_offset": -3.5,
+   "households": 17816,
+   "sum_sqrt_hop_sqrt_m": 207931.72330539202
+  },
+  {
+   "utc_offset": -4.0,
+   "households": 1446345,
+   "sum_sqrt_hop_sqrt_m": 13838955.806803202
+  },
+  {
+   "utc_offset": -5.0,
+   "households": 10568554,
+   "sum_sqrt_hop_sqrt_m": 96462209.60414644
+  },
+  {
+   "utc_offset": -6.0,
+   "households": 9931965,
+   "sum_sqrt_hop_sqrt_m": 88708408.41193223
+  },
+  {
+   "utc_offset": -7.0,
+   "households": 1520005,
+   "sum_sqrt_hop_sqrt_m": 13043767.874779444
+  },
+  {
+   "utc_offset": -8.0,
+   "households": 2340013,
+   "sum_sqrt_hop_sqrt_m": 18030489.777888924
+  },
+  {
+   "utc_offset": -9.0,
+   "households": 32513,
+   "sum_sqrt_hop_sqrt_m": 339272.3553503565
+  },
+  {
+   "utc_offset": -9.5,
+   "households": 213,
+   "sum_sqrt_hop_sqrt_m": 2789.423099549191
+  },
+  {
+   "utc_offset": -10.0,
+   "households": 68356,
+   "sum_sqrt_hop_sqrt_m": 556989.0612835414
+  },
+  {
+   "utc_offset": -11.0,
+   "households": 1704,
+   "sum_sqrt_hop_sqrt_m": 17628.933382345105
+  }
+ ]
+}

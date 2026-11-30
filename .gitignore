@@ -1,2 +1,4 @@
 *~
 santa_routes.db
+cache/
+__pycache__/
