@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Collect what the animation shows from the repository's own data.
 
-Writes web/data.js (numbers, time zones, one-degree cells, the old language-model answers used
-in the "first attempt" beat) and four quarter-degree map layers as PNG images:
+Writes web/data.js (numbers, time zones, one-degree cells) and four quarter-degree map layers
+as PNG images:
 
   web/layer_pop.png      where people live (GHS-POP, rescaled to UN 2026)
   web/layer_believe.png  households with a child aged 3-8
@@ -12,7 +12,7 @@ in the "first attempt" beat) and four quarter-degree map layers as PNG images:
 The three brightness layers need ../cache/physics_inputs.npz (run ../santa_households.py); if the
 cache is absent the committed PNGs are reused, so the video can be rebuilt from the repo alone.
 """
-import json, os, re
+import json, os
 import numpy as np
 import pandas as pd
 from PIL import Image
@@ -64,15 +64,6 @@ def main():
     zi = {z: i for i, z in enumerate(zlist)}
     cells = cells[cells.santa_households > 0]
 
-    legacy = []
-    ldir = os.path.join(ROOT, "legacy", "llama3.3", "outputs")
-    for fn in sorted(os.listdir(ldir)):
-        m = re.match(r"population-estimate,([^,]+),(-?\d+)\.json$", fn)
-        d = json.load(open(os.path.join(ldir, fn)))
-        if d["estimated_number_of_households"] > 0:
-            legacy.append([float(m.group(1)), int(m.group(2)), int(d["estimated_number_of_households"])])
-    cmp = pd.read_csv(os.path.join(ROOT, "data", "llm_vs_data.csv"))
-
     data = {
         "total": int(countries.santa_households.sum()),
         "low": int(countries.santa_households_low.sum()), "high": int(countries.santa_households_high.sum()),
@@ -84,14 +75,10 @@ def main():
         "bands": [[zi[float(r.utc_offset)], float(r.lat_south), round(float(r.probability), 5)] for r in bands.itertuples() if r.probability >= 0.002],
         "top": [[r.iso3, r.country, int(r.santa_households), float(r.santa_share)] for r in countries.head(12).itertuples()],
         "physics": physics,
-        "legacy": legacy,
-        "legacyTotal": int(cmp.llama_households.sum()),
-        "legacyEmptyButReal": int(cmp.data_households[cmp.llama_households == 0].sum()),
     }
     with open(os.path.join(WEB, "data.js"), "w") as f:
         f.write("window.DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    print(f"data.js: {data['total']:,} households in {len(zlist)} zones, {len(data['cells']):,} one-degree cells, "
-          f"{len(legacy)} non-zero language-model cells")
+    print(f"data.js: {data['total']:,} households in {len(zlist)} zones, {len(data['cells']):,} one-degree cells")
 
 if __name__ == "__main__":
     main()

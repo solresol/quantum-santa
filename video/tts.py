@@ -34,8 +34,11 @@ raw_path = os.path.join(HERE, "build", f"{args.take}.json")
 os.makedirs(os.path.dirname(raw_path), exist_ok=True)
 if not (args.reuse and os.path.exists(raw_path)):
     body = {"text": full, "model_id": script["model_id"], "seed": args.seed}
+    settings = dict(script.get("voice_settings") or {})
     if args.speed:
-        body["voice_settings"] = {"speed": args.speed}
+        settings["speed"] = args.speed
+    if settings:
+        body["voice_settings"] = settings
     req = urllib.request.Request(
         f"{API}/v1/text-to-speech/{script['voice_id']}/with-timestamps?output_format=pcm_44100",
         data=json.dumps(body).encode(),
@@ -64,6 +67,15 @@ for s in segs:
     for m in re.finditer(r"\S+", s["text"]):
         words.append({"w": m.group(0), "s": cs[a + m.start()], "e": ce[a + m.end() - 1]})
     seg_info.append({"id": s["id"], "gap": s["gap"], "s": cs[a], "e": ce[b - 1], "words": words})
+
+# --- clean the pauses: between segments keep only a short tail and lead-in, so breaths and
+# stray mouth sounds in the gaps (the model sometimes adds an "mm") do not survive
+TAIL, LEAD, EDGE = 0.12, 0.04, int(0.012 * SR)
+pcm = pcm.copy()
+for prev, nxt in zip(seg_info, seg_info[1:]):
+    a, b = int((prev["e"] + TAIL) * SR), int((nxt["s"] - LEAD) * SR)
+    if b - a > 2 * EDGE:
+        pcm[a:a + EDGE] *= np.linspace(1, 0, EDGE); pcm[b - EDGE:b] *= np.linspace(0, 1, EDGE); pcm[a + EDGE:b - EDGE] = 0.0
 
 # --- re-space the pauses between segments
 KEEP = 0.13          # audio always kept either side of a cut (protects word tails / onsets)

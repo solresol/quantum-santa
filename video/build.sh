@@ -8,11 +8,11 @@ FRAMES="${FRAMES_DIR:-build/frames}"
 [ -d node_modules ] || npm install --no-audit --no-fund
 python3 make_data.py
 if [ "$1" = "--audio" ]; then
-  python3 tts.py --seed 11 --take greg11 --tempo 1.07 --tail 4.5
+  python3 tts.py --seed 11 --take greg_v2 --tail 4.5
   python3 music.py
   python3 sfx.py
-elif [ -f build/greg11.json ]; then
-  python3 tts.py --reuse --take greg11 --tempo 1.07 --tail 4.5
+elif [ -f build/greg_v2.json ]; then
+  python3 tts.py --reuse --take greg_v2 --tail 4.5
 fi
 python3 mix.py
 rm -rf "$FRAMES" && node render.mjs --out "$FRAMES" --workers 4 --format jpeg

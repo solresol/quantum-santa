@@ -4,7 +4,8 @@
 // ---------------------------------------------------------------------------
 
 const TE = {
-  catch_: SEG.catch.s, record: SEG.record.s, isolated: SEG.isolated.s, outro: SEG.outro.s,
+  catch_: SEG.catch.s, hurry: SEG.hurry.s, record: SEG.record.s, isolated: SEG.isolated.s, outro: SEG.outro.s,
+  paper: wt('hurry', 'paper'), e71: wt('hurry', 'ten'), practice: wt('hurry', 'practice'), light: wt('hurry', 'light'), proton: wt('hurry', 'proton'),
   stay: wt('catch', 'To'), air: wt('catch', 'air'), six: wt('catch', 'six'), each: wt('catch', 'Each'), his: wt('catch', 'His'), last: wt('catch', 'last'), ten: wt('catch', 'ten'),
   heaviest: wt('record', 'heaviest'), sodium: wt('record', 'sodium'), santa: wt('record', 'Santa'), three: wt('record', 'three'),
   best: wt('isolated', 'best-isolated'), seen: wt('isolated', 'Never', 0), touched: wt('isolated', 'Never', 1), photo: wt('isolated', 'Never', 2), which: wt('isolated', 'Which'), fit: wt('isolated', 'does'),
@@ -33,7 +34,7 @@ function packet(ctx, t, cx, base, half, amp, collapse, a = 1, hatSize = 96) {
 // --- air molecules as witnesses --------------------------------------------------------------------
 const AIR = (() => { const r = rng(808); return Array.from({ length: 110 }, () => ({ th: r() * 6.283, hit: 120 + r() * 210, ph: r(), sp: 0.5 + r() * 0.5, turn: (r() - 0.5) * 2.2 })); })();
 function sceneCatch(ctx, t) {
-  const A = env(t, TE.catch_ - 0.05, TE.record - 0.05, 0.4, 0.4); if (A <= 0.003) return;
+  const A = env(t, TE.catch_ - 0.05, TE.hurry - 0.05, 0.4, 0.4); if (A <= 0.003) return;
   ctx.save(); ctx.globalAlpha = A;
   const cx = 960, cy = 640, collapse = prog(t, TE.last - 0.2, TE.last + 0.25, E.io3);
   const air = prog(t, TE.air - 0.3, TE.six + 0.6), eyes = prog(t, TE.each - 0.2, TE.each + 0.3);
@@ -60,8 +61,41 @@ function sceneCatch(ctx, t) {
   headline(ctx, t, TE.stay - 0.1, TE.air - 0.2, [{ t: 'To stay a wave, ' }, { t: 'nothing', ...SERIF, size: 78, color: C.teal }, { t: ' can observe him' }], { size: 60 });
   headline(ctx, t, TE.air - 0.15, TE.each - 0.2, [{ t: 'In air: ' }, { t: '6 \u00D7 10\u00B2\u2077', color: C.gold, weight: 800 }, { t: ' molecules hit him every second' }], { size: 60 });
   headline(ctx, t, TE.each - 0.15, TE.his - 0.2, [{ t: 'Each one is a ' }, { t: 'tiny witness', ...SERIF, size: 78, color: C.gold }], { size: 60 });
-  headline(ctx, t, TE.his - 0.15, TE.record - 0.1, [{ t: 'His superposition lasts about ' }, { t: '2 \u00D7 10\u207B\u00B2\u2078 seconds', color: C.red, weight: 800, a: prog(t, TE.ten - 0.3, TE.ten + 0.1) }], { size: 60 });
+  headline(ctx, t, TE.his - 0.15, TE.hurry - 0.1, [{ t: 'His superposition lasts about ' }, { t: '2 \u00D7 10\u207B\u00B2\u2078 seconds', color: C.red, weight: 800, a: prog(t, TE.ten - 0.3, TE.ten + 0.1) }], { size: 60 });
   txt(ctx, 'six thousand trillion trillion', HEAD.x + 2, HEAD.y + 54, { family: F.mono, size: 26, weight: 500, color: C.dim, alpha: env(t, TE.six + 0.5, TE.each - 0.2, 0.3, 0.3) });
+  ctx.restore();
+}
+
+// --- could he just hurry? ---------------------------------------------------------------------------
+const HUR = PHYS.hurry;
+function sceneHurry(ctx, t) {
+  const A = env(t, TE.hurry - 0.05, TE.record - 0.05, 0.4, 0.4); if (A <= 0.003) return;
+  ctx.save(); ctx.globalAlpha = A;
+  headline(ctx, t, TE.hurry, TE.record - 0.1, [{ t: 'Could he finish ' }, { t: 'New York\u2019s time zone', color: C.gold }, { t: ' before that?' }], { size: 56 });
+  txt(ctx, `${(HUR.households / 1e6).toFixed(1)} million households (${tzName(HUR.zone_utc_offset)}) in 2 \u00D7 10\u207B\u00B2\u2078 seconds`, HEAD.x + 2, HEAD.y + 56, { family: F.mono, size: 26, weight: 500, color: C.dim, alpha: prog(t, TE.hurry + 0.4, TE.hurry + 0.9) });
+  // on paper
+  const pA = prog(t, TE.paper - 0.2, TE.paper + 0.2, E.out3), nA = prog(t, TE.e71 - 0.1, TE.e71 + 0.3, E.out3);
+  txt(ctx, 'ON PAPER (NEWTON)', 180, 350, { family: F.mono, size: 30, weight: 600, ls: 5, color: C.red, alpha: pA });
+  rich(ctx, [{ t: '10', size: 250, weight: 800, ls: -8 }, { t: String(Math.round(HUR.newtonian_acceleration_log10_g)), size: 130, weight: 800, ls: -4, dy: -112 }, { t: ' g', size: 250, weight: 800, ls: -8 }], 170, 600 + (1 - nA) * 24, { color: C.red, alpha: nA, glow: rgba(C.red, 0.45), blur: 50 });
+  rich(ctx, [{ t: 'and ' }, { t: '10\u00B2\u00B9', color: C.ink, weight: 700 }, { t: ' times the speed of light' }], 184, 676, { family: F.mono, size: 30, weight: 500, color: C.dim, alpha: prog(t, TE.e71 + 0.8, TE.e71 + 1.3) });
+  // in practice
+  const lA = prog(t, TE.practice - 0.2, TE.practice + 0.2, E.out3), qA = prog(t, TE.light - 0.1, TE.light + 0.4, E.out3);
+  txt(ctx, 'IN PRACTICE (EINSTEIN)', 1060, 350, { family: F.mono, size: 30, weight: 600, ls: 5, color: C.teal, alpha: lA });
+  if (qA > 0) {
+    const px = 1400, py = 650, R = 170;                       // a proton, and how far light gets
+    ctx.save(); ctx.globalAlpha *= qA;
+    const g = ctx.createRadialGradient(px - 50, py - 60, 10, px, py, R); g.addColorStop(0, rgba('#8FA8FF', 0.55)); g.addColorStop(1, rgba('#8FA8FF', 0.1));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px, py, R, 0, 6.283); ctx.fill();
+    ctx.strokeStyle = rgba('#AFC1FF', 0.9); ctx.lineWidth = 2.5; ctx.stroke();
+    txt(ctx, 'one proton', px, py + R + 44, { family: F.mono, size: 26, weight: 600, color: '#AFC1FF', align: 'center' });
+    // light sets off across it and gets nowhere
+    const lx = px - R, crawl = 5 * prog(t, TE.light, TE.record);
+    glow(ctx, lx + crawl, py, 26, C.gold, 0.9); dot(ctx, lx + crawl, py, 5, '#FFFFFF');
+    ctx.strokeStyle = rgba(C.gold, 0.5); ctx.lineWidth = 2; ctx.setLineDash([6, 8]); ctx.beginPath(); ctx.moveTo(lx, py); ctx.lineTo(px + R, py); ctx.stroke(); ctx.setLineDash([]);
+    txt(ctx, 'light', lx - 22, py + 9, { family: F.mono, size: 26, weight: 600, color: C.gold, align: 'right' });
+    ctx.restore();
+    rich(ctx, [{ t: 'light crosses ' }, { t: '1/' + fmt(Math.round(1 / HUR.proton_diameters_light_travels / 1000) * 1000), color: C.teal, weight: 800 }, { t: ' of a proton' }], 1060, 420, { size: 44, weight: 700, ls: -1, alpha: prog(t, TE.proton - 0.3, TE.proton + 0.1) });
+  }
   ctx.restore();
 }
 
@@ -146,4 +180,4 @@ function sceneOutro(ctx, t) {
   ctx.restore();
 }
 
-window.SCENES_E = [sceneCatch, sceneRecord, sceneIsolated, sceneOutro];
+window.SCENES_E = [sceneCatch, sceneHurry, sceneRecord, sceneIsolated, sceneOutro];

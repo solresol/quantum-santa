@@ -6,7 +6,7 @@ import json, os, sys, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 T = json.load(open(os.path.join(HERE, "audio", "timing.json")))
 seg = {s["id"]: s for s in T["segments"]}
-cuts = [0, seg["v1"]["s"], seg["night"]["s"], seg["rule"]["s"], seg["worlds"]["s"], seg["gentle"]["s"], seg["catch"]["s"],
+cuts = [0, seg["howmany"]["s"], seg["night"]["s"], seg["rule"]["s"], seg["worlds"]["s"], seg["gentle"]["s"], seg["catch"]["s"],
         seg["outro"]["s"], T["total"] + 2.5]
 NEG = ["vocals", "lyrics", "singing", "choir", "heavy drums", "rock", "aggressive", "distortion", "bombastic trailer", "dubstep"]
 sections = [

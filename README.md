@@ -15,6 +15,7 @@ to be a wave.
 | Distance | At least 13.3 million km | Nothing travels |
 | Acceleration | At least **24 million g** | About **0.009 g** (the drift of his average position) |
 | What goes wrong | He is a thin film | He lasts about 2 × 10⁻²⁸ seconds before the air "observes" him |
+| Could he hurry? | | Finishing even one time zone in that time needs 10⁷¹ g and 10²¹ times the speed of light |
 
 For comparison, a rifle bullet in the barrel is about 90,000 g and an ultracentrifuge about a
 million g. The working is in [METHODOLOGY.md](METHODOLOGY.md) and `santa_physics.py`.

@@ -15,6 +15,10 @@ years (mean 2.5 years, a typical birth interval), seen at a random moment while 
 child is under 15. lam is swept to cover every observed nbar, which gives k as a curve in nbar:
 about 1.3 where one-child families dominate, about 1.9 in the highest-fertility countries.
 
+Check: for the United States (nbar 1.70 in 2026) the model gives 1.41 children under six per
+family that has any; the 2024 American Community Survey (tables B09002 and B11003) counts
+18.98 million own children under six in 13.52 million families, 1.40.
+
 Sensitivity: moving the mean spacing between 2.0 and 3.1 years moves k by about 5% either way.
 That is small beside the uncertainty in who keeps a Santa tradition, and it is folded into the
 low/high range in santa_households.py.

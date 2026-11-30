@@ -45,6 +45,16 @@
   "de_broglie_wavelength_at_peak_speed_m": 4.437828371288901e-41,
   "santa_mass_in_daltons": 6.0221407497506215e+28
  },
+ "hurry": {
+  "zone_utc_offset": -5.0,
+  "households": 10568554,
+  "time_allowed_s": 1.6657483732184157e-28,
+  "newtonian_acceleration_g": 1.3678388411749258e+71,
+  "newtonian_acceleration_log10_g": 71.13603493180558,
+  "speed_needed_on_typical_hop_in_units_of_c": 1.9036892579205958e+21,
+  "distance_light_travels_m": 4.993787992166502e-20,
+  "proton_diameters_light_travels": 2.9724928524800605e-05
+ },
  "zones": [
   {
    "utc_offset": 14.0,

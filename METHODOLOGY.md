@@ -54,7 +54,9 @@ Santa households(place)       = Santa households(country)  x  share of the count
    siblings arrive a few years apart, so a household with one believer often has two. The number
    of believing-age children per household that has any, `k`, is obtained by simulating sibships
    (1 + Poisson children, births 2.5 years apart on average) and reading `k` off against the UN's
-   published average number of under-15s per household with children. `k` runs from 1.14
+   published average number of under-15s per household with children. For the United States the
+   model gives 1.41 children under six per family that has any; the 2024 American Community Survey
+   counts 18.98 million such children in 13.52 million families, or 1.40. `k` runs from 1.14
    (one-child families dominate) to 2.09 (the highest-fertility countries); the world average is
    1.51. That turns 786 million children into **519 million believing-age households**.
 4. **Bringing the household statistic up to date.** The UN's household observations are from
@@ -160,6 +162,12 @@ heaviest objects shown to interfere with themselves so far are sodium nanopartic
 heavier. The quantum language in this project is a metaphor with real numbers attached, not a
 claim about a physical wave function.
 
+**Could he hurry instead?** Suppose he tried to finish a single time zone before the superposition
+collapsed. For the busiest one, UTC−5 with 10.6 million households, fitting the visits into
+1.7 × 10⁻²⁸ seconds takes about 10⁷¹ g by Newton's laws, and 10²¹ times the speed of light on
+every hop. Relativity forbids it outright: in that time light itself travels 5 × 10⁻²⁰ metres,
+about 1/34,000 of the width of a proton. He cannot outrun the collapse.
+
 ## 6. Checks
 
 - The grid sums to 8.19 billion people, against the UN's 8.23 billion for 2025.
@@ -170,6 +178,8 @@ claim about a physical wave function.
   2025 (Santa 68%, Niño Dios 15%, Three Kings 75%) and the nanoparticle interference record. The
   rest of the research notes were compiled by an AI research assistant and have not all been
   checked line by line; where a row is judgement the table says so.
+- A later round of searches for parent surveys in Brazil and the Philippines found none, so
+  those two rows remain judgement.
 - `compare_with_llm.py`: the language model's total was 173.7 million; cell by cell its
   correlation with the data is 0.38, and 36 million of the 64.7 million real households sit in
   cells it called empty.

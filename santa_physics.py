@@ -135,6 +135,20 @@ def main():
         "de_broglie_wavelength_at_peak_speed_m": 6.62607015e-34 / (SANTA_KG * v_peak),
         "santa_mass_in_daltons": SANTA_KG / 1.66053907e-27,
     }
+    # ----------------------------------------------------------------- could he just hurry?
+    # Finish one whole time zone, classically, inside the coherence time. Same bound as above.
+    tau = 1.0 / hits
+    busiest = int(np.argmax(N_zone))
+    a_hurry = (2.0 * S_zone[busiest] / tau) ** 2
+    out["hurry"] = {
+        "zone_utc_offset": float(zones[busiest]), "households": round(float(N_zone[busiest])),
+        "time_allowed_s": tau,
+        "newtonian_acceleration_g": a_hurry / G0,
+        "newtonian_acceleration_log10_g": math.log10(a_hurry / G0),
+        "speed_needed_on_typical_hop_in_units_of_c": typical_hop / tau / 299_792_458.0,
+        "distance_light_travels_m": 299_792_458.0 * tau,
+        "proton_diameters_light_travels": 299_792_458.0 * tau / 1.68e-15,       # proton charge radius 0.84 fm
+    }
     out["zones"] = [{"utc_offset": float(z), "households": round(float(nz)), "sum_sqrt_hop_sqrt_m": float(s)}
                     for z, nz, s in sorted(zip(zones, N_zone, S_zone), reverse=True)]
 
@@ -162,7 +176,11 @@ Santa as a wave
   particle / wave            {q['particle_to_wave_acceleration_ratio']:.1e}
 Why it would not last
   air molecules hitting him  {dc['air_molecule_collisions_per_second']:.1e} per second, so coherence survives about {dc['coherence_time_in_air_s']:.0e} s
-  de Broglie wavelength      {dc['de_broglie_wavelength_at_peak_speed_m']:.1e} m at peak speed""")
+  de Broglie wavelength      {dc['de_broglie_wavelength_at_peak_speed_m']:.1e} m at peak speed
+Could he hurry instead?
+  UTC{out['hurry']['zone_utc_offset']:+g} ({out['hurry']['households']:,} households) inside {tau:.1e} s: 10^{out['hurry']['newtonian_acceleration_log10_g']:.0f} g by Newton's laws,
+  at {out['hurry']['speed_needed_on_typical_hop_in_units_of_c']:.0e} times the speed of light; light itself covers {out['hurry']['distance_light_travels_m']:.0e} m in that time,
+  1/{1 / out['hurry']['proton_diameters_light_travels']:,.0f} of the width of a proton""")
 
 if __name__ == "__main__":
     main()

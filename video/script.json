@@ -1,13 +1,13 @@
 {
   "voice_id": "vTdXuGkq3ozMNBhP2Hz7",
   "voice_name": "Greg (the author's own voice, ElevenLabs)",
-  "model_id": "eleven_v4",
-  "tempo": 1.07,
+  "model_id": "eleven_multilingual_v2",
+  "tempo": 1.0,
   "segments": [
     {
       "id": "hook",
       "gap": 0.45,
-      "text": "Santa has a physics problem. And this year, I actually did the maths."
+      "text": "Santa has a physics problem. So I did the maths."
     },
     {
       "id": "hook2",
@@ -15,14 +15,14 @@
       "text": "As a particle, he needs at least twenty-four million g. As a wave: about a hundredth of one."
     },
     {
-      "id": "v1",
-      "gap": 0.5,
-      "text": "First, how many houses? Two years ago, I asked a language model. It put Brisbane in the northern hemisphere, and gave Tokyo nobody at all. So this time, no guessing."
+      "id": "howmany",
+      "gap": 0.45,
+      "text": "First, how many houses? I didn't want to guess."
     },
     {
       "id": "census",
       "gap": 0.45,
-      "text": "I took a one-kilometre population grid of the whole planet. The United Nations' count of children aged three to eight: believing age. And for every country, the evidence on who actually expects Santa on Christmas night."
+      "text": "So I took a one-kilometre population grid of the whole planet. The United Nations' count of children aged three to eight: believing age. And for every country, the evidence on who actually expects Santa on Christmas night."
     },
     {
       "id": "notsanta",
@@ -100,6 +100,11 @@
       "text": "There's one catch. To stay a wave, nothing can observe him. And in air, six thousand trillion trillion molecules hit a Santa-sized object every second. Each one is a tiny witness. His superposition would last about ten to the minus twenty-eight seconds."
     },
     {
+      "id": "hurry",
+      "gap": 0.55,
+      "text": "Could he finish New York's time zone before that? On paper, that takes ten to the seventy-one g. In practice, light itself couldn't cross a proton in that time."
+    },
+    {
       "id": "record",
       "gap": 0.5,
       "text": "The heaviest thing ever caught behaving like a wave is a speck of sodium. Santa is three hundred thousand billion billion times heavier."
@@ -114,5 +119,11 @@
       "gap": 0,
       "text": "It's a metaphor. But the numbers are real, and they're all on GitHub. Merry Christmas. Don't look."
     }
-  ]
+  ],
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.9,
+    "style": 0.0,
+    "use_speaker_boost": true
+  }
 }

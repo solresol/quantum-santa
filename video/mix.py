@@ -54,7 +54,7 @@ cues = [
     ("sparkle", wt("scale", "does") - 0.1, -23, False),
     ("thump", wt("copen", "exactly"), -15, True),
     ("bloom", wt("psi", "Santa's") - 0.2, -19, False),
-    ("thump", wt("catch", "last"), -14, True), ("boom", wt("record", "three"), -14, True),
+    ("thump", wt("catch", "last"), -14, True), ("boom", wt("hurry", "ten"), -15, True), ("boom", wt("record", "three"), -14, True),
     ("bells", SEG["outro"]["s"] - 0.1, -20, False), ("chime", wt("outro", "Don't") + 0.2, -19, True),
 ]
 fx = np.zeros((N, 2), np.float32)
