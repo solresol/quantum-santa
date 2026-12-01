@@ -9,6 +9,7 @@ EDITION = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else ""  
 BASE = os.path.join(HERE, EDITION)
 # phones are louder rooms than desks: the short runs a little hotter, with the score ducked further
 VOICE_LUFS, MUSIC_LUFS, DUCK_DB = (-14.0, -21.5, -8.0) if EDITION == "short" else (-16.0, -26.0, -7.0)
+LIMIT = 0.76 if EDITION == "short" else 0.84          # ceiling before encoding; the short has a splat in it
 SR = 48000
 T = json.load(open(os.path.join(BASE, "audio", "timing.json")))
 SEG = {s["id"]: s for s in T["segments"]}
@@ -62,13 +63,15 @@ cues = [] if EDITION == "short" else [
     ("bells", SEG["outro"]["s"] - 0.1, -20, False), ("chime", wt("outro", "Don't") + 0.2, -19, True),
 ]
 if EDITION == "short":
+    splat = wt("pancake", "pancake") + 0.08
     cues = [
-        ("boom", wt("hook", "million") + 0.2, -12, True), ("sparkle", wt("count", "who"), -23, False), ("chime", SEG["total"]["s"] + 0.75, -18, True),
+        ("bloom", wt("hook", "quantum") - 0.15, -17, False), ("sparkle", wt("count", "who"), -23, False), ("chime", SEG["total"]["s"] + 0.75, -18, True),
         ("impact", wt("gforce", "twenty-four") - 0.7, -17, False), ("boom", wt("gforce", "g") + 0.2, -13, True), ("thump", wt("gforce", "ninety"), -14, True),
+        ("thump", splat, -11, True), ("splat", splat, -11, True), ("boing", splat + 0.32, -17, True),
         ("sparkle", wt("rule", "every") - 0.1, -22, False), ("bloom", SEG["wave"]["s"] - 0.1, -18, False),
         ("typing", wt("catch", "ten") - 0.3, -25, False), ("thump", wt("catch", "lasts") + 0.3, -13, True),
         *[("thump", wt("isolated", "Never", i), -14, True) for i in range(3)],
-        ("bells", SEG["outro"]["s"] - 0.1, -19, False), ("chime", wt("outro", "Don't") + 0.2, -18, True),
+        ("bells", SEG["outro"]["s"] - 0.1, -19, False), ("chime", wt("outro", "Christmas", 0, "e") + 0.15, -18, True),
     ]
 fx = np.zeros((N, 2), np.float32)
 cache = {}
@@ -87,7 +90,7 @@ for name, at, level, onset in cues:
 mix = voice + music + fx
 out = os.path.join(BASE, "audio", "mix.wav")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-",
-                "-af", "alimiter=limit=0.84:attack=5:release=60:level=disabled", "-c:a", "pcm_s16le", out],
+                "-af", f"alimiter=limit={LIMIT}:attack=5:release=60:level=disabled", "-c:a", "pcm_s16le", out],
                input=mix.astype("<f4").tobytes(), check=True)
 print(f"voice {lufs(voice):.1f} LUFS | music bed {lufs(music):.1f} LUFS | fx {lufs(fx):.1f} LUFS | mix {lufs(load(out)):.1f} LUFS, {TOTAL:.2f}s")
 print("cues:", ", ".join(f"{n}@{a:.2f}" for n, a, *_ in cues))

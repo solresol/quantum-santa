@@ -12,11 +12,12 @@ Object.assign(MAP, { x0: 50, x1: 1030, y0: 500, y1: 1250 });
 MAP.cx = (MAP.x0 + MAP.x1) / 2; MAP.cy = (MAP.y0 + MAP.y1) / 2; MAP.s0 = (MAP.x1 - MAP.x0) / (MAP.lonMax - MAP.lonMin);
 
 const TS = {
-  million: wt('hook', 'million'), did: wt('hook', 'I'),
-  count: SEG.count.s, took: wt('count', 'I'), un: wt('count', "UN's"), kids: wt('count', 'kids'), who: wt('count', 'who'),
+  quantum: wt('hook', 'quantum'), phen: wt('hook', 'phenomenon'), did: wt('hook', 'I'),
+  count: SEG.count.s, newton: wt('count', 'Newtonian'), took: wt('count', 'I'), un: wt('count', "UN's"), kids: wt('count', 'kids'), who: wt('count', 'who'),
   total: SEG.total.s, households: wt('total', 'households'),
   night: SEG.night.s, h33: wt('night', 'thirty-three'), ofNight: wt('night', 'of'), thats: wt('night', "That's"), ms: wt('night', 'two'), aHouse: wt('night', 'a'),
   gforce: SEG.gforce.s, bars: wt('gforce', "that's") - 0.1, g24: wt('gforce', 'twenty-four'), gG: wt('gforce', 'g'), bullet: wt('gforce', 'A'), ninety: wt('gforce', 'ninety'),
+  pan: SEG.pancake.s, hes: wt('pancake', "he's"), splat: wt('pancake', 'pancake') + 0.08,
   rule: SEG.rule.s, hasRule: wt('rule', 'has'), iff: wt('rule', 'If'), nothing: wt('rule', 'nothing'), which: wt('rule', 'which'), came: wt('rule', 'came'),
   one: wt('rule', 'one'), other: wt('rule', 'other'), he2: wt('rule', 'he', 1), every: wt('rule', 'every'), atOnce: wt('rule', 'at'),
   wave: SEG.wave.s, barely: wt('wave', 'barely'),
@@ -24,7 +25,7 @@ const TS = {
   isolated: SEG.isolated.s, best: wt('isolated', 'best-isolated'), inThe: wt('isolated', 'in'),
   never: [0, 1, 2].map(i => wt('isolated', 'Never', i)),
   punch: SEG.punch.s, does: wt('punch', 'does'),
-  outro: SEG.outro.s, merry: wt('outro', 'Merry'), dont: wt('outro', "Don't"), look: wt('outro', 'look', 0, 'e'),
+  outro: SEG.outro.s, merry: wt('outro', 'Merry'), merryEnd: wt('outro', 'Christmas', 0, 'e'),
 };
 const G24 = Math.round(PHYS.particle.min_peak_acceleration_g / 1e6) * 1e6;          // 24,000,000
 const GWAVE = PHYS.wave.typical_acceleration_of_mean_position_g.toFixed(3);         // 0.009
@@ -74,23 +75,22 @@ function arc(ctx, p0, c, p1, u, color, a = 1) {
 // --- the globe: fills the hook, then sinks to a horizon along the bottom of the frame ------------
 function sceneGlobe(ctx, t) {
   const down = prog(t, TS.count - 0.25, TS.count + 0.55, E.io2);
-  const g = { cx: CX, cy: lerp(1640, 2215, down), R: 660, lon: lerp(18, -62, prog(t, -0.5, TS.count + 0.4)) - 2.2 * Math.max(0, t - TS.count), lat: lerp(26, 34, down), a: lerp(1, 0.62, down) };
+  const g = { cx: CX, cy: lerp(1900, 2215, down), R: 660, lon: lerp(18, -62, prog(t, -0.5, TS.count + 0.4)) - 2.2 * Math.max(0, t - TS.count), lat: lerp(26, 34, down), a: lerp(1, 0.62, down) };
   drawGlobe(ctx, g); drawGlobeLights(ctx, g, 1, C.gold);
 }
 
-// --- 1. hook: the number ------------------------------------------------------------------
+// --- 1. hook: a hat that is in several places at once -----------------------------------
 function sceneHook(ctx, t) {
   const A = 1 - prog(t, TS.count - 0.2, TS.count + 0.15); if (A <= 0.003) return;
   ctx.save(); ctx.globalAlpha = A;
-  hat(ctx, CX - 12, 400, 200, -0.08 + 0.03 * Math.sin(t * 2.4));
-  txt(ctx, 'Santa pulls', CX, 580, { size: 108, weight: 800, ls: -3.6, align: 'center' });
-  const cu = prog(t, 0.55, TS.million + 0.22, E.out3), aN = prog(t, 0.5, 0.68);
-  const k = 1 + 0.1 * Math.sin(Math.PI * prog(t, TS.million + 0.18, TS.million + 0.55));
-  const o = fitted(ctx, fmt(G24) + ' g', 900, { size: 156, weight: 800, ls: -6 });
-  ctx.save(); ctx.translate(CX, 760); ctx.scale(k, k);
-  txt(ctx, fmt(Math.round(lerp(1e7, G24, cu) / 1e5) * 1e5) + ' g', 0, 0, { ...o, align: 'center', color: C.red, glow: rgba(C.red, 0.55), blur: 46, alpha: aN });
-  ctx.restore();
-  pop(ctx, 'I did the maths.', 920, popAt(t, TS.did), { ...SERIF, size: 124, color: C.gold });
+  const base = 610, amp = 235, sig = 120;
+  for (const [dx, a, size, ph] of [[-330, 0.2, 86, 0.3], [330, 0.2, 86, 2.1], [-175, 0.42, 112, 4.0], [175, 0.42, 112, 1.2]])
+    hat(ctx, CX + dx, base - amp * Math.exp(-0.5 * (dx / sig) ** 2) - 12, size, -0.1 + 0.05 * Math.sin(t * 2.2 + ph), a * (0.55 + 0.45 * Math.sin(t * 6.5 + ph)));
+  packet(ctx, t, CX, base, 410, amp, 0, 1, 150);
+  txt(ctx, 'Santa is a', CX, 770, { size: 104, weight: 800, ls: -3.4, align: 'center' });
+  pop(ctx, 'quantum', 960, popAt(t, TS.quantum), { ...SERIF, size: 260, color: C.teal, glow: rgba(C.teal, 0.5), blur: 50 });
+  pop(ctx, 'phenomenon.', 1085, popAt(t, TS.phen), { size: 116, weight: 800, ls: -4 });
+  pop(ctx, 'I did the maths.', 1225, popAt(t, TS.did), { ...SERIF, size: 116, color: C.gold });
   ctx.restore();
 }
 
@@ -114,8 +114,10 @@ function sceneCount(ctx, t) {
 
   ctx.save(); ctx.globalAlpha = A;
   const band = (a, b) => env(t, a, b, 0.22, 0.2);
-  pop(ctx, 'First: the houses.', 390, popAt(t, TS.count) * band(TS.count - 0.1, TS.took - 0.05), { size: 100, weight: 800, ls: -3.4 });
-  let a = band(TS.took, TS.un - 0.05);
+  let a = band(TS.count - 0.1, TS.took - 0.05);
+  pop(ctx, 'Why can’t he follow', 315, popAt(t, TS.count + 0.1) * a, { size: 78, weight: 800, ls: -2.6 });
+  pop(ctx, 'Newtonian physics?', 440, popAt(t, TS.newton - 0.25) * a, { ...SERIF, size: 128, color: C.gold });
+  a = band(TS.took, TS.un - 0.05);
   kicker(ctx, 'everyone on Earth, 1 km grid', 300, a);
   pop(ctx, (DATA.people / 1e9).toFixed(2) + ' billion', 430, popAt(t, TS.took + 0.3) * a, { size: 136, weight: 800, ls: -5, color: '#AFC1FF' });
   a = band(TS.un, TS.who - 0.05);
@@ -133,10 +135,112 @@ function sceneCount(ctx, t) {
   ctx.restore();
 }
 
-// --- 3. the particle: the night, the time per house, the g-force ---------------------------
+// --- a small cartoon Santa and what 24 million g makes of him ------------------------------------
+const PAN = { ground: 1180, h: 98, w: 690 };
+const SKIN = '#F4C9A4', FUR = '#FFF7EE', BOOT = '#141A33', SYRUP = '#C9791C';
+// feet at (x, y), about 2.5 s tall. o: sx, sy (squash), wave (arm angle), look (-1 = up), gasp
+function santa(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.sx ?? 1), s * (o.sy ?? 1));
+  const arm = (side, ang) => {
+    ctx.save(); ctx.translate(side * 0.6, -1.5); ctx.rotate(-side * ang);
+    ctx.fillStyle = C.red; rr(ctx, -0.13, 0, 0.26, 0.62, 0.13); ctx.fill();
+    ctx.fillStyle = FUR; rr(ctx, -0.16, 0.5, 0.32, 0.15, 0.06); ctx.fill();
+    ctx.fillStyle = BOOT; ctx.beginPath(); ctx.arc(0, 0.75, 0.13, 0, 6.283); ctx.fill();
+    ctx.restore();
+  };
+  ctx.fillStyle = BOOT; rr(ctx, -0.52, -0.2, 0.44, 0.2, 0.08); ctx.fill(); rr(ctx, 0.08, -0.2, 0.44, 0.2, 0.08); ctx.fill();
+  ctx.fillStyle = C.red; ctx.fillRect(-0.4, -0.55, 0.3, 0.38); ctx.fillRect(0.1, -0.55, 0.3, 0.38);
+  arm(-1, o.armL ?? 0.45); arm(1, o.wave ?? 0.45);
+  const body = () => { ctx.beginPath(); ctx.ellipse(0, -1.08, 0.76, 0.72, 0, 0, 6.283); };
+  ctx.fillStyle = C.red; body(); ctx.fill();
+  ctx.save(); body(); ctx.clip();
+  ctx.fillStyle = FUR; ctx.fillRect(-0.09, -1.9, 0.18, 1.6); ctx.fillRect(-0.9, -0.56, 1.8, 0.22);
+  ctx.fillStyle = BOOT; ctx.fillRect(-0.9, -1.16, 1.8, 0.2);
+  ctx.restore();
+  ctx.fillStyle = C.gold; rr(ctx, -0.17, -1.22, 0.34, 0.32, 0.05); ctx.fill(); ctx.fillStyle = BOOT; ctx.fillRect(-0.08, -1.13, 0.16, 0.14);
+  ctx.fillStyle = SKIN; ctx.beginPath(); ctx.arc(0, -2.0, 0.4, 0, 6.283); ctx.fill();
+  ctx.fillStyle = FUR; ctx.beginPath(); ctx.moveTo(-0.43, -2.02); ctx.quadraticCurveTo(-0.52, -1.4, 0, -1.3); ctx.quadraticCurveTo(0.52, -1.4, 0.43, -2.02);
+  ctx.quadraticCurveTo(0.2, -1.84, 0, -1.86); ctx.quadraticCurveTo(-0.2, -1.84, -0.43, -2.02); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(-0.13, -1.87, 0.15, 0.07, -0.3, 0, 6.283); ctx.fill(); ctx.beginPath(); ctx.ellipse(0.13, -1.87, 0.15, 0.07, 0.3, 0, 6.283); ctx.fill();
+  ctx.fillStyle = '#E89A8A'; ctx.beginPath(); ctx.arc(0, -1.95, 0.07, 0, 6.283); ctx.fill();
+  if (o.gasp) { ctx.fillStyle = '#5A2030'; ctx.beginPath(); ctx.ellipse(0, -1.72, 0.08, 0.1, 0, 0, 6.283); ctx.fill(); }
+  const ey = -2.08 + (o.look ?? 0) * 0.05, er = o.gasp ? 0.065 : 0.045;
+  ctx.fillStyle = BOOT; ctx.beginPath(); ctx.arc(-0.15, ey, er, 0, 6.283); ctx.fill(); ctx.beginPath(); ctx.arc(0.15, ey, er, 0, 6.283); ctx.fill();
+  hat(ctx, 0.02, -2.3, 0.98, -0.1);
+  ctx.restore();
+}
+function star(ctx, x, y, r, a) {
+  if (a <= 0.003) return;
+  ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = C.gold; ctx.beginPath();
+  for (let i = 0; i < 10; i++) { const rr_ = i % 2 ? r * 0.45 : r, an = -Math.PI / 2 + i * Math.PI / 5; ctx.lineTo(x + rr_ * Math.cos(an), y + rr_ * Math.sin(an)); }
+  ctx.closePath(); ctx.fill(); ctx.restore();
+}
+function drawPancake(ctx, t, tau, alpha) {
+  const G = PAN.ground, x = CX;
+  ctx.save(); ctx.globalAlpha = alpha;
+  ctx.strokeStyle = rgba(C.dim, 0.5); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(150, G); ctx.lineTo(930, G); ctx.stroke();
+  if (tau < 0) {
+    // standing: cheerful, then he looks up
+    const inn = prog(t, TS.pan - 0.05, TS.pan + 0.3, E.outBack), worried = t > TS.hes - 0.05;
+    const sq = prog(t, TS.splat - 0.07, TS.splat, E.in2);                       // the last instant
+    const bob = worried ? 0 : Math.abs(Math.sin((t - TS.pan) * 7)) * 14;
+    santa(ctx, x, G - bob * (1 - sq), 196 * inn, { sx: 1 + 1.5 * sq, sy: 1 - 0.84 * sq, wave: worried ? 2.75 : 2.3 + 0.45 * Math.sin(t * 13), armL: worried ? 2.75 : 0.45, look: worried ? -1 : 0, gasp: worried });
+    if (worried) {                             // a shadow gathers
+      ctx.fillStyle = rgba('#000000', 0.35 * prog(t, TS.hes, TS.splat)); ctx.beginPath(); ctx.ellipse(x, G + 6, 250 * prog(t, TS.hes, TS.splat), 16, 0, 0, 6.283); ctx.fill();
+    }
+    ctx.restore(); return;
+  }
+  // flat: a slab that wobbles like jelly, with everything that belongs on a pancake
+  const wob = 1 + 0.16 * Math.exp(-7 * tau) * Math.cos(26 * tau), w = PAN.w * wob, h = PAN.h / wob;
+  ctx.fillStyle = BOOT; rr(ctx, x + w / 2 - 14, G - h * 0.98, 78, h * 0.44, 12); ctx.fill(); rr(ctx, x + w / 2 - 14, G - h * 0.46, 78, h * 0.44, 12); ctx.fill();
+  const slab = () => rr(ctx, x - w / 2, G - h, w, h, h * 0.46);
+  ctx.fillStyle = C.red; slab(); ctx.fill();
+  ctx.save(); slab(); ctx.clip();
+  ctx.fillStyle = FUR; ctx.fillRect(x - w / 2, G - h * 0.24, w, h * 0.24);
+  ctx.fillStyle = BOOT; ctx.fillRect(x + 60, G - h, 64, h);
+  // syrup creeps over the top and down the front
+  const sy = prog(tau, 0.85, 1.35, E.out2);
+  if (sy > 0) {
+    ctx.fillStyle = SYRUP; ctx.fillRect(x - 250, G - h, 290 * sy + 40, h * 0.3);
+    [[-205, 0.95], [-110, 0.62], [-30, 0.8]].forEach(([dx, len], i) => { const d = prog(tau, 0.95 + i * 0.1, 1.45 + i * 0.1, E.out2); rr(ctx, x + dx - 16, G - h, 32, h * (0.3 + len * 0.62 * d), 16); ctx.fill(); });
+  }
+  ctx.restore();
+  ctx.fillStyle = C.gold; rr(ctx, x + 70, G - h * 0.78, 44, h * 0.56, 6); ctx.fill(); ctx.fillStyle = BOOT; ctx.fillRect(x + 81, G - h * 0.62, 22, h * 0.24);       // buckle
+  for (let k = 0; k < 5; k++) dot(ctx, x - w / 2 + 16 + k * 26, G - h * 0.5 + (k % 2 ? 12 : -10), 26, FUR, 1);                                   // beard
+  // butter: drops, bounces, sits
+  const bu = prog(tau, 0.7, 0.9, E.in2);
+  if (tau > 0.7) { const bb = tau > 0.9 ? 16 * Math.exp(-8 * (tau - 0.9)) * Math.abs(Math.sin(18 * (tau - 0.9))) : 0, by = lerp(G - 700, G - h - 2, bu) - bb;
+    ctx.fillStyle = '#FFE27A'; rr(ctx, x - 150, by - 34, 84, 34, 8); ctx.fill(); ctx.fillStyle = '#FFF3BD'; rr(ctx, x - 144, by - 30, 50, 9, 4); ctx.fill(); }
+  // the hat drifts down last and lands jauntily
+  const hu = prog(tau, 0.4, 0.75, E.in2);
+  if (tau > 0.4) hat(ctx, x - w / 2 + 70, lerp(G - 640, G - h + 4, hu), 132, lerp(2.2, -0.42, hu) + (tau > 0.75 ? 0.12 * Math.exp(-7 * (tau - 0.75)) * Math.sin(24 * (tau - 0.75)) : 0), 1);
+  // eyes stay stubbornly three-dimensional, and dizzy
+  const eu = prog(tau, 0.32, 0.6, E.outBack);
+  if (eu > 0.01) [[190, 1], [276, -1]].forEach(([dx, dir]) => {
+    const ex = x + dx, ey = G - h - 26 * eu, an = dir * t * 9;
+    ctx.fillStyle = FUR; ctx.strokeStyle = BOOT; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(ex, ey, 36 * eu, 0, 6.283); ctx.fill(); ctx.stroke();
+    dot(ctx, ex + 13 * Math.cos(an) * eu, ey + 13 * Math.sin(an) * eu, 15 * eu, BOOT, 1);
+  });
+  for (let k = 0; k < 3; k++) { const an = t * 5 + k * 2.094; star(ctx, x + 233 + 86 * Math.cos(an), G - h - 108 + 22 * Math.sin(an), 15, prog(tau, 0.55, 0.8) * (0.55 + 0.45 * Math.sin(an))); }
+  // impact: dust and lines, briefly
+  const im = prog(tau, 0, 0.38);
+  if (im < 1) {
+    ctx.strokeStyle = rgba('#FFFFFF', 0.9 * (1 - im)); ctx.lineWidth = 5; ctx.lineCap = 'round';
+    for (const side of [-1, 1]) for (let k = 0; k < 5; k++) {
+      const an = (-0.1 - k * 0.2) * Math.PI / 2 * 0.9, r0 = w / 2 + 20 + 90 * im, r1 = r0 + 46;
+      ctx.beginPath(); ctx.moveTo(x + side * r0 * Math.cos(an), G - 20 + r0 * 0.5 * Math.sin(an)); ctx.lineTo(x + side * r1 * Math.cos(an), G - 20 + r1 * 0.5 * Math.sin(an)); ctx.stroke();
+      dot(ctx, x + side * (w / 2 + 30 + 120 * im + k * 12), G - 14 - k * 9 * im, 22 * (1 - im) + 6, '#C9D2F5', 0.5 * (1 - im));
+    }
+  }
+  kicker(ctx, 'serves ' + (DATA.total / 1e6).toFixed(1) + ' million', G + 66, prog(tau, 0.95, 1.2));
+  ctx.restore();
+}
+
+// --- 3. the particle: the night, the time per house, the g-force, the pancake ----------------
 function sceneParticle(ctx, t) {
   const A = prog(t, TS.night - 0.1, TS.night + 0.15) * (1 - prog(t, TS.rule - 0.15, TS.rule + 0.1)); if (A <= 0.003) return;
   ctx.save(); ctx.globalAlpha = A;
+  const aP = prog(t, TS.pan - 0.12, TS.pan + 0.1), tau = t - TS.splat;      // tau: seconds since the splat
   const aN = 1 - prog(t, TS.bars - 0.15, TS.bars + 0.05), aG = prog(t, TS.bars - 0.03, TS.bars + 0.2);
   if (aN > 0.003) {
     ctx.save(); ctx.globalAlpha = A * aN;
@@ -162,13 +266,19 @@ function sceneParticle(ctx, t) {
   }
   if (aG > 0.003) {
     ctx.save(); ctx.globalAlpha = A * aG;
-    kicker(ctx, 'at least, on the perfect route', 290, 1);
+    if (tau > 0 && tau < 0.5) ctx.translate(16 * Math.exp(-9 * tau) * Math.sin(70 * tau), 12 * Math.exp(-9 * tau) * Math.cos(57 * tau));     // the frame shakes
+    kicker(ctx, 'at least, on the perfect route', 290, 1 - aP);
+    kicker(ctx, 'Newtonian Santa', 290, aP, C.red);
     const cu = prog(t, TS.g24 - 0.25, TS.gG + 0.25, E.out3), base = 1235, full = 640;
     const kk = 1 + 0.08 * Math.sin(Math.PI * prog(t, TS.gG + 0.2, TS.gG + 0.55));
     const o = fitted(ctx, fmt(G24) + ' g', 880, { size: 150, weight: 800, ls: -6 });
-    ctx.save(); ctx.translate(CX, 430); ctx.scale(kk, kk);
+    // the number: counts up, and later comes down on him like a weight
+    const yNum = lerp(lerp(430, PAN.ground - PAN.h + 2, prog(t, TS.splat - 0.17, TS.splat, E.in3)), 430, prog(tau, 0.3, 0.8, E.io3));
+    ctx.save(); ctx.translate(CX, yNum); ctx.scale(kk, kk * (tau > 0 && tau < 0.3 ? 1 - 0.18 * Math.exp(-12 * tau) : 1));
     txt(ctx, fmt(Math.round(G24 * cu / 1e5) * 1e5) + ' g', 0, 0, { ...o, align: 'center', color: C.red, glow: rgba(C.red, 0.5), blur: 44, alpha: prog(t, TS.g24 - 0.3, TS.g24 - 0.1) });
     ctx.restore();
+    if (aP > 0.003) drawPancake(ctx, t, tau, A * aG * aP);
+    ctx.globalAlpha = A * aG * (1 - aP);
     // bars on one linear scale: the bullet's is 1/266 of Santa's
     ctx.strokeStyle = rgba(C.dim, 0.5); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(150, base); ctx.lineTo(930, base); ctx.stroke();
     const hS = full * cu, sx = 610, sw = 270;
@@ -365,14 +475,10 @@ function sceneOutro(ctx, t) {
   packet(ctx, t, CX, 620, 340, 180, 0, 1, 110);
   txt(ctx, 'Quantum', CX, 850, { family: F.serif, italic: true, weight: 400, size: 230, color: C.teal, align: 'center', glow: rgba(C.teal, 0.45), blur: 44 });
   txt(ctx, 'Santa', CX, 1020, { size: 200, weight: 800, ls: -7, align: 'center' });
-  pop(ctx, 'Merry Christmas.', 1170, popAt(t, TS.merry), { size: 84, weight: 800, ls: -3 });
-  const d = popAt(t, TS.dont);
-  pop(ctx, 'Don’t look.', 1300, d, { ...SERIF, size: 132, color: C.gold, x: CX - 50 });
-  const shut = prog(t, TS.look + 0.2, TS.look + 0.45, E.io2);
-  eye(ctx, 880, 1262, 50, 1 - shut, d, shut > 0.5 ? C.dim : C.gold);
-  const u = prog(t, TS.look + 0.5, TS.look + 0.9, E.out3), url = 'github.com/solresol/quantum-santa', o = { family: F.mono, size: 34, weight: 600 }, uw = mw(ctx, url, o);
-  rr(ctx, CX - uw / 2 - 28, 1368, uw + 56, 64, 32); ctx.fillStyle = rgba('#0B1230', 0.9 * u); ctx.fill(); ctx.strokeStyle = rgba(C.gold, 0.8 * u); ctx.lineWidth = 2; ctx.stroke();
-  txt(ctx, url, CX, 1412, { ...o, color: C.gold, align: 'center', alpha: u });
+  pop(ctx, 'Merry Christmas.', 1190, popAt(t, TS.merry), { size: 100, weight: 800, ls: -3.6 });
+  const u = prog(t, TS.merryEnd + 0.25, TS.merryEnd + 0.65, E.out3), url = 'github.com/solresol/quantum-santa', o = { family: F.mono, size: 36, weight: 600 }, uw = mw(ctx, url, o);
+  rr(ctx, CX - uw / 2 - 30, 1272, uw + 60, 70, 35); ctx.fillStyle = rgba('#0B1230', 0.9 * u); ctx.fill(); ctx.strokeStyle = rgba(C.gold, 0.8 * u); ctx.lineWidth = 2; ctx.stroke();
+  txt(ctx, url, CX, 1320, { ...o, color: C.gold, align: 'center', alpha: u });
   ctx.restore();
 }
 

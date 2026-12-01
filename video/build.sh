@@ -17,16 +17,16 @@ encode() {   # frames dir, audio, crf, output
 if [ "$1" = "short" ]; then
   FRAMES="${FRAMES_DIR:-short/build/frames}"
   if [ "$2" = "--audio" ]; then
-    python3 tts.py --dir short --seed 11 --take short_a --lead 0.15 --tail 2.4
+    python3 tts.py --dir short --seed 11 --take short_b --lead 0.15 --tail 1.9
     python3 music.py --dir short
     python3 sfx.py
-  elif [ -f short/build/short_a.json ]; then
-    python3 tts.py --dir short --reuse --take short_a --lead 0.15 --tail 2.4
+  elif [ -f short/build/short_b.json ]; then
+    python3 tts.py --dir short --reuse --take short_b --lead 0.15 --tail 1.9
   fi
   python3 mix.py --dir short
   rm -rf "$FRAMES" && node render.mjs --page short/web/index.html --size 1080x1920 --out "$FRAMES" --workers 4 --format jpeg
   encode "$FRAMES" short/audio/mix.wav 21 quantum-santa-short.mp4
-  node render.mjs --page short/web/index.html --size 1080x1920 --out short/build/cover --stills 2.9 --format jpeg && cp short/build/cover/still_0002.90.jpg short-cover.jpg
+  node render.mjs --page short/web/index.html --size 1080x1920 --out short/build/cover --stills 3.7 --format jpeg && cp short/build/cover/still_0003.70.jpg short-cover.jpg
   ls -la quantum-santa-short.mp4 short-cover.jpg
   exit 0
 fi

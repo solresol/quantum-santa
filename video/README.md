@@ -31,15 +31,15 @@ To preview the animation in a browser, run `python3 make_data.py`, serve this fo
 
 ## The vertical cut
 
-`quantum-santa-short.mp4` (1080 x 1920, 56 seconds) is the same argument for phone feeds such
-as TikTok, Reels and Shorts: the 24 million g, the count, the 1.8 milliseconds per house, the
-rule, the wave, the catch. `short-cover.jpg` is a cover frame.
+`quantum-santa-short.mp4` (1080 x 1920, one minute) is the same argument for phone feeds such
+as TikTok, Reels and Shorts: why he cannot be Newtonian (the count, 1.8 milliseconds per
+house, 24 million g, a pancake), then the rule, the wave and the catch. `short-cover.jpg` is a cover frame.
 
 It has its own script, narration, score and scenes in `short/`, and shares everything else:
 
 | File | What it holds |
 | --- | --- |
-| `short/script.json` | The narration, about 150 words |
+| `short/script.json` | The narration, about 170 words |
 | `short/web/scenes.js` | The eight scenes, laid out for a 9:16 frame |
 | `short/web/captions.js` | Large captions, two or three words at a time |
 | `short/audio/` | Narration, word timings and score |

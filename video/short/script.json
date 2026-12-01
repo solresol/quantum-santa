@@ -12,12 +12,12 @@
   {
    "id": "hook",
    "gap": 0.35,
-   "text": "Santa pulls twenty-four million g. I did the maths."
+   "text": "Santa is a quantum phenomenon. I did the maths."
   },
   {
    "id": "count",
    "gap": 0.3,
-   "text": "First, the houses. I took a one-kilometre map of everyone on Earth, the UN's count of kids aged three to eight, and who actually expects Santa in each country."
+   "text": "First, let's just see why he can't follow Newtonian physics. I took a one-kilometre map of everyone on Earth, the UN's count of kids aged three to eight, and who actually expects Santa in each country."
   },
   {
    "id": "total",
@@ -31,8 +31,13 @@
   },
   {
    "id": "gforce",
-   "gap": 0.45,
+   "gap": 0.4,
    "text": "Even on the perfect route, that's twenty-four million g. A rifle bullet gets ninety thousand."
+  },
+  {
+   "id": "pancake",
+   "gap": 0.6,
+   "text": "So if Santa is Newtonian, he's a pancake from the acceleration."
   },
   {
    "id": "rule",
@@ -62,7 +67,7 @@
   {
    "id": "outro",
    "gap": 0,
-   "text": "Merry Christmas. Don't look."
+   "text": "Merry Christmas."
   }
  ]
 }
