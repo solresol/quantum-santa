@@ -3,7 +3,7 @@
 // Shared helpers: palette, easing, timing lookups, text and glow primitives.
 // Everything is a pure function of time `t` so frames can be rendered offline.
 // ---------------------------------------------------------------------------
-const W = 1920, H = 1080;
+const W = (window.FRAME && FRAME.w) || 1920, H = (window.FRAME && FRAME.h) || 1080;   // a page may set window.FRAME first
 
 const C = {
   bg0: '#040714', bg1: '#0A1232',

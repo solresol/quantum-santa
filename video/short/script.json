@@ -1,0 +1,73 @@
+{
+ "voice_id": "vTdXuGkq3ozMNBhP2Hz7",
+ "voice_name": "Greg (the author's own voice, ElevenLabs)",
+ "model_id": "eleven_multilingual_v2",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.9,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "segments": [
+  {
+   "id": "hook",
+   "gap": 0.35,
+   "text": "Santa is a quantum phenomenon. I did the maths."
+  },
+  {
+   "id": "count",
+   "gap": 0.3,
+   "text": "First, let's just see why he can't follow Newtonian physics. I took a one-kilometre map of everyone on Earth, the UN's count of kids aged three to eight, and who actually expects Santa in each country."
+  },
+  {
+   "id": "total",
+   "gap": 0.4,
+   "text": "Sixty-four point seven million households."
+  },
+  {
+   "id": "night",
+   "gap": 0.3,
+   "text": "He has thirty-three hours of night. That's under two milliseconds a house."
+  },
+  {
+   "id": "gforce",
+   "gap": 0.4,
+   "text": "Even on the perfect route, that's twenty-four million g. A rifle bullet gets ninety thousand."
+  },
+  {
+   "id": "pancake",
+   "gap": 0.6,
+   "text": "So if Santa is Newtonian, he's a pancake from the acceleration."
+  },
+  {
+   "id": "rule",
+   "gap": 0.3,
+   "text": "But quantum mechanics has a rule. If nothing in the universe records which house came first, he doesn't do one order or the other. He does every order at once."
+  },
+  {
+   "id": "wave",
+   "gap": 0.45,
+   "text": "He's a wave. And a wave barely accelerates at all."
+  },
+  {
+   "id": "catch",
+   "gap": 0.3,
+   "text": "The catch: in air, that lasts about ten to the minus twenty-eight seconds."
+  },
+  {
+   "id": "isolated",
+   "gap": 0.4,
+   "text": "So he'd have to be the best-isolated thing in the universe. Never seen. Never touched. Never photographed."
+  },
+  {
+   "id": "punch",
+   "gap": 0.5,
+   "text": "Which, to be fair, does fit the evidence."
+  },
+  {
+   "id": "outro",
+   "gap": 0,
+   "text": "Merry Christmas."
+  }
+ ]
+}

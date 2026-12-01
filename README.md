@@ -112,4 +112,4 @@ rebuilt without downloading anything. Each program stands alone.
 | `santa_physics.py` | Route, accelerations, number of orders, decoherence |
 | `make_sqlite_database.py`, `worldmap.py`, `probability_histogram.py` | Database and charts |
 | `sources/` | The researched Santa traditions, regional weights and research notes |
-| `video/` | The explainer video and everything needed to rebuild it |
+| `video/` | The explainer video, a one-minute vertical cut, and everything needed to rebuild them |

@@ -1,0 +1,136 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "light orchestral",
+  "celesta",
+  "pizzicato strings",
+  "witty science explainer underscore",
+  "subtle Christmas colour",
+  "minimal",
+  "clean mix",
+  "120 bpm",
+  "D major"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "choir",
+  "heavy drums",
+  "rock",
+  "aggressive",
+  "distortion",
+  "bombastic trailer",
+  "dubstep"
+ ],
+ "sections": [
+  {
+   "section_name": "Hook",
+   "positive_local_styles": [
+    "immediate bold opening hit",
+    "low pizzicato and sleigh bells",
+    "suspenseful celesta trill"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 4111,
+   "lines": []
+  },
+  {
+   "section_name": "The Count",
+   "positive_local_styles": [
+    "quick playful pizzicato strings",
+    "bright celesta counting motif",
+    "light marimba",
+    "tidy and precise"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 12740,
+   "lines": []
+  },
+  {
+   "section_name": "The Particle",
+   "positive_local_styles": [
+    "driving staccato strings ostinato",
+    "rising tension",
+    "frantic but comic",
+    "pizzicato bass"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 13317,
+   "lines": []
+  },
+  {
+   "section_name": "The Wave",
+   "positive_local_styles": [
+    "mysterious and spacious",
+    "shimmering celesta and harp arpeggios",
+    "soft sustained strings",
+    "sense of wonder"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 12395,
+   "lines": []
+  },
+  {
+   "section_name": "The Catch",
+   "positive_local_styles": [
+    "sneaky tiptoe pizzicato",
+    "wry bassoon",
+    "raised-eyebrow humour",
+    "light and dry"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 14459,
+   "lines": []
+  },
+  {
+   "section_name": "Don't Look",
+   "positive_local_styles": [
+    "warm resolution",
+    "tender celesta melody",
+    "soft sleigh bells",
+    "quiet final chime",
+    "clean ending"
+   ],
+   "negative_local_styles": [
+    "vocals",
+    "lyrics",
+    "singing",
+    "choir",
+    "heavy drums"
+   ],
+   "duration_ms": 3968,
+   "lines": []
+  }
+ ]
+}

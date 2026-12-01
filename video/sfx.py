@@ -13,6 +13,8 @@ SFX = {
     "boom":    (4.0, 0.5, "single deep soft sub bass boom with a long reverb tail, gentle cinematic"),
     "sparkle": (4.0, 0.5, "gentle rising run of many tiny glittering bells, ascending sparkles, magical, soft"),
     "bells":   (3.5, 0.6, "soft sleigh bells shaken gently a few times, warm, close, christmas"),
+    "splat":   (1.5, 0.6, "cartoon splat, something heavy squashing something soft and wet, comedic, single hit"),
+    "boing":   (1.5, 0.6, "cartoon spring boing, single comedic bounce, short"),
 }
 only = sys.argv[1:]
 for name, (dur, infl, prompt) in SFX.items():

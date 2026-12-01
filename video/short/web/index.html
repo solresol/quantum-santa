@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Quantum Santa, vertical cut</title>
+<style>
+@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400;
+  src: url(/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400;
+  src: url(/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2) format("woff2"); }
+html, body { margin: 0; background: #000; }
+canvas { display: block; height: 100vh; width: auto; margin: 0 auto; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>window.FRAME = { w: 1080, h: 1920 }; window.ASSETS = '/web/';</script>
+<script src="/node_modules/d3-array/dist/d3-array.min.js"></script>
+<script src="/node_modules/d3-geo/dist/d3-geo.min.js"></script>
+<script src="/node_modules/topojson-client/dist/topojson-client.min.js"></script>
+<script src="/web/data.js"></script>
+<script src="timing.js"></script>
+<script src="/web/lib.js"></script>
+<script src="/web/world.js"></script>
+<script src="scenes.js"></script>
+<script src="captions.js"></script>
+<script src="/web/main.js"></script>
+</body>
+</html>
