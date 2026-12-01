@@ -209,7 +209,7 @@ const LAYER = {};
 function loadImage(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src; }); }
 async function initLayers() {
   for (const name of ['pop', 'believe', 'santa']) {
-    const im = await loadImage(`layer_${name}.png`);
+    const im = await loadImage(`${window.ASSETS || ''}layer_${name}.png`);
     const sharp = document.createElement('canvas'); sharp.width = im.width; sharp.height = im.height;
     sharp.getContext('2d').drawImage(im, 0, 0);
     const bloom = document.createElement('canvas'); bloom.width = im.width; bloom.height = im.height;
@@ -217,7 +217,7 @@ async function initLayers() {
     LAYER[name] = { sharp, bloom };
   }
   // one teal canvas per UTC offset, cut from the Santa layer with the zone index image
-  const zim = await loadImage('layer_zone.png');
+  const zim = await loadImage((window.ASSETS || '') + 'layer_zone.png');
   const zc = document.createElement('canvas'); zc.width = zim.width; zc.height = zim.height;
   const zctx = zc.getContext('2d'); zctx.drawImage(zim, 0, 0);
   const zid = zctx.getImageData(0, 0, zc.width, zc.height).data;

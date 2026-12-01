@@ -28,3 +28,26 @@ committed PNGs are used.
 
 To preview the animation in a browser, run `python3 make_data.py`, serve this folder
 (`python3 -m http.server`) and open `/web/index.html` (add `?t=42` for a still).
+
+## The vertical cut
+
+`quantum-santa-short.mp4` (1080 x 1920, 56 seconds) is the same argument for phone feeds such
+as TikTok, Reels and Shorts: the 24 million g, the count, the 1.8 milliseconds per house, the
+rule, the wave, the catch. `short-cover.jpg` is a cover frame.
+
+It has its own script, narration, score and scenes in `short/`, and shares everything else:
+
+| File | What it holds |
+| --- | --- |
+| `short/script.json` | The narration, about 150 words |
+| `short/web/scenes.js` | The eight scenes, laid out for a 9:16 frame |
+| `short/web/captions.js` | Large captions, two or three words at a time |
+| `short/audio/` | Narration, word timings and score |
+
+Nothing that matters is drawn above y = 200, below y = 1440 or at the right edge of the lower
+half, where the phone apps put their own buttons and captions.
+
+`./build.sh short` rebuilds it from the saved audio; `./build.sh short --audio` regenerates the
+narration and score as well. `tts.py`, `music.py` and `mix.py` take `--dir short`, and
+`render.mjs` takes `--page short/web/index.html --size 1080x1920`. To preview it, serve this
+folder and open `/short/web/index.html`.

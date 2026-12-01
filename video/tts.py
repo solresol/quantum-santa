@@ -5,7 +5,7 @@ script.json, and word timings are written to web/timing.js so the animation and
 captions follow the voice exactly. Output: audio/narration.flac.
 
 Auth: the session proxy injects the real key; any placeholder header value works.
-Usage: tts.py [--seed N] [--take NAME] [--speed X]
+Usage: tts.py [--seed N] [--take NAME] [--speed X] [--dir short]
 """
 import argparse, base64, json, os, re, subprocess, sys, urllib.request
 import numpy as np
@@ -23,14 +23,16 @@ ap.add_argument("--tempo", type=float, default=1.0, help="pitch-preserving speed
 ap.add_argument("--reuse", action="store_true", help="reuse the saved raw API response")
 ap.add_argument("--lead", type=float, default=0.45, help="silence before the first word")
 ap.add_argument("--tail", type=float, default=4.2, help="seconds held after the last word")
+ap.add_argument("--dir", default="", help="edition folder holding script.json, audio/, web/ and build/ (e.g. short)")
 args = ap.parse_args()
+BASE = os.path.join(HERE, args.dir)
 
-script = json.load(open(os.path.join(HERE, "script.json")))
+script = json.load(open(os.path.join(BASE, "script.json")))
 segs = script["segments"]
 SEP = "\n\n"
 full = SEP.join(s["text"] for s in segs)
 
-raw_path = os.path.join(HERE, "build", f"{args.take}.json")
+raw_path = os.path.join(BASE, "build", f"{args.take}.json")
 os.makedirs(os.path.dirname(raw_path), exist_ok=True)
 if not (args.reuse and os.path.exists(raw_path)):
     body = {"text": full, "model_id": script["model_id"], "seed": args.seed}
@@ -115,7 +117,7 @@ speech_end = seg_info[-1]["e"] + offsets[-1]
 total = speech_end + args.tail
 audio = np.concatenate([audio, np.zeros(max(0, int(round(total * SR)) - len(audio)), np.float32)])[: int(round(total * SR))]
 
-out_path = os.path.join(HERE, "audio", "narration.flac")
+out_path = os.path.join(BASE, "audio", "narration.flac")
 os.makedirs(os.path.dirname(out_path), exist_ok=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                 "-c:a", "flac", "-sample_fmt", "s16", out_path], input=audio.tobytes(), check=True)
@@ -125,9 +127,9 @@ for si, off in zip(seg_info, offsets):
     timing["segments"].append({
         "id": si["id"], "s": round(si["s"] + off, 3), "e": round(si["e"] + off, 3),
         "words": [{"w": w["w"], "s": round(w["s"] + off, 3), "e": round(w["e"] + off, 3)} for w in si["words"]]})
-with open(os.path.join(HERE, "web", "timing.js"), "w") as f:
+with open(os.path.join(BASE, "web", "timing.js"), "w") as f:
     f.write("window.TIMING = " + json.dumps(timing, ensure_ascii=False) + ";\n")
-json.dump(timing, open(os.path.join(HERE, "audio", "timing.json"), "w"), indent=1)
+json.dump(timing, open(os.path.join(BASE, "audio", "timing.json"), "w"), indent=1)
 print(f"narration.flac: speech ends {speech_end:.2f}s, video length {total:.2f}s")
 for s in timing["segments"]:
     print(f"  {s['s']:7.2f} - {s['e']:7.2f}  {s['id']:<10} ({s['e']-s['s']:.1f}s, {len(s['words'])} words)")

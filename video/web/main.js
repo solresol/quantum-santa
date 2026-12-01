@@ -2,7 +2,7 @@
 // Timeline: renderAt(t) paints the complete frame for time t (seconds).
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
-const SCENES = [...(window.SCENES_A || []), ...(window.SCENES_B || []), ...(window.SCENES_C || []), ...(window.SCENES_D || []), ...(window.SCENES_E || [])];
+const SCENES = [...(window.SCENES_A || []), ...(window.SCENES_B || []), ...(window.SCENES_C || []), ...(window.SCENES_D || []), ...(window.SCENES_E || []), ...(window.SCENES_S || [])];
 
 window.renderAt = (t, opt = {}) => {
   ctx.setTransform(1, 0, 0, 1, 0, 0);

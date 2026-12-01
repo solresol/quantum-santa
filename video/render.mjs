@@ -3,6 +3,7 @@
 // headless Chromium and writes numbered frames (or named stills).
 //   node render.mjs --out DIR [--from S] [--to S] [--fps 30] [--workers 4] [--format jpeg|png]
 //   node render.mjs --out DIR --stills 1.5,12,40 [--no-captions]
+//   add --page short/web/index.html --size 1080x1920 for the vertical cut
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +19,7 @@ fs.mkdirSync(out, { recursive: true });
 const fps = +arg('fps', 30), workers = +arg('workers', 4), format = arg('format', 'jpeg');
 const mime = format === 'png' ? 'image/png' : 'image/jpeg', ext = format === 'png' ? 'png' : 'jpg';
 
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.css': 'text/css' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.css': 'text/css', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
   const p = path.join(here, decodeURIComponent(req.url.split('?')[0]));
   if (!p.startsWith(here) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); }
@@ -26,11 +27,12 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(p).pipe(res);
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
-const url = `http://127.0.0.1:${server.address().port}/web/index.html`;
+const url = `http://127.0.0.1:${server.address().port}/${arg('page', 'web/index.html')}`;
+const [vw, vh] = arg('size', '1920x1080').split('x').map(Number);
 
 const browser = await chromium.launch();
 async function openPage() {
-  const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+  const page = await browser.newPage({ viewport: { width: vw, height: vh }, deviceScaleFactor: 1 });
   page.on('pageerror', e => { console.error('PAGE ERROR:', e.message); process.exitCode = 1; });
   page.on('console', m => { if (m.type() === 'error') console.error('console:', m.text()); });
   await page.goto(url);
